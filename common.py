@@ -151,3 +151,30 @@ def validate_incident(d: dict) -> dict:
     _keys(d["reports"], REPORT_KEYS, "reports")
     assert all(isinstance(d["reports"][k], str) for k in REPORT_KEYS)
     return d
+
+
+# ---------------------------------------------------------------- logs
+CLINICAL_ROLES = {"doctor", "nurse", "lab", "pharmacy", "lab technician", "pharmacist"}
+
+
+def load_log(path: Path):
+    """Log as a DataFrame with a 'row' column = the citable 1-based data row, and 'dt' = parsed timestamp."""
+    import pandas as pd
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    df.insert(0, "row", range(1, len(df) + 1))
+    df["dt"] = pd.to_datetime(df["timestamp"])
+    return df
+
+
+def load_staff():
+    import pandas as pd
+    return pd.read_csv(STAFF_CSV, dtype=str, keep_default_na=False)
+
+
+def load_patients():
+    import pandas as pd
+    return pd.read_csv(PATIENTS_CSV, dtype=str, keep_default_na=False)
+
+
+def hhmm(ts: str) -> str:
+    return ts[11:16]

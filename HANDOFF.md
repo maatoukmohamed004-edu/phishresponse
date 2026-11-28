@@ -5,8 +5,8 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 
 | File | Status |
 |---|---|
-| `output/incident.json` | **STUB for now** (hand-written, but in the right shape). The real one replaces it once Step 3 is done (~01:00). |
-| `output/test_predictions.csv` | **STUB** (random scores for T001–T080). The real one comes from `hunter.py`. |
+| `output/incident.json` | **REAL** (from `run_all.py`, no LLM). Reported email C071; abused U024, U186; 27 patients. Reports will get LLM wording once `agents.py` lands. |
+| `output/test_predictions.csv` | **STUB** (random scores for T001–T080). The real exam is scored once, at the freeze (`hunter.py --exam`). |
 | `output/agent_trace.jsonl` | **STUB**. This is an extra file you can show as the agents' steps in the UI. |
 
 ## Citation format (used in `evidence`, `why` and `reports`)
@@ -23,7 +23,9 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 ## Field notes
 - `actions[].priority` is an int: 1 = do first. `actions[].id` looks like `"A1"`.
 - Times are ISO strings without a timezone (`2026-11-25T02:07:33`), in local hospital time.
-- `users[]` lists **every** campaign recipient (about 300), sorted by risk and then status. The stub only has 5.
+- `users[]` lists **every** campaign recipient (300), sorted by risk and then status.
+- Demo moment: night-shift doctor **U029** logs in at 02:14 on 27 Nov (same hour as the attack) and is NOT flagged
+  (`forensics.login_anomalies()` has per-login scores and reasons if you want to show it).
 - Report texts are plain strings and may contain `\n` between paragraphs.
 - Containment actions are **proposals only**. Nothing is ever executed.
 

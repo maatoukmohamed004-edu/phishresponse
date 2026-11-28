@@ -8,7 +8,8 @@
   and a shared-URL-domain bonus.
 - predict_exam(): scores data/test/exam.jsonl -> output/test_predictions.csv. This is the only place the exam is read.
 
-uv run python hunter.py
+uv run python hunter.py          # train, tune, practice exam only
+uv run python hunter.py --exam   # ONCE at the freeze: score data/test/exam.jsonl
 """
 from __future__ import annotations
 
@@ -63,6 +64,8 @@ def features(emails: list[dict], X: np.ndarray) -> np.ndarray:
 
 
 def text_of(e: dict) -> str:
+    # Features: subject, body, URL domains ONLY. Never sender or timestamp: their format differs
+    # between the data files (e.g. "+01:00" only in emails_normal), so they would leak the label.
     return f"{e.get('subject', '')}\n{e.get('body', '')}\n{' '.join(domains(e))}"
 
 
@@ -260,15 +263,16 @@ def main():
               f"recall {tp / len(gt):.3f}, {c['first_seen']} -> {c['last_seen']}")
         for ex in c["examples"]:
             print(f"   {ex['email_id']}: {ex['subject']} | {ex['snippet'][:90]}")
-    if EXAM.exists():
+    if "--exam" in sys.argv:
+        # The real exam is scored ONCE, at the freeze, on explicit request. Never tune on it.
         n = predict_exam()
         print(f"exam: {n} predictions -> {PREDICTIONS.relative_to(ROOT)}")
-    else:
-        practice = ROOT / "data" / "practice" / "test" / "exam.jsonl"
-        out = PREDICTIONS.with_name("test_predictions_practice.csv")
-        n = predict_exam(practice, out)
-        print(f"! real exam {EXAM.relative_to(ROOT)} not found: scored practice exam ({n}) -> "
-              f"{out.relative_to(ROOT)} (stub {PREDICTIONS.name} left untouched)")
+        return
+    practice = ROOT / "data" / "practice" / "test" / "exam.jsonl"
+    out = PREDICTIONS.with_name("test_predictions_practice.csv")
+    n = predict_exam(practice, out)
+    print(f"practice exam ({n}) -> {out.relative_to(ROOT)}. Real exam NOT scored "
+          f"(run 'hunter.py --exam' once, at the freeze).")
 
 
 if __name__ == "__main__":

@@ -1,477 +1,3929 @@
 {
-  "reported_email_id": "C003-07",
+  "reported_email_id": "C071",
   "campaign": {
     "size": 300,
-    "first_seen": "2026-11-24T08:58:12",
-    "last_seen": "2026-11-24T10:27:40",
+    "first_seen": "2026-11-26T09:12:00",
+    "last_seen": "2026-11-26T10:41:58",
     "email_ids": [
-      "C001-01",
-      "C001-02",
-      "C001-03",
-      "C001-04",
-      "C001-05",
-      "C001-06",
-      "C001-07",
-      "C001-08",
-      "C001-09",
-      "C001-10",
-      "C001-11",
-      "C001-12",
-      "C001-13",
-      "C001-14",
-      "C001-15",
-      "C001-16",
-      "C001-17",
-      "C001-18",
-      "C001-19",
-      "C001-20",
-      "C001-21",
-      "C001-22",
-      "C001-23",
-      "C001-24",
-      "C001-25",
-      "C001-26",
-      "C001-27",
-      "C001-28",
-      "C001-29",
-      "C001-30",
-      "C001-31",
-      "C001-32",
-      "C001-33",
-      "C001-34",
-      "C001-35",
-      "C001-36",
-      "C001-37",
-      "C001-38",
-      "C001-39",
-      "C001-40",
-      "C001-41",
-      "C001-42",
-      "C001-43",
-      "C001-44",
-      "C001-45",
-      "C001-46",
-      "C001-47",
-      "C001-48",
-      "C001-49",
-      "C001-50",
-      "C001-51",
-      "C001-52",
-      "C001-53",
-      "C001-54",
-      "C001-55",
-      "C001-56",
-      "C001-57",
-      "C001-58",
-      "C001-59",
-      "C001-60",
+      "C001",
+      "C026",
+      "C051",
+      "C076",
+      "C046-01",
+      "C100-02",
+      "C027",
+      "C011-02",
+      "C087-01",
+      "C028",
+      "C029",
+      "C075-02",
+      "C002",
+      "C052",
+      "C053",
+      "C040-01",
+      "C003",
+      "C004",
+      "C005",
+      "C054",
+      "C077",
+      "C055",
+      "C030",
+      "C078",
+      "C031",
+      "C008-02",
+      "C032",
+      "C079",
+      "C080",
+      "C006",
+      "C007",
+      "C081",
+      "C082",
+      "C033",
+      "C056",
+      "C008",
+      "C057",
+      "C034",
+      "C014-02",
+      "C083",
+      "C009",
+      "C010",
+      "C035",
+      "C036",
+      "C065-01",
+      "C084",
+      "C037",
+      "C100-01",
+      "C011",
+      "C038",
+      "C012",
+      "C085",
+      "C086",
+      "C039",
+      "C055-01",
+      "C038-02",
+      "C097-02",
+      "C013",
+      "C040",
+      "C058",
+      "C027-01",
+      "C014",
+      "C058-01",
+      "C054-02",
+      "C052-01",
+      "C044-02",
+      "C041",
+      "C013-01",
+      "C029-01",
+      "C059",
+      "C053-02",
+      "C060",
+      "C007-02",
+      "C087",
+      "C014-01",
+      "C088",
+      "C061-01",
+      "C061",
+      "C060-01",
+      "C081-02",
+      "C062",
+      "C089",
+      "C015-02",
+      "C012-01",
+      "C063",
+      "C015",
+      "C090",
+      "C075-01",
+      "C078-01",
+      "C036-02",
+      "C064",
+      "C016",
+      "C065",
+      "C017",
+      "C091",
+      "C066",
+      "C067",
+      "C068",
+      "C059-01",
+      "C069",
+      "C092",
+      "C066-01",
+      "C042",
+      "C093",
+      "C043",
+      "C094",
+      "C095",
+      "C018",
+      "C070",
+      "C044",
+      "C098-01",
+      "C019",
+      "C040-02",
+      "C023-01",
+      "C096",
+      "C023-02",
+      "C038-01",
+      "C028-02",
+      "C020",
+      "C077-02",
+      "C045",
+      "C097",
+      "C071",
+      "C088-02",
+      "C021",
+      "C072",
+      "C022",
+      "C090-02",
+      "C030-02",
+      "C046",
+      "C023",
+      "C047",
+      "C090-01",
+      "C024",
+      "C048",
+      "C098",
+      "C099",
+      "C062-02",
+      "C006-01",
+      "C049",
+      "C073",
+      "C074",
+      "C072-02",
+      "C025",
+      "C050",
+      "C075",
+      "C100",
+      "C019-01",
+      "C080-02",
+      "C089-01",
+      "C033-02",
+      "C050-01",
+      "C091-02",
+      "C057-02",
+      "C083-02",
+      "C045-01",
+      "C041-02",
+      "C034-02",
+      "C059-02",
+      "C050-02",
+      "C032-01",
+      "C022-02",
+      "C031-02",
       "C002-01",
+      "C094-02",
+      "C070-01",
+      "C093-02",
+      "C001-01",
+      "C079-01",
+      "C043-02",
+      "C018-01",
+      "C051-02",
+      "C011-01",
+      "C007-01",
+      "C013-02",
+      "C010-01",
+      "C061-02",
+      "C041-01",
+      "C016-02",
+      "C071-01",
+      "C021-01",
+      "C082-01",
+      "C063-02",
+      "C006-02",
+      "C031-01",
+      "C036-01",
+      "C097-01",
+      "C069-02",
+      "C095-02",
+      "C089-02",
+      "C047-01",
+      "C080-01",
+      "C071-02",
+      "C092-01",
+      "C099-02",
+      "C017-01",
+      "C035-01",
+      "C092-02",
+      "C083-01",
+      "C048-01",
+      "C051-01",
+      "C088-01",
+      "C073-02",
+      "C085-01",
       "C002-02",
-      "C002-03",
-      "C002-04",
-      "C002-05",
-      "C002-06",
-      "C002-07",
-      "C002-08",
-      "C002-09",
-      "C002-10",
-      "C002-11",
-      "C002-12",
-      "C002-13",
-      "C002-14",
-      "C002-15",
-      "C002-16",
-      "C002-17",
-      "C002-18",
-      "C002-19",
-      "C002-20",
-      "C002-21",
-      "C002-22",
-      "C002-23",
-      "C002-24",
-      "C002-25",
-      "C002-26",
-      "C002-27",
-      "C002-28",
-      "C002-29",
-      "C002-30",
-      "C002-31",
-      "C002-32",
-      "C002-33",
-      "C002-34",
-      "C002-35",
-      "C002-36",
-      "C002-37",
-      "C002-38",
-      "C002-39",
-      "C002-40",
-      "C002-41",
-      "C002-42",
-      "C002-43",
-      "C002-44",
-      "C002-45",
-      "C002-46",
-      "C002-47",
-      "C002-48",
-      "C002-49",
-      "C002-50",
-      "C002-51",
-      "C002-52",
-      "C002-53",
-      "C002-54",
-      "C002-55",
-      "C002-56",
-      "C002-57",
-      "C002-58",
-      "C002-59",
-      "C002-60",
-      "C003-01",
-      "C003-02",
-      "C003-03",
-      "C003-04",
-      "C003-05",
-      "C003-06",
-      "C003-07",
-      "C003-08",
-      "C003-09",
-      "C003-10",
-      "C003-11",
-      "C003-12",
-      "C003-13",
-      "C003-14",
-      "C003-15",
-      "C003-16",
-      "C003-17",
-      "C003-18",
-      "C003-19",
-      "C003-20",
-      "C003-21",
-      "C003-22",
-      "C003-23",
-      "C003-24",
-      "C003-25",
-      "C003-26",
-      "C003-27",
-      "C003-28",
-      "C003-29",
-      "C003-30",
-      "C003-31",
-      "C003-32",
-      "C003-33",
-      "C003-34",
-      "C003-35",
-      "C003-36",
-      "C003-37",
-      "C003-38",
-      "C003-39",
-      "C003-40",
-      "C003-41",
-      "C003-42",
-      "C003-43",
-      "C003-44",
-      "C003-45",
-      "C003-46",
-      "C003-47",
-      "C003-48",
-      "C003-49",
-      "C003-50",
-      "C003-51",
-      "C003-52",
-      "C003-53",
-      "C003-54",
-      "C003-55",
-      "C003-56",
-      "C003-57",
-      "C003-58",
-      "C003-59",
-      "C003-60",
+      "C054-01",
+      "C070-02",
+      "C074-02",
+      "C069-01",
+      "C015-01",
+      "C008-01",
+      "C030-01",
+      "C094-01",
+      "C081-01",
+      "C025-01",
+      "C082-02",
       "C004-01",
+      "C045-02",
+      "C046-02",
+      "C072-01",
+      "C003-01",
+      "C044-01",
+      "C029-02",
+      "C062-01",
+      "C042-01",
+      "C022-01",
+      "C026-01",
+      "C066-02",
+      "C034-01",
+      "C048-02",
+      "C025-02",
+      "C099-01",
+      "C024-02",
       "C004-02",
-      "C004-03",
-      "C004-04",
-      "C004-05",
-      "C004-06",
-      "C004-07",
-      "C004-08",
-      "C004-09",
-      "C004-10",
-      "C004-11",
-      "C004-12",
-      "C004-13",
-      "C004-14",
-      "C004-15",
-      "C004-16",
-      "C004-17",
-      "C004-18",
-      "C004-19",
-      "C004-20",
-      "C004-21",
-      "C004-22",
-      "C004-23",
-      "C004-24",
-      "C004-25",
-      "C004-26",
-      "C004-27",
-      "C004-28",
-      "C004-29",
-      "C004-30",
-      "C004-31",
-      "C004-32",
-      "C004-33",
-      "C004-34",
-      "C004-35",
-      "C004-36",
-      "C004-37",
-      "C004-38",
-      "C004-39",
-      "C004-40",
-      "C004-41",
-      "C004-42",
-      "C004-43",
-      "C004-44",
-      "C004-45",
-      "C004-46",
-      "C004-47",
-      "C004-48",
-      "C004-49",
-      "C004-50",
-      "C004-51",
-      "C004-52",
-      "C004-53",
-      "C004-54",
-      "C004-55",
-      "C004-56",
-      "C004-57",
-      "C004-58",
-      "C004-59",
-      "C004-60",
-      "C005-01",
+      "C084-01",
+      "C037-01",
+      "C033-01",
       "C005-02",
-      "C005-03",
-      "C005-04",
-      "C005-05",
-      "C005-06",
-      "C005-07",
-      "C005-08",
-      "C005-09",
-      "C005-10",
-      "C005-11",
-      "C005-12",
-      "C005-13",
-      "C005-14",
-      "C005-15",
-      "C005-16",
-      "C005-17",
-      "C005-18",
-      "C005-19",
-      "C005-20",
-      "C005-21",
-      "C005-22",
-      "C005-23",
-      "C005-24",
-      "C005-25",
-      "C005-26",
-      "C005-27",
-      "C005-28",
-      "C005-29",
-      "C005-30",
-      "C005-31",
-      "C005-32",
-      "C005-33",
-      "C005-34",
-      "C005-35",
-      "C005-36",
-      "C005-37",
-      "C005-38",
-      "C005-39",
-      "C005-40",
-      "C005-41",
-      "C005-42",
-      "C005-43",
-      "C005-44",
-      "C005-45",
-      "C005-46",
-      "C005-47",
-      "C005-48",
-      "C005-49",
-      "C005-50",
-      "C005-51",
-      "C005-52",
-      "C005-53",
-      "C005-54",
-      "C005-55",
-      "C005-56",
-      "C005-57",
-      "C005-58",
-      "C005-59",
-      "C005-60"
+      "C047-02",
+      "C074-01",
+      "C076-01",
+      "C035-02",
+      "C026-02",
+      "C020-02",
+      "C021-02",
+      "C056-01",
+      "C043-01",
+      "C017-02",
+      "C042-02",
+      "C049-02",
+      "C096-02",
+      "C056-02",
+      "C096-01",
+      "C079-02",
+      "C058-02",
+      "C016-01",
+      "C005-01",
+      "C068-02",
+      "C086-02",
+      "C057-01",
+      "C032-02",
+      "C078-02",
+      "C001-02",
+      "C018-02",
+      "C039-02",
+      "C053-01",
+      "C084-02",
+      "C037-02",
+      "C091-01",
+      "C009-02",
+      "C087-02",
+      "C049-01",
+      "C077-01",
+      "C068-01",
+      "C063-01",
+      "C019-02",
+      "C020-01",
+      "C064-01",
+      "C052-02",
+      "C067-02",
+      "C055-02",
+      "C009-01",
+      "C010-02",
+      "C064-02",
+      "C060-02",
+      "C093-01",
+      "C085-02",
+      "C065-02",
+      "C076-02",
+      "C012-02",
+      "C095-01",
+      "C098-02",
+      "C073-01",
+      "C028-01",
+      "C003-02",
+      "C039-01",
+      "C027-02",
+      "C086-01",
+      "C067-01",
+      "C024-01"
     ],
     "examples": [
       {
-        "email_id": "C001-04",
-        "subject": "CNAM : mise à jour obligatoire de votre compte adhérent",
-        "snippet": "Suite à la réforme 2026, chaque adhérent doit confirmer ses informations avant le 30 novembre..."
+        "email_id": "C071",
+        "subject": "Mot de passe expiré",
+        "snippet": "Votre mot de passe CNAM a expiré. Créez-en un nouveau : https://cnam-tn.example/mdp"
       },
       {
-        "email_id": "C003-07",
-        "subject": "Action requise - remboursements du personnel",
-        "snippet": "La CNAM met à jour les comptes du personnel des cliniques partenaires..."
+        "email_id": "C062",
+        "subject": "Salam, mouch normal",
+        "snippet": "Salam, el système ychouf 9bal fi compte mte3ek mouch normal. Ba3d ma tconfirmi, yarja3 kol chay normal. Hedha el lien : https://cnam-tn.example/normal Merci bar…"
       },
       {
-        "email_id": "C005-12",
-        "subject": "Avis important concernant votre affiliation",
-        "snippet": "Une anomalie a été détectée sur votre affiliation CNAM..."
+        "email_id": "C075",
+        "subject": "Prise en charge hors Tunisie",
+        "snippet": "Votre demande de prise en charge de soins à l'étranger nécessite une confirmation. Merci de vous connecter pour valider : https://cnam-tn.example/etranger Souad…"
       }
     ]
   },
   "users": [
     {
-      "user_id": "U042",
-      "name": "Salma Gharbi",
+      "user_id": "U024",
+      "name": "Rached Ben Youssef",
       "role": "nurse",
       "status": "abused",
       "risk": "very high",
       "evidence": [
-        "clicked C002-11 [mail_events.csv#512]",
-        "submitted password [proxy.csv#233]",
-        "02:07 login from Sfax, new device [auth.csv#1880]",
-        "exported 14 patient files [ehr_access.csv#4021]"
+        "received C029-02 at 10:06 on 2026-11-26 [mail_events.csv#1482]",
+        "opened C029-02 at 12:00 on 2026-11-26 [mail_events.csv#1757]",
+        "clicked the link in C029-02 at 12:03 on 2026-11-26 [mail_events.csv#1762]",
+        "visited cnam-tn.example at 12:03 [proxy.csv#1754]",
+        "submitted the login form (password) on cnam-tn.example at 12:04 [proxy.csv#1757]",
+        "failed login at 02:09 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:09), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt [auth.csv#3182]",
+        "successful login at 02:10 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:10), new city Sfax, new device LAPTOP-7Q2K9X [auth.csv#3183]",
+        "same IP 198.51.100.23 also used on account(s) U186 [auth.csv#3186, auth.csv#3188]",
+        "opened 11 patient files between 02:11 and 02:27 [ehr_access.csv#3606, ehr_access.csv#3627]",
+        "exported 3 patient files [ehr_access.csv#3607, ehr_access.csv#3613, ehr_access.csv#3622]"
       ]
     },
     {
-      "user_id": "U118",
-      "name": "Karim Mejri",
+      "user_id": "U186",
+      "name": "Cyrine Saidi",
       "role": "doctor",
       "status": "abused",
       "risk": "very high",
       "evidence": [
-        "clicked C004-03 [mail_events.csv#530]",
-        "submitted password [proxy.csv#241]",
-        "02:21 login from Sfax, new device [auth.csv#1884]",
-        "viewed 11 patient files [ehr_access.csv#4040]"
+        "received C094-02 at 09:39 on 2026-11-26 [mail_events.csv#1374]",
+        "opened C094-02 at 10:37 on 2026-11-26 [mail_events.csv#1590]",
+        "clicked the link in C094-02 at 10:40 on 2026-11-26 [mail_events.csv#1599]",
+        "visited cnam-tn.example at 10:40 [proxy.csv#1673]",
+        "submitted the login form (password) on cnam-tn.example at 10:41 [proxy.csv#1675]",
+        "failed login at 02:30 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:30), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt [auth.csv#3186]",
+        "successful login at 02:31 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:31), new city Sfax, new device LAPTOP-7Q2K9X [auth.csv#3188]",
+        "same IP 198.51.100.23 also used on account(s) U024 [auth.csv#3182, auth.csv#3183]",
+        "opened 16 patient files between 02:32 and 02:56 [ehr_access.csv#3630, ehr_access.csv#3665]",
+        "exported 4 patient files [ehr_access.csv#3631, ehr_access.csv#3639, ehr_access.csv#3647, ehr_access.csv#3657]"
       ]
     },
     {
-      "user_id": "U077",
-      "name": "Ines Ayari",
-      "role": "administrative",
+      "user_id": "U130",
+      "name": "Mariem Louati",
+      "role": "nurse",
+      "status": "password",
+      "risk": "very high",
+      "evidence": [
+        "received C023-02 at 09:25 on 2026-11-26 [mail_events.csv#1306]",
+        "opened C023-02 at 10:42 on 2026-11-26 [mail_events.csv#1615]",
+        "clicked the link in C023-02 at 10:48 on 2026-11-26 [mail_events.csv#1626]",
+        "visited cnam-tn.example at 10:48 [proxy.csv#1686]",
+        "submitted the login form (password) on cnam-tn.example at 10:49 [proxy.csv#1688]"
+      ]
+    },
+    {
+      "user_id": "U191",
+      "name": "Hatem Ben Romdhane",
+      "role": "doctor",
+      "status": "password",
+      "risk": "very high",
+      "evidence": [
+        "received C092-01 at 09:49 on 2026-11-26 [mail_events.csv#1423]",
+        "opened C092-01 at 10:24 on 2026-11-26 [mail_events.csv#1539]",
+        "clicked the link in C092-01 at 10:30 on 2026-11-26 [mail_events.csv#1566]",
+        "visited cnam-tn.example at 10:30 [proxy.csv#1660]",
+        "submitted the login form (password) on cnam-tn.example at 10:33 [proxy.csv#1665]"
+      ]
+    },
+    {
+      "user_id": "U192",
+      "name": "Rached Hammami",
+      "role": "nurse",
+      "status": "password",
+      "risk": "very high",
+      "evidence": [
+        "received C053 at 09:13 on 2026-11-26 [mail_events.csv#1199]",
+        "opened C053 at 09:56 on 2026-11-26 [mail_events.csv#1451]",
+        "clicked the link in C053 at 09:57 on 2026-11-26 [mail_events.csv#1452]",
+        "visited cnam-tn.example at 09:57 [proxy.csv#1631]",
+        "submitted the login form (password) on cnam-tn.example at 09:58 [proxy.csv#1633]"
+      ]
+    },
+    {
+      "user_id": "U264",
+      "name": "Mariem Maaloul",
+      "role": "nurse",
+      "status": "password",
+      "risk": "very high",
+      "evidence": [
+        "received C021-02 at 10:16 on 2026-11-26 [mail_events.csv#1514]",
+        "opened C021-02 at 10:40 on 2026-11-26 [mail_events.csv#1605]",
+        "clicked the link in C021-02 at 10:43 on 2026-11-26 [mail_events.csv#1620]",
+        "visited cnam-tn.example at 10:43 [proxy.csv#1680]",
+        "submitted the login form (password) on cnam-tn.example at 10:45 [proxy.csv#1683]"
+      ]
+    },
+    {
+      "user_id": "U052",
+      "name": "Lotfi Souissi",
+      "role": "reception",
       "status": "password",
       "risk": "high",
       "evidence": [
-        "clicked C001-19 [mail_events.csv#498]",
-        "submitted password [proxy.csv#228]"
+        "received C044-02 at 09:20 on 2026-11-26 [mail_events.csv#1253]",
+        "opened C044-02 at 10:48 on 2026-11-26 [mail_events.csv#1624]",
+        "clicked the link in C044-02 at 10:48 on 2026-11-26 [mail_events.csv#1628]",
+        "visited cnam-tn.example at 10:48 [proxy.csv#1687]",
+        "submitted the login form (password) on cnam-tn.example at 10:50 [proxy.csv#1690]"
       ]
     },
     {
-      "user_id": "U150",
-      "name": "Mehdi Sassi",
-      "role": "receptionist",
+      "user_id": "U012",
+      "name": "Zied Ayari",
+      "role": "doctor",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C009-01 at 10:32 on 2026-11-26 [mail_events.csv#1573]",
+        "opened C009-01 at 11:04 on 2026-11-26 [mail_events.csv#1663]",
+        "clicked the link in C009-01 at 11:06 on 2026-11-26 [mail_events.csv#1670]",
+        "visited cnam-tn.example at 11:06 [proxy.csv#1705]"
+      ]
+    },
+    {
+      "user_id": "U020",
+      "name": "Moez Ben Ammar",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C013 at 09:19 on 2026-11-26 [mail_events.csv#1245]",
+        "opened C013 at 11:00 on 2026-11-26 [mail_events.csv#1650]",
+        "clicked the link in C013 at 11:03 on 2026-11-26 [mail_events.csv#1661]",
+        "visited cnam-tn.example at 11:03 [proxy.csv#1700]"
+      ]
+    },
+    {
+      "user_id": "U025",
+      "name": "Cyrine Chaabane",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C004 at 09:14 on 2026-11-26 [mail_events.csv#1202]",
+        "opened C004 at 11:03 on 2026-11-26 [mail_events.csv#1659]",
+        "clicked the link in C004 at 11:05 on 2026-11-26 [mail_events.csv#1664]",
+        "visited cnam-tn.example at 11:05 [proxy.csv#1702]"
+      ]
+    },
+    {
+      "user_id": "U037",
+      "name": "Habib Mabrouk",
+      "role": "pharmacy",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C032-02 at 10:25 on 2026-11-26 [mail_events.csv#1540]",
+        "opened C032-02 at 11:44 on 2026-11-26 [mail_events.csv#1721]",
+        "clicked the link in C032-02 at 11:47 on 2026-11-26 [mail_events.csv#1729]",
+        "visited cnam-tn.example at 11:47 [proxy.csv#1736]"
+      ]
+    },
+    {
+      "user_id": "U040",
+      "name": "Amira Ouertani",
+      "role": "pharmacy",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C005-02 at 10:13 on 2026-11-26 [mail_events.csv#1506]",
+        "opened C005-02 at 12:20 on 2026-11-26 [mail_events.csv#1785]",
+        "clicked the link in C005-02 at 12:27 on 2026-11-26 [mail_events.csv#1794]",
+        "visited cnam-tn.example at 12:27 [proxy.csv#1769]"
+      ]
+    },
+    {
+      "user_id": "U047",
+      "name": "Imen Jlassi",
+      "role": "lab",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C019 at 09:24 on 2026-11-26 [mail_events.csv#1302]",
+        "opened C019 at 10:25 on 2026-11-26 [mail_events.csv#1545]",
+        "clicked the link in C019 at 10:30 on 2026-11-26 [mail_events.csv#1564]",
+        "visited cnam-tn.example at 10:30 [proxy.csv#1659]"
+      ]
+    },
+    {
+      "user_id": "U061",
+      "name": "Raouf Marzouki",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C065 at 09:22 on 2026-11-26 [mail_events.csv#1283]",
+        "opened C065 at 09:49 on 2026-11-26 [mail_events.csv#1422]",
+        "clicked the link in C065 at 09:52 on 2026-11-26 [mail_events.csv#1437]",
+        "visited cnam-tn.example at 09:52 [proxy.csv#1627]"
+      ]
+    },
+    {
+      "user_id": "U089",
+      "name": "Wafa Belhaj",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C075 at 09:30 on 2026-11-26 [mail_events.csv#1341]",
+        "opened C075 at 10:14 on 2026-11-26 [mail_events.csv#1508]",
+        "clicked the link in C075 at 10:20 on 2026-11-26 [mail_events.csv#1526]",
+        "visited cnam-tn.example at 10:20 [proxy.csv#1650]"
+      ]
+    },
+    {
+      "user_id": "U094",
+      "name": "Fatma Mansouri",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C064-02 at 10:33 on 2026-11-26 [mail_events.csv#1576]",
+        "opened C064-02 at 12:59 on 2026-11-26 [mail_events.csv#1825]",
+        "clicked the link in C064-02 at 13:01 on 2026-11-26 [mail_events.csv#1828]",
+        "visited cnam-tn.example at 13:01 [proxy.csv#1791]",
+        "reported C064-02 at 13:37 on 2026-11-26 [mail_events.csv#1836]"
+      ]
+    },
+    {
+      "user_id": "U096",
+      "name": "Adel Ayari",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C026 at 09:12 on 2026-11-26 [mail_events.csv#1185]",
+        "opened C026 at 09:28 on 2026-11-26 [mail_events.csv#1328]",
+        "clicked the link in C026 at 09:33 on 2026-11-26 [mail_events.csv#1357]",
+        "visited cnam-tn.example at 09:33 [proxy.csv#1615]"
+      ]
+    },
+    {
+      "user_id": "U113",
+      "name": "Syrine Belhaj",
+      "role": "lab",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C068-01 at 10:29 on 2026-11-26 [mail_events.csv#1559]",
+        "opened C068-01 at 11:16 on 2026-11-26 [mail_events.csv#1686]",
+        "clicked the link in C068-01 at 11:19 on 2026-11-26 [mail_events.csv#1694]",
+        "visited cnam-tn.example at 11:19 [proxy.csv#1712]"
+      ]
+    },
+    {
+      "user_id": "U120",
+      "name": "Sarra Jebali",
+      "role": "lab",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C055-01 at 09:18 on 2026-11-26 [mail_events.csv#1242]",
+        "opened C055-01 at 10:37 on 2026-11-26 [mail_events.csv#1593]",
+        "clicked the link in C055-01 at 10:42 on 2026-11-26 [mail_events.csv#1613]",
+        "visited cnam-tn.example at 10:42 [proxy.csv#1676]"
+      ]
+    },
+    {
+      "user_id": "U123",
+      "name": "Mouna Louati",
+      "role": "lab",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C020-02 at 10:16 on 2026-11-26 [mail_events.csv#1513]",
+        "opened C020-02 at 12:19 on 2026-11-26 [mail_events.csv#1783]",
+        "clicked the link in C020-02 at 12:25 on 2026-11-26 [mail_events.csv#1790]",
+        "visited cnam-tn.example at 12:25 [proxy.csv#1767]"
+      ]
+    },
+    {
+      "user_id": "U132",
+      "name": "Dorra Ben Youssef",
+      "role": "pharmacy",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C036-01 at 09:46 on 2026-11-26 [mail_events.csv#1408]",
+        "opened C036-01 at 10:50 on 2026-11-26 [mail_events.csv#1630]",
+        "clicked the link in C036-01 at 10:54 on 2026-11-26 [mail_events.csv#1639]",
+        "visited cnam-tn.example at 10:54 [proxy.csv#1692]"
+      ]
+    },
+    {
+      "user_id": "U148",
+      "name": "Yasmine Ben Romdhane",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C099-02 at 09:49 on 2026-11-26 [mail_events.csv#1425]",
+        "opened C099-02 at 11:00 on 2026-11-26 [mail_events.csv#1652]",
+        "clicked the link in C099-02 at 11:06 on 2026-11-26 [mail_events.csv#1668]",
+        "visited cnam-tn.example at 11:06 [proxy.csv#1704]"
+      ]
+    },
+    {
+      "user_id": "U152",
+      "name": "Khadija Nasri",
+      "role": "lab",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C074-02 at 09:55 on 2026-11-26 [mail_events.csv#1446]",
+        "opened C074-02 at 10:52 on 2026-11-26 [mail_events.csv#1636]",
+        "clicked the link in C074-02 at 10:54 on 2026-11-26 [mail_events.csv#1640]",
+        "visited cnam-tn.example at 10:54 [proxy.csv#1693]"
+      ]
+    },
+    {
+      "user_id": "U153",
+      "name": "Yasmine Mabrouk",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C062-02 at 09:28 on 2026-11-26 [mail_events.csv#1331]",
+        "opened C062-02 at 10:39 on 2026-11-26 [mail_events.csv#1598]",
+        "clicked the link in C062-02 at 10:45 on 2026-11-26 [mail_events.csv#1622]",
+        "visited cnam-tn.example at 10:45 [proxy.csv#1684]"
+      ]
+    },
+    {
+      "user_id": "U158",
+      "name": "Mouna Jlassi",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C008-01 at 09:58 on 2026-11-26 [mail_events.csv#1456]",
+        "opened C008-01 at 10:17 on 2026-11-26 [mail_events.csv#1516]",
+        "clicked the link in C008-01 at 10:18 on 2026-11-26 [mail_events.csv#1522]",
+        "visited cnam-tn.example at 10:18 [proxy.csv#1649]"
+      ]
+    },
+    {
+      "user_id": "U183",
+      "name": "Youssef Mejri",
+      "role": "lab",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C077-02 at 09:25 on 2026-11-26 [mail_events.csv#1310]",
+        "opened C077-02 at 10:51 on 2026-11-26 [mail_events.csv#1631]",
+        "clicked the link in C077-02 at 10:54 on 2026-11-26 [mail_events.csv#1642]",
+        "visited cnam-tn.example at 10:54 [proxy.csv#1695]"
+      ]
+    },
+    {
+      "user_id": "U190",
+      "name": "Imen Mansouri",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C089 at 09:21 on 2026-11-26 [mail_events.csv#1271]",
+        "opened C089 at 09:59 on 2026-11-26 [mail_events.csv#1462]",
+        "clicked the link in C089 at 10:02 on 2026-11-26 [mail_events.csv#1469]",
+        "visited cnam-tn.example at 10:02 [proxy.csv#1636]"
+      ]
+    },
+    {
+      "user_id": "U195",
+      "name": "Emna Souissi",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C059-01 at 09:22 on 2026-11-26 [mail_events.csv#1289]",
+        "opened C059-01 at 09:31 on 2026-11-26 [mail_events.csv#1351]",
+        "clicked the link in C059-01 at 09:38 on 2026-11-26 [mail_events.csv#1370]",
+        "visited cnam-tn.example at 09:38 [proxy.csv#1618]"
+      ]
+    },
+    {
+      "user_id": "U212",
+      "name": "Rahma Chaabane",
+      "role": "doctor",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C098 at 09:28 on 2026-11-26 [mail_events.csv#1329]",
+        "opened C098 at 11:38 on 2026-11-26 [mail_events.csv#1712]",
+        "clicked the link in C098 at 11:39 on 2026-11-26 [mail_events.csv#1714]",
+        "visited cnam-tn.example at 11:39 [proxy.csv#1727]"
+      ]
+    },
+    {
+      "user_id": "U227",
+      "name": "Ines Abidi",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C053-02 at 09:20 on 2026-11-26 [mail_events.csv#1258]",
+        "opened C053-02 at 09:33 on 2026-11-26 [mail_events.csv#1354]",
+        "clicked the link in C053-02 at 09:36 on 2026-11-26 [mail_events.csv#1362]",
+        "visited cnam-tn.example at 09:36 [proxy.csv#1617]"
+      ]
+    },
+    {
+      "user_id": "U247",
+      "name": "Bilel Bouazizi",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C043-02 at 09:41 on 2026-11-26 [mail_events.csv#1381]",
+        "opened C043-02 at 11:18 on 2026-11-26 [mail_events.csv#1693]",
+        "clicked the link in C043-02 at 11:22 on 2026-11-26 [mail_events.csv#1695]",
+        "visited cnam-tn.example at 11:22 [proxy.csv#1714]"
+      ]
+    },
+    {
+      "user_id": "U260",
+      "name": "Hanen Kefi",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C011 at 09:18 on 2026-11-26 [mail_events.csv#1235]",
+        "opened C011 at 10:53 on 2026-11-26 [mail_events.csv#1638]",
+        "clicked the link in C011 at 10:59 on 2026-11-26 [mail_events.csv#1649]",
+        "visited cnam-tn.example at 10:59 [proxy.csv#1698]"
+      ]
+    },
+    {
+      "user_id": "U263",
+      "name": "Raouf Ben Romdhane",
+      "role": "pharmacy",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C020-01 at 10:30 on 2026-11-26 [mail_events.csv#1565]",
+        "opened C020-01 at 11:47 on 2026-11-26 [mail_events.csv#1730]",
+        "clicked the link in C020-01 at 11:53 on 2026-11-26 [mail_events.csv#1746]",
+        "visited cnam-tn.example at 11:53 [proxy.csv#1741]"
+      ]
+    },
+    {
+      "user_id": "U266",
+      "name": "Anis Louati",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C049-01 at 10:27 on 2026-11-26 [mail_events.csv#1554]",
+        "opened C049-01 at 10:37 on 2026-11-26 [mail_events.csv#1592]",
+        "clicked the link in C049-01 at 10:42 on 2026-11-26 [mail_events.csv#1616]",
+        "visited cnam-tn.example at 10:42 [proxy.csv#1678]"
+      ]
+    },
+    {
+      "user_id": "U267",
+      "name": "Zied Ben Romdhane",
+      "role": "nurse",
+      "status": "clicked",
+      "risk": "high",
+      "evidence": [
+        "received C030 at 09:14 on 2026-11-26 [mail_events.csv#1207]",
+        "opened C030 at 11:13 on 2026-11-26 [mail_events.csv#1682]",
+        "clicked the link in C030 at 11:14 on 2026-11-26 [mail_events.csv#1684]",
+        "visited cnam-tn.example at 11:14 [proxy.csv#1708]"
+      ]
+    },
+    {
+      "user_id": "U048",
+      "name": "Slim Gharbi",
+      "role": "admin",
       "status": "clicked",
       "risk": "medium",
       "evidence": [
-        "clicked C005-02 [mail_events.csv#541]",
-        "visited cnam-mise-a-jour.example [proxy.csv#245]"
+        "received C026-01 at 10:08 on 2026-11-26 [mail_events.csv#1490]",
+        "opened C026-01 at 10:18 on 2026-11-26 [mail_events.csv#1520]",
+        "clicked the link in C026-01 at 10:21 on 2026-11-26 [mail_events.csv#1531]",
+        "visited cnam-tn.example at 10:21 [proxy.csv#1652]"
+      ]
+    },
+    {
+      "user_id": "U194",
+      "name": "Karim Ben Youssef",
+      "role": "reception",
+      "status": "clicked",
+      "risk": "medium",
+      "evidence": [
+        "received C042-01 at 10:07 on 2026-11-26 [mail_events.csv#1487]",
+        "opened C042-01 at 10:51 on 2026-11-26 [mail_events.csv#1633]",
+        "clicked the link in C042-01 at 10:54 on 2026-11-26 [mail_events.csv#1641]",
+        "visited cnam-tn.example at 10:54 [proxy.csv#1694]"
+      ]
+    },
+    {
+      "user_id": "U220",
+      "name": "Rania Belhaj",
+      "role": "reception",
+      "status": "clicked",
+      "risk": "medium",
+      "evidence": [
+        "received C042-02 at 10:18 on 2026-11-26 [mail_events.csv#1519]",
+        "opened C042-02 at 11:46 on 2026-11-26 [mail_events.csv#1723]",
+        "clicked the link in C042-02 at 11:47 on 2026-11-26 [mail_events.csv#1727]",
+        "visited cnam-tn.example at 11:47 [proxy.csv#1734]"
+      ]
+    },
+    {
+      "user_id": "U234",
+      "name": "Sonia Jebali",
+      "role": "admin",
+      "status": "clicked",
+      "risk": "medium",
+      "evidence": [
+        "received C090-02 at 09:26 on 2026-11-26 [mail_events.csv#1319]",
+        "opened C090-02 at 09:56 on 2026-11-26 [mail_events.csv#1449]",
+        "clicked the link in C090-02 at 10:00 on 2026-11-26 [mail_events.csv#1466]",
+        "visited cnam-tn.example at 10:00 [proxy.csv#1634]"
+      ]
+    },
+    {
+      "user_id": "U294",
+      "name": "Olfa Gharbi",
+      "role": "admin",
+      "status": "clicked",
+      "risk": "medium",
+      "evidence": [
+        "received C080 at 09:15 on 2026-11-26 [mail_events.csv#1213]",
+        "opened C080 at 10:06 on 2026-11-26 [mail_events.csv#1477]",
+        "clicked the link in C080 at 10:07 on 2026-11-26 [mail_events.csv#1485]",
+        "visited cnam-tn.example at 10:07 [proxy.csv#1641]"
+      ]
+    },
+    {
+      "user_id": "U001",
+      "name": "Wafa Ben Romdhane",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C073-01 at 10:40 on 2026-11-26 [mail_events.csv#1600]"
+      ]
+    },
+    {
+      "user_id": "U002",
+      "name": "Rached Ayari",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C037 at 09:17 on 2026-11-26 [mail_events.csv#1233]"
       ]
     },
     {
       "user_id": "U003",
-      "name": "Anis Ouni",
+      "name": "Emna Ayari",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C017-01 at 09:50 on 2026-11-26 [mail_events.csv#1426]",
+        "opened C017-01 at 11:29 on 2026-11-26 [mail_events.csv#1700]"
+      ]
+    },
+    {
+      "user_id": "U004",
+      "name": "Habib Gharbi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C090 at 09:21 on 2026-11-26 [mail_events.csv#1277]",
+        "opened C090 at 11:50 on 2026-11-26 [mail_events.csv#1741]"
+      ]
+    },
+    {
+      "user_id": "U005",
+      "name": "Wassim Belhaj",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C097-01 at 09:46 on 2026-11-26 [mail_events.csv#1410]",
+        "opened C097-01 at 10:36 on 2026-11-26 [mail_events.csv#1588]"
+      ]
+    },
+    {
+      "user_id": "U006",
+      "name": "Skander Souissi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C091-01 at 10:27 on 2026-11-26 [mail_events.csv#1550]"
+      ]
+    },
+    {
+      "user_id": "U007",
+      "name": "Wassim Dridi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C050-01 at 09:33 on 2026-11-26 [mail_events.csv#1355]"
+      ]
+    },
+    {
+      "user_id": "U008",
+      "name": "Sonia Ferchichi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C038 at 09:18 on 2026-11-26 [mail_events.csv#1236]"
+      ]
+    },
+    {
+      "user_id": "U009",
+      "name": "Wassim Khemiri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C086-02 at 10:24 on 2026-11-26 [mail_events.csv#1537]",
+        "opened C086-02 at 11:53 on 2026-11-26 [mail_events.csv#1744]"
+      ]
+    },
+    {
+      "user_id": "U010",
+      "name": "Youssef Mansouri",
       "role": "doctor",
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C003-15 [mail_events.csv#3]"
+        "received C086 at 09:18 on 2026-11-26 [mail_events.csv#1240]",
+        "opened C086 at 09:50 on 2026-11-26 [mail_events.csv#1428]"
+      ]
+    },
+    {
+      "user_id": "U011",
+      "name": "Emna Hammami",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C002-01 at 09:39 on 2026-11-26 [mail_events.csv#1373]"
+      ]
+    },
+    {
+      "user_id": "U013",
+      "name": "Mouna Maaloul",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C008-02 at 09:14 on 2026-11-26 [mail_events.csv#1210]",
+        "opened C008-02 at 10:28 on 2026-11-26 [mail_events.csv#1555]"
+      ]
+    },
+    {
+      "user_id": "U014",
+      "name": "Hatem Jlassi",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C039-02 at 10:25 on 2026-11-26 [mail_events.csv#1544]",
+        "opened C039-02 at 11:58 on 2026-11-26 [mail_events.csv#1754]"
+      ]
+    },
+    {
+      "user_id": "U015",
+      "name": "Mouna Bouazizi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C079-02 at 10:21 on 2026-11-26 [mail_events.csv#1529]",
+        "opened C079-02 at 12:23 on 2026-11-26 [mail_events.csv#1787]"
+      ]
+    },
+    {
+      "user_id": "U016",
+      "name": "Adel Bouslama",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C024-02 at 10:10 on 2026-11-26 [mail_events.csv#1499]",
+        "opened C024-02 at 12:02 on 2026-11-26 [mail_events.csv#1760]"
+      ]
+    },
+    {
+      "user_id": "U017",
+      "name": "Khaled Belhaj",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C084-02 at 10:26 on 2026-11-26 [mail_events.csv#1547]"
+      ]
+    },
+    {
+      "user_id": "U018",
+      "name": "Mariem Gabsi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C097-02 at 09:18 on 2026-11-26 [mail_events.csv#1244]",
+        "opened C097-02 at 11:01 on 2026-11-26 [mail_events.csv#1654]"
+      ]
+    },
+    {
+      "user_id": "U019",
+      "name": "Mohamed Khemiri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C066-02 at 10:09 on 2026-11-26 [mail_events.csv#1494]",
+        "opened C066-02 at 12:24 on 2026-11-26 [mail_events.csv#1788]"
+      ]
+    },
+    {
+      "user_id": "U021",
+      "name": "Dorra Ben Romdhane",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C090-01 at 09:27 on 2026-11-26 [mail_events.csv#1325]"
+      ]
+    },
+    {
+      "user_id": "U022",
+      "name": "Walid Souissi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C071-02 at 09:48 on 2026-11-26 [mail_events.csv#1417]",
+        "opened C071-02 at 09:58 on 2026-11-26 [mail_events.csv#1458]"
+      ]
+    },
+    {
+      "user_id": "U023",
+      "name": "Hanen Mabrouk",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C045 at 09:25 on 2026-11-26 [mail_events.csv#1311]",
+        "opened C045 at 11:35 on 2026-11-26 [mail_events.csv#1708]"
+      ]
+    },
+    {
+      "user_id": "U026",
+      "name": "Bilel Rekik",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C057-02 at 09:33 on 2026-11-26 [mail_events.csv#1358]",
+        "opened C057-02 at 10:01 on 2026-11-26 [mail_events.csv#1467]"
+      ]
+    },
+    {
+      "user_id": "U027",
+      "name": "Aymen Nasri",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C067-01 at 10:41 on 2026-11-26 [mail_events.csv#1610]"
+      ]
+    },
+    {
+      "user_id": "U028",
+      "name": "Oussama Jebali",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C027-01 at 09:19 on 2026-11-26 [mail_events.csv#1248]"
+      ]
+    },
+    {
+      "user_id": "U029",
+      "name": "Cyrine Belhaj",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C041-01 at 09:44 on 2026-11-26 [mail_events.csv#1397]",
+        "opened C041-01 at 12:07 on 2026-11-26 [mail_events.csv#1768]"
+      ]
+    },
+    {
+      "user_id": "U030",
+      "name": "Samar Nasri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C010 at 09:16 on 2026-11-26 [mail_events.csv#1228]"
+      ]
+    },
+    {
+      "user_id": "U031",
+      "name": "Lotfi Ben Salah",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C022 at 09:26 on 2026-11-26 [mail_events.csv#1318]"
+      ]
+    },
+    {
+      "user_id": "U032",
+      "name": "Oussama Cherif",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C007-01 at 09:42 on 2026-11-26 [mail_events.csv#1390]"
+      ]
+    },
+    {
+      "user_id": "U033",
+      "name": "Hela Tlili",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C091 at 09:22 on 2026-11-26 [mail_events.csv#1285]"
+      ]
+    },
+    {
+      "user_id": "U034",
+      "name": "Samar Mabrouk",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C009-02 at 10:27 on 2026-11-26 [mail_events.csv#1551]",
+        "opened C009-02 at 12:01 on 2026-11-26 [mail_events.csv#1758]",
+        "reported C009-02 at 12:19 on 2026-11-26 [mail_events.csv#1782]"
+      ]
+    },
+    {
+      "user_id": "U035",
+      "name": "Moez Mansouri",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C022-02 at 09:37 on 2026-11-26 [mail_events.csv#1369]",
+        "opened C022-02 at 11:40 on 2026-11-26 [mail_events.csv#1715]"
+      ]
+    },
+    {
+      "user_id": "U036",
+      "name": "Sonia Karoui",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C017 at 09:22 on 2026-11-26 [mail_events.csv#1284]",
+        "opened C017 at 10:42 on 2026-11-26 [mail_events.csv#1612]"
+      ]
+    },
+    {
+      "user_id": "U038",
+      "name": "Dorra Hammami",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C005 at 09:14 on 2026-11-26 [mail_events.csv#1203]"
+      ]
+    },
+    {
+      "user_id": "U039",
+      "name": "Hichem Saidi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C081 at 09:15 on 2026-11-26 [mail_events.csv#1217]",
+        "opened C081 at 10:31 on 2026-11-26 [mail_events.csv#1570]"
+      ]
+    },
+    {
+      "user_id": "U041",
+      "name": "Mariem Hamdi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C052-02 at 10:31 on 2026-11-26 [mail_events.csv#1568]",
+        "opened C052-02 at 11:18 on 2026-11-26 [mail_events.csv#1692]"
+      ]
+    },
+    {
+      "user_id": "U042",
+      "name": "Yasmine Mejri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C041 at 09:20 on 2026-11-26 [mail_events.csv#1254]"
+      ]
+    },
+    {
+      "user_id": "U043",
+      "name": "Lamia Ayari",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C001-02 at 10:25 on 2026-11-26 [mail_events.csv#1542]",
+        "opened C001-02 at 11:48 on 2026-11-26 [mail_events.csv#1732]"
+      ]
+    },
+    {
+      "user_id": "U044",
+      "name": "Salma Rekik",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C049-02 at 10:18 on 2026-11-26 [mail_events.csv#1521]"
+      ]
+    },
+    {
+      "user_id": "U045",
+      "name": "Rached Zouari",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C014 at 09:19 on 2026-11-26 [mail_events.csv#1249]",
+        "opened C014 at 10:06 on 2026-11-26 [mail_events.csv#1478]"
+      ]
+    },
+    {
+      "user_id": "U046",
+      "name": "Rania Marzouki",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C091-02 at 09:33 on 2026-11-26 [mail_events.csv#1356]"
+      ]
+    },
+    {
+      "user_id": "U049",
+      "name": "Ahlem Rekik",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C007 at 09:15 on 2026-11-26 [mail_events.csv#1215]"
+      ]
+    },
+    {
+      "user_id": "U050",
+      "name": "Ahlem Jlassi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C081-02 at 09:21 on 2026-11-26 [mail_events.csv#1269]"
+      ]
+    },
+    {
+      "user_id": "U051",
+      "name": "Amira Ayari",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C058-01 at 09:19 on 2026-11-26 [mail_events.csv#1250]",
+        "opened C058-01 at 09:32 on 2026-11-26 [mail_events.csv#1352]"
+      ]
+    },
+    {
+      "user_id": "U053",
+      "name": "Ghazi Mabrouk",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C004-02 at 10:11 on 2026-11-26 [mail_events.csv#1501]"
+      ]
+    },
+    {
+      "user_id": "U054",
+      "name": "Habib Ben Hassen",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C092 at 09:23 on 2026-11-26 [mail_events.csv#1291]",
+        "opened C092 at 10:42 on 2026-11-26 [mail_events.csv#1614]"
+      ]
+    },
+    {
+      "user_id": "U055",
+      "name": "Cyrine Ouertani",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C084-01 at 10:11 on 2026-11-26 [mail_events.csv#1502]"
+      ]
+    },
+    {
+      "user_id": "U056",
+      "name": "Nizar Cherif",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C052 at 09:13 on 2026-11-26 [mail_events.csv#1198]"
+      ]
+    },
+    {
+      "user_id": "U057",
+      "name": "Chokri Dridi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C085-02 at 10:35 on 2026-11-26 [mail_events.csv#1584]",
+        "opened C085-02 at 11:45 on 2026-11-26 [mail_events.csv#1722]"
+      ]
+    },
+    {
+      "user_id": "U058",
+      "name": "Mehdi Gabsi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C070-01 at 09:39 on 2026-11-26 [mail_events.csv#1375]",
+        "opened C070-01 at 11:46 on 2026-11-26 [mail_events.csv#1724]"
+      ]
+    },
+    {
+      "user_id": "U059",
+      "name": "Rahma Rekik",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C019-02 at 10:29 on 2026-11-26 [mail_events.csv#1562]",
+        "opened C019-02 at 12:44 on 2026-11-26 [mail_events.csv#1814]"
+      ]
+    },
+    {
+      "user_id": "U060",
+      "name": "Nadia Abidi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C082 at 09:15 on 2026-11-26 [mail_events.csv#1218]"
+      ]
+    },
+    {
+      "user_id": "U062",
+      "name": "Syrine Mejri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C017-02 at 10:18 on 2026-11-26 [mail_events.csv#1518]"
+      ]
+    },
+    {
+      "user_id": "U063",
+      "name": "Sarra Karoui",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C035-01 at 09:50 on 2026-11-26 [mail_events.csv#1427]"
+      ]
+    },
+    {
+      "user_id": "U064",
+      "name": "Fatma Triki",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C024 at 09:27 on 2026-11-26 [mail_events.csv#1326]"
+      ]
+    },
+    {
+      "user_id": "U065",
+      "name": "Chokri Ben Romdhane",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C089-02 at 09:48 on 2026-11-26 [mail_events.csv#1414]",
+        "opened C089-02 at 10:40 on 2026-11-26 [mail_events.csv#1606]"
+      ]
+    },
+    {
+      "user_id": "U066",
+      "name": "Meriem Cherif",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C073-02 at 09:52 on 2026-11-26 [mail_events.csv#1440]"
+      ]
+    },
+    {
+      "user_id": "U067",
+      "name": "Rania Rekik",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C096-01 at 10:21 on 2026-11-26 [mail_events.csv#1528]",
+        "opened C096-01 at 11:13 on 2026-11-26 [mail_events.csv#1679]"
+      ]
+    },
+    {
+      "user_id": "U068",
+      "name": "Salma Triki",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C092-02 at 09:50 on 2026-11-26 [mail_events.csv#1429]"
+      ]
+    },
+    {
+      "user_id": "U069",
+      "name": "Nizar Bouazizi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C063-01 at 10:29 on 2026-11-26 [mail_events.csv#1561]",
+        "opened C063-01 at 11:29 on 2026-11-26 [mail_events.csv#1698]"
+      ]
+    },
+    {
+      "user_id": "U070",
+      "name": "Chokri Ben Hassen",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C087-02 at 10:27 on 2026-11-26 [mail_events.csv#1553]"
+      ]
+    },
+    {
+      "user_id": "U071",
+      "name": "Cyrine Mabrouk",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C044-01 at 10:06 on 2026-11-26 [mail_events.csv#1481]"
+      ]
+    },
+    {
+      "user_id": "U072",
+      "name": "Ahmed Kefi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C029-01 at 09:20 on 2026-11-26 [mail_events.csv#1256]",
+        "opened C029-01 at 10:08 on 2026-11-26 [mail_events.csv#1493]"
+      ]
+    },
+    {
+      "user_id": "U073",
+      "name": "Dorra Ayari",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C013-01 at 09:20 on 2026-11-26 [mail_events.csv#1255]",
+        "opened C013-01 at 09:29 on 2026-11-26 [mail_events.csv#1336]"
+      ]
+    },
+    {
+      "user_id": "U074",
+      "name": "Tarek Bouazizi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C054 at 09:14 on 2026-11-26 [mail_events.csv#1204]"
+      ]
+    },
+    {
+      "user_id": "U075",
+      "name": "Yasmine Chaabane",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C084 at 09:17 on 2026-11-26 [mail_events.csv#1232]",
+        "opened C084 at 11:31 on 2026-11-26 [mail_events.csv#1702]"
+      ]
+    },
+    {
+      "user_id": "U076",
+      "name": "Lamia Maaloul",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C051-01 at 09:52 on 2026-11-26 [mail_events.csv#1438]"
+      ]
+    },
+    {
+      "user_id": "U077",
+      "name": "Ahmed Sassi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C078-01 at 09:22 on 2026-11-26 [mail_events.csv#1279]"
+      ]
+    },
+    {
+      "user_id": "U078",
+      "name": "Aymen Ben Youssef",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C002 at 09:13 on 2026-11-26 [mail_events.csv#1197]",
+        "opened C002 at 09:40 on 2026-11-26 [mail_events.csv#1376]"
+      ]
+    },
+    {
+      "user_id": "U079",
+      "name": "Rania Zouari",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C036-02 at 09:22 on 2026-11-26 [mail_events.csv#1280]",
+        "opened C036-02 at 09:41 on 2026-11-26 [mail_events.csv#1383]"
+      ]
+    },
+    {
+      "user_id": "U080",
+      "name": "Fatma Ben Ammar",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C061-02 at 09:44 on 2026-11-26 [mail_events.csv#1396]"
+      ]
+    },
+    {
+      "user_id": "U081",
+      "name": "Ines Kefi",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C010-01 at 09:43 on 2026-11-26 [mail_events.csv#1393]"
+      ]
+    },
+    {
+      "user_id": "U082",
+      "name": "Khaled Zouari",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C015-01 at 09:57 on 2026-11-26 [mail_events.csv#1453]"
+      ]
+    },
+    {
+      "user_id": "U083",
+      "name": "Fatma Mejri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C004-01 at 10:02 on 2026-11-26 [mail_events.csv#1471]"
+      ]
+    },
+    {
+      "user_id": "U084",
+      "name": "Dorra Belhaj",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C030-02 at 09:26 on 2026-11-26 [mail_events.csv#1321]"
+      ]
+    },
+    {
+      "user_id": "U085",
+      "name": "Syrine Ben Salah",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C010-02 at 10:32 on 2026-11-26 [mail_events.csv#1574]"
+      ]
+    },
+    {
+      "user_id": "U086",
+      "name": "Habib Ayari",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C042 at 09:23 on 2026-11-26 [mail_events.csv#1293]",
+        "opened C042 at 10:40 on 2026-11-26 [mail_events.csv#1603]"
+      ]
+    },
+    {
+      "user_id": "U087",
+      "name": "Walid Gharbi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C057 at 09:16 on 2026-11-26 [mail_events.csv#1222]",
+        "opened C057 at 09:20 on 2026-11-26 [mail_events.csv#1261]"
+      ]
+    },
+    {
+      "user_id": "U088",
+      "name": "Olfa Souissi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C080-01 at 09:48 on 2026-11-26 [mail_events.csv#1416]"
+      ]
+    },
+    {
+      "user_id": "U090",
+      "name": "Emna Dridi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C082-02 at 10:02 on 2026-11-26 [mail_events.csv#1470]",
+        "opened C082-02 at 11:09 on 2026-11-26 [mail_events.csv#1674]"
+      ]
+    },
+    {
+      "user_id": "U091",
+      "name": "Chokri Abidi",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C003-02 at 10:40 on 2026-11-26 [mail_events.csv#1604]",
+        "opened C003-02 at 12:18 on 2026-11-26 [mail_events.csv#1781]"
+      ]
+    },
+    {
+      "user_id": "U092",
+      "name": "Asma Gabsi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C055-02 at 10:31 on 2026-11-26 [mail_events.csv#1572]"
+      ]
+    },
+    {
+      "user_id": "U093",
+      "name": "Hanen Nasri",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C096-02 at 10:18 on 2026-11-26 [mail_events.csv#1523]",
+        "opened C096-02 at 12:27 on 2026-11-26 [mail_events.csv#1796]"
+      ]
+    },
+    {
+      "user_id": "U095",
+      "name": "Tarek Mabrouk",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C100-02 at 09:12 on 2026-11-26 [mail_events.csv#1189]",
+        "opened C100-02 at 11:35 on 2026-11-26 [mail_events.csv#1709]"
+      ]
+    },
+    {
+      "user_id": "U097",
+      "name": "Mehdi Hammami",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C085 at 09:18 on 2026-11-26 [mail_events.csv#1238]"
+      ]
+    },
+    {
+      "user_id": "U098",
+      "name": "Mehdi Dridi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C024-01 at 10:41 on 2026-11-26 [mail_events.csv#1611]"
+      ]
+    },
+    {
+      "user_id": "U099",
+      "name": "Ghazi Karoui",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C037-01 at 10:12 on 2026-11-26 [mail_events.csv#1504]",
+        "opened C037-01 at 11:17 on 2026-11-26 [mail_events.csv#1690]"
+      ]
+    },
+    {
+      "user_id": "U100",
+      "name": "Adel Jebali",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C070 at 09:24 on 2026-11-26 [mail_events.csv#1299]"
+      ]
+    },
+    {
+      "user_id": "U101",
+      "name": "Mouna Jebali",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C096 at 09:25 on 2026-11-26 [mail_events.csv#1305]"
+      ]
+    },
+    {
+      "user_id": "U102",
+      "name": "Tarek Karoui",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C083-01 at 09:50 on 2026-11-26 [mail_events.csv#1432]",
+        "opened C083-01 at 11:57 on 2026-11-26 [mail_events.csv#1753]"
+      ]
+    },
+    {
+      "user_id": "U103",
+      "name": "Emna Sassi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C003-01 at 10:06 on 2026-11-26 [mail_events.csv#1480]",
+        "opened C003-01 at 11:13 on 2026-11-26 [mail_events.csv#1680]"
+      ]
+    },
+    {
+      "user_id": "U104",
+      "name": "Walid Dridi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C016-02 at 09:44 on 2026-11-26 [mail_events.csv#1399]",
+        "opened C016-02 at 10:49 on 2026-11-26 [mail_events.csv#1629]"
+      ]
+    },
+    {
+      "user_id": "U105",
+      "name": "Sonia Louati",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C034 at 09:16 on 2026-11-26 [mail_events.csv#1223]",
+        "opened C034 at 11:06 on 2026-11-26 [mail_events.csv#1669]"
+      ]
+    },
+    {
+      "user_id": "U106",
+      "name": "Meriem Khemiri",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C053-01 at 10:26 on 2026-11-26 [mail_events.csv#1546]"
+      ]
+    },
+    {
+      "user_id": "U107",
+      "name": "Hatem Abidi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C076-02 at 10:36 on 2026-11-26 [mail_events.csv#1589]"
+      ]
+    },
+    {
+      "user_id": "U108",
+      "name": "Aymen Triki",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C031-01 at 09:45 on 2026-11-26 [mail_events.csv#1406]",
+        "opened C031-01 at 12:00 on 2026-11-26 [mail_events.csv#1756]"
+      ]
+    },
+    {
+      "user_id": "U109",
+      "name": "Mariem Nasri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C028-01 at 10:40 on 2026-11-26 [mail_events.csv#1602]"
+      ]
+    },
+    {
+      "user_id": "U110",
+      "name": "Raouf Ouertani",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C012 at 09:18 on 2026-11-26 [mail_events.csv#1237]"
+      ]
+    },
+    {
+      "user_id": "U111",
+      "name": "Ahlem Nasri",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C094-01 at 09:58 on 2026-11-26 [mail_events.csv#1460]"
+      ]
+    },
+    {
+      "user_id": "U112",
+      "name": "Sonia Hamdi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C040-01 at 09:14 on 2026-11-26 [mail_events.csv#1200]",
+        "opened C040-01 at 09:43 on 2026-11-26 [mail_events.csv#1394]"
+      ]
+    },
+    {
+      "user_id": "U114",
+      "name": "Lotfi Louati",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C062-01 at 10:07 on 2026-11-26 [mail_events.csv#1484]",
+        "opened C062-01 at 10:40 on 2026-11-26 [mail_events.csv#1601]"
+      ]
+    },
+    {
+      "user_id": "U115",
+      "name": "Mariem Abidi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C025 at 09:30 on 2026-11-26 [mail_events.csv#1339]",
+        "opened C025 at 10:05 on 2026-11-26 [mail_events.csv#1473]"
+      ]
+    },
+    {
+      "user_id": "U116",
+      "name": "Souad Ouertani",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C071-01 at 09:44 on 2026-11-26 [mail_events.csv#1400]"
+      ]
+    },
+    {
+      "user_id": "U117",
+      "name": "Imen Ferchichi",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C040-02 at 09:24 on 2026-11-26 [mail_events.csv#1303]"
+      ]
+    },
+    {
+      "user_id": "U118",
+      "name": "Skander Cherif",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C050 at 09:30 on 2026-11-26 [mail_events.csv#1340]"
+      ]
+    },
+    {
+      "user_id": "U119",
+      "name": "Aymen Rekik",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C039-01 at 10:41 on 2026-11-26 [mail_events.csv#1607]"
+      ]
+    },
+    {
+      "user_id": "U121",
+      "name": "Khadija Hamdi",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C064-01 at 10:31 on 2026-11-26 [mail_events.csv#1567]",
+        "opened C064-01 at 13:01 on 2026-11-26 [mail_events.csv#1827]"
+      ]
+    },
+    {
+      "user_id": "U122",
+      "name": "Souad Ben Hassen",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C060-02 at 10:33 on 2026-11-26 [mail_events.csv#1578]",
+        "opened C060-02 at 10:35 on 2026-11-26 [mail_events.csv#1585]"
+      ]
+    },
+    {
+      "user_id": "U124",
+      "name": "Tarek Ben Hassen",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C018 at 09:24 on 2026-11-26 [mail_events.csv#1298]"
+      ]
+    },
+    {
+      "user_id": "U125",
+      "name": "Nadia Mejri",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C031 at 09:14 on 2026-11-26 [mail_events.csv#1209]"
+      ]
+    },
+    {
+      "user_id": "U126",
+      "name": "Skander Chaabane",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C046 at 09:27 on 2026-11-26 [mail_events.csv#1322]"
+      ]
+    },
+    {
+      "user_id": "U127",
+      "name": "Khaled Rekik",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C099 at 09:28 on 2026-11-26 [mail_events.csv#1330]",
+        "opened C099 at 10:30 on 2026-11-26 [mail_events.csv#1563]"
+      ]
+    },
+    {
+      "user_id": "U128",
+      "name": "Hatem Jebali",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C083 at 09:16 on 2026-11-26 [mail_events.csv#1225]"
+      ]
+    },
+    {
+      "user_id": "U129",
+      "name": "Anis Ben Romdhane",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C018-02 at 10:25 on 2026-11-26 [mail_events.csv#1543]"
+      ]
+    },
+    {
+      "user_id": "U131",
+      "name": "Syrine Louati",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C037-02 at 10:27 on 2026-11-26 [mail_events.csv#1549]"
+      ]
+    },
+    {
+      "user_id": "U133",
+      "name": "Salma Dridi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C043 at 09:23 on 2026-11-26 [mail_events.csv#1295]"
+      ]
+    },
+    {
+      "user_id": "U134",
+      "name": "Chokri Cherif",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C044 at 09:24 on 2026-11-26 [mail_events.csv#1300]",
+        "opened C044 at 11:43 on 2026-11-26 [mail_events.csv#1719]"
+      ]
+    },
+    {
+      "user_id": "U135",
+      "name": "Hela Hammami",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C036 at 09:17 on 2026-11-26 [mail_events.csv#1230]",
+        "opened C036 at 11:47 on 2026-11-26 [mail_events.csv#1731]"
+      ]
+    },
+    {
+      "user_id": "U136",
+      "name": "Ahmed Triki",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C023-01 at 09:24 on 2026-11-26 [mail_events.csv#1304]",
+        "opened C023-01 at 11:13 on 2026-11-26 [mail_events.csv#1678]",
+        "reported C023-01 at 11:53 on 2026-11-26 [mail_events.csv#1747]"
+      ]
+    },
+    {
+      "user_id": "U137",
+      "name": "Rania Gabsi",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C028-02 at 09:25 on 2026-11-26 [mail_events.csv#1308]",
+        "opened C028-02 at 11:52 on 2026-11-26 [mail_events.csv#1743]"
+      ]
+    },
+    {
+      "user_id": "U138",
+      "name": "Hanen Ouertani",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C076 at 09:12 on 2026-11-26 [mail_events.csv#1187]"
+      ]
+    },
+    {
+      "user_id": "U139",
+      "name": "Hela Ferchichi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C034-02 at 09:37 on 2026-11-26 [mail_events.csv#1364]",
+        "opened C034-02 at 11:51 on 2026-11-26 [mail_events.csv#1742]"
+      ]
+    },
+    {
+      "user_id": "U140",
+      "name": "Rania Hammami",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C035-02 at 10:15 on 2026-11-26 [mail_events.csv#1511]",
+        "opened C035-02 at 12:16 on 2026-11-26 [mail_events.csv#1779]"
+      ]
+    },
+    {
+      "user_id": "U141",
+      "name": "Rahma Mejri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C074 at 09:29 on 2026-11-26 [mail_events.csv#1337]",
+        "opened C074 at 11:32 on 2026-11-26 [mail_events.csv#1706]"
+      ]
+    },
+    {
+      "user_id": "U142",
+      "name": "Oussama Belhaj",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C075-01 at 09:21 on 2026-11-26 [mail_events.csv#1278]",
+        "opened C075-01 at 10:55 on 2026-11-26 [mail_events.csv#1645]"
+      ]
+    },
+    {
+      "user_id": "U143",
+      "name": "Karim Trabelsi",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C026-02 at 10:15 on 2026-11-26 [mail_events.csv#1512]"
+      ]
+    },
+    {
+      "user_id": "U144",
+      "name": "Olfa Zouari",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C022-01 at 10:07 on 2026-11-26 [mail_events.csv#1488]"
+      ]
+    },
+    {
+      "user_id": "U145",
+      "name": "Mohamed Ben Ammar",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C048-01 at 09:50 on 2026-11-26 [mail_events.csv#1433]",
+        "opened C048-01 at 10:27 on 2026-11-26 [mail_events.csv#1552]"
+      ]
+    },
+    {
+      "user_id": "U146",
+      "name": "Nadia Gharbi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C048-02 at 10:09 on 2026-11-26 [mail_events.csv#1496]",
+        "opened C048-02 at 11:03 on 2026-11-26 [mail_events.csv#1660]"
+      ]
+    },
+    {
+      "user_id": "U147",
+      "name": "Samar Louati",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C054-01 at 09:54 on 2026-11-26 [mail_events.csv#1444]"
+      ]
+    },
+    {
+      "user_id": "U149",
+      "name": "Imen Jebali",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C070-02 at 09:54 on 2026-11-26 [mail_events.csv#1445]"
+      ]
+    },
+    {
+      "user_id": "U150",
+      "name": "Wassim Tlili",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C058 at 09:19 on 2026-11-26 [mail_events.csv#1247]",
+        "opened C058 at 09:59 on 2026-11-26 [mail_events.csv#1464]"
+      ]
+    },
+    {
+      "user_id": "U151",
+      "name": "Dorra Trabelsi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C073 at 09:28 on 2026-11-26 [mail_events.csv#1335]",
+        "opened C073 at 10:48 on 2026-11-26 [mail_events.csv#1625]"
+      ]
+    },
+    {
+      "user_id": "U154",
+      "name": "Bilel Hammami",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C075-02 at 09:13 on 2026-11-26 [mail_events.csv#1196]"
+      ]
+    },
+    {
+      "user_id": "U155",
+      "name": "Rania Khemiri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C077-01 at 10:28 on 2026-11-26 [mail_events.csv#1557]"
+      ]
+    },
+    {
+      "user_id": "U156",
+      "name": "Zied Ouertani",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C069 at 09:22 on 2026-11-26 [mail_events.csv#1290]",
+        "opened C069 at 11:31 on 2026-11-26 [mail_events.csv#1703]"
+      ]
+    },
+    {
+      "user_id": "U157",
+      "name": "Nizar Hammami",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C014-02 at 09:16 on 2026-11-26 [mail_events.csv#1224]",
+        "opened C014-02 at 09:30 on 2026-11-26 [mail_events.csv#1348]"
+      ]
+    },
+    {
+      "user_id": "U159",
+      "name": "Karim Hamdi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C029 at 09:13 on 2026-11-26 [mail_events.csv#1195]",
+        "opened C029 at 10:02 on 2026-11-26 [mail_events.csv#1468]"
+      ]
+    },
+    {
+      "user_id": "U160",
+      "name": "Skander Ouertani",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C059-02 at 09:37 on 2026-11-26 [mail_events.csv#1365]",
+        "opened C059-02 at 11:12 on 2026-11-26 [mail_events.csv#1675]"
+      ]
+    },
+    {
+      "user_id": "U161",
+      "name": "Anis Bouslama",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C087-01 at 09:13 on 2026-11-26 [mail_events.csv#1193]",
+        "opened C087-01 at 09:42 on 2026-11-26 [mail_events.csv#1388]"
+      ]
+    },
+    {
+      "user_id": "U162",
+      "name": "Mariem Rekik",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C098-02 at 10:38 on 2026-11-26 [mail_events.csv#1596]",
+        "opened C098-02 at 11:48 on 2026-11-26 [mail_events.csv#1737]"
+      ]
+    },
+    {
+      "user_id": "U163",
+      "name": "Mouna Nasri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C051-02 at 09:41 on 2026-11-26 [mail_events.csv#1385]",
+        "opened C051-02 at 10:43 on 2026-11-26 [mail_events.csv#1619]"
+      ]
+    },
+    {
+      "user_id": "U164",
+      "name": "Yasmine Sassi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C064 at 09:22 on 2026-11-26 [mail_events.csv#1281]"
+      ]
+    },
+    {
+      "user_id": "U165",
+      "name": "Rania Abidi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C062 at 09:21 on 2026-11-26 [mail_events.csv#1270]",
+        "opened C062 at 09:50 on 2026-11-26 [mail_events.csv#1430]"
+      ]
+    },
+    {
+      "user_id": "U166",
+      "name": "Hanen Bouazizi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C001 at 09:12 on 2026-11-26 [mail_events.csv#1184]",
+        "opened C001 at 09:31 on 2026-11-26 [mail_events.csv#1350]"
+      ]
+    },
+    {
+      "user_id": "U167",
+      "name": "Yasmine Louati",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C076-01 at 10:14 on 2026-11-26 [mail_events.csv#1510]"
+      ]
+    },
+    {
+      "user_id": "U168",
+      "name": "Oussama Mansouri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C015-02 at 09:21 on 2026-11-26 [mail_events.csv#1272]"
+      ]
+    },
+    {
+      "user_id": "U169",
+      "name": "Oussama Ouertani",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C067-02 at 10:31 on 2026-11-26 [mail_events.csv#1571]"
+      ]
+    },
+    {
+      "user_id": "U170",
+      "name": "Yasmine Rekik",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C034-01 at 10:09 on 2026-11-26 [mail_events.csv#1495]",
+        "opened C034-01 at 10:19 on 2026-11-26 [mail_events.csv#1524]"
+      ]
+    },
+    {
+      "user_id": "U171",
+      "name": "Syrine Bouslama",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C025-01 at 10:00 on 2026-11-26 [mail_events.csv#1465]",
+        "opened C025-01 at 11:16 on 2026-11-26 [mail_events.csv#1687]"
+      ]
+    },
+    {
+      "user_id": "U172",
+      "name": "Tarek Mansouri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C060-01 at 09:21 on 2026-11-26 [mail_events.csv#1268]",
+        "opened C060-01 at 11:41 on 2026-11-26 [mail_events.csv#1717]",
+        "reported C060-01 at 12:15 on 2026-11-26 [mail_events.csv#1778]"
+      ]
+    },
+    {
+      "user_id": "U173",
+      "name": "Khaled Maaloul",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C094 at 09:23 on 2026-11-26 [mail_events.csv#1296]"
+      ]
+    },
+    {
+      "user_id": "U174",
+      "name": "Fatma Jlassi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C038-01 at 09:25 on 2026-11-26 [mail_events.csv#1307]",
+        "opened C038-01 at 11:54 on 2026-11-26 [mail_events.csv#1749]"
+      ]
+    },
+    {
+      "user_id": "U175",
+      "name": "Syrine Abidi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C077 at 09:14 on 2026-11-26 [mail_events.csv#1205]",
+        "opened C077 at 09:42 on 2026-11-26 [mail_events.csv#1389]"
+      ]
+    },
+    {
+      "user_id": "U176",
+      "name": "Yasmine Ben Youssef",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C051 at 09:12 on 2026-11-26 [mail_events.csv#1186]"
+      ]
+    },
+    {
+      "user_id": "U177",
+      "name": "Fares Hamdi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C045-01 at 09:34 on 2026-11-26 [mail_events.csv#1360]",
+        "opened C045-01 at 10:55 on 2026-11-26 [mail_events.csv#1643]"
+      ]
+    },
+    {
+      "user_id": "U178",
+      "name": "Zied Ferchichi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C098-01 at 09:24 on 2026-11-26 [mail_events.csv#1301]",
+        "opened C098-01 at 11:25 on 2026-11-26 [mail_events.csv#1696]"
+      ]
+    },
+    {
+      "user_id": "U179",
+      "name": "Chokri Ouertani",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C085-01 at 09:53 on 2026-11-26 [mail_events.csv#1441]",
+        "opened C085-01 at 12:18 on 2026-11-26 [mail_events.csv#1780]"
+      ]
+    },
+    {
+      "user_id": "U180",
+      "name": "Lotfi Kefi",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C056-02 at 10:20 on 2026-11-26 [mail_events.csv#1527]"
+      ]
+    },
+    {
+      "user_id": "U181",
+      "name": "Salma Maaloul",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C078 at 09:14 on 2026-11-26 [mail_events.csv#1208]",
+        "opened C078 at 10:11 on 2026-11-26 [mail_events.csv#1500]"
+      ]
+    },
+    {
+      "user_id": "U182",
+      "name": "Fares Ben Salah",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C047-01 at 09:48 on 2026-11-26 [mail_events.csv#1415]"
+      ]
+    },
+    {
+      "user_id": "U184",
+      "name": "Mohamed Bouazizi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C089-01 at 09:30 on 2026-11-26 [mail_events.csv#1347]",
+        "opened C089-01 at 10:55 on 2026-11-26 [mail_events.csv#1644]"
+      ]
+    },
+    {
+      "user_id": "U185",
+      "name": "Anis Marzouki",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C041-02 at 09:34 on 2026-11-26 [mail_events.csv#1361]"
+      ]
+    },
+    {
+      "user_id": "U187",
+      "name": "Nadia Sassi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C068 at 09:22 on 2026-11-26 [mail_events.csv#1288]",
+        "opened C068 at 09:36 on 2026-11-26 [mail_events.csv#1363]"
+      ]
+    },
+    {
+      "user_id": "U188",
+      "name": "Zied Hammami",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C008 at 09:16 on 2026-11-26 [mail_events.csv#1221]",
+        "opened C008 at 11:00 on 2026-11-26 [mail_events.csv#1651]"
+      ]
+    },
+    {
+      "user_id": "U189",
+      "name": "Sarra Mejri",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C011-01 at 09:42 on 2026-11-26 [mail_events.csv#1386]",
+        "opened C011-01 at 11:56 on 2026-11-26 [mail_events.csv#1752]"
+      ]
+    },
+    {
+      "user_id": "U193",
+      "name": "Salma Haddad",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C047-02 at 10:14 on 2026-11-26 [mail_events.csv#1507]"
+      ]
+    },
+    {
+      "user_id": "U196",
+      "name": "Syrine Maaloul",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C046-01 at 09:12 on 2026-11-26 [mail_events.csv#1188]",
+        "opened C046-01 at 10:08 on 2026-11-26 [mail_events.csv#1491]"
+      ]
+    },
+    {
+      "user_id": "U197",
+      "name": "Asma Hammami",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C059 at 09:20 on 2026-11-26 [mail_events.csv#1257]",
+        "opened C059 at 09:48 on 2026-11-26 [mail_events.csv#1421]"
+      ]
+    },
+    {
+      "user_id": "U198",
+      "name": "Hela Maaloul",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C100 at 09:30 on 2026-11-26 [mail_events.csv#1342]",
+        "opened C100 at 11:39 on 2026-11-26 [mail_events.csv#1713]"
+      ]
+    },
+    {
+      "user_id": "U199",
+      "name": "Moez Karoui",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C068-02 at 10:23 on 2026-11-26 [mail_events.csv#1536]"
+      ]
+    },
+    {
+      "user_id": "U200",
+      "name": "Aymen Sassi",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C095-02 at 09:48 on 2026-11-26 [mail_events.csv#1413]",
+        "opened C095-02 at 10:58 on 2026-11-26 [mail_events.csv#1648]"
+      ]
+    },
+    {
+      "user_id": "U201",
+      "name": "Khadija Bouslama",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C025-02 at 10:09 on 2026-11-26 [mail_events.csv#1497]"
+      ]
+    },
+    {
+      "user_id": "U202",
+      "name": "Asma Ben Hassen",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C043-01 at 10:17 on 2026-11-26 [mail_events.csv#1517]"
+      ]
+    },
+    {
+      "user_id": "U203",
+      "name": "Marouane Ouertani",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C003 at 09:14 on 2026-11-26 [mail_events.csv#1201]",
+        "opened C003 at 10:46 on 2026-11-26 [mail_events.csv#1623]"
+      ]
+    },
+    {
+      "user_id": "U204",
+      "name": "Raouf Ben Youssef",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C006-02 at 09:45 on 2026-11-26 [mail_events.csv#1405]",
+        "opened C006-02 at 10:20 on 2026-11-26 [mail_events.csv#1525]"
+      ]
+    },
+    {
+      "user_id": "U205",
+      "name": "Rahma Jebali",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C057-01 at 10:24 on 2026-11-26 [mail_events.csv#1538]"
+      ]
+    },
+    {
+      "user_id": "U206",
+      "name": "Mouna Gharbi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C027-02 at 10:41 on 2026-11-26 [mail_events.csv#1608]",
+        "opened C027-02 at 11:06 on 2026-11-26 [mail_events.csv#1666]"
+      ]
+    },
+    {
+      "user_id": "U207",
+      "name": "Zied Bouslama",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C039 at 09:18 on 2026-11-26 [mail_events.csv#1241]",
+        "opened C039 at 10:07 on 2026-11-26 [mail_events.csv#1486]"
+      ]
+    },
+    {
+      "user_id": "U208",
+      "name": "Hichem Rekik",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C071 at 09:26 on 2026-11-26 [mail_events.csv#1313]",
+        "opened C071 at 09:42 on 2026-11-26 [mail_events.csv#1391]",
+        "reported C071 at 10:07 on 2026-11-26 [mail_events.csv#1489]"
+      ]
+    },
+    {
+      "user_id": "U209",
+      "name": "Asma Trabelsi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C058-02 at 10:21 on 2026-11-26 [mail_events.csv#1530]"
+      ]
+    },
+    {
+      "user_id": "U210",
+      "name": "Walid Kefi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C012-02 at 10:38 on 2026-11-26 [mail_events.csv#1594]",
+        "opened C012-02 at 10:51 on 2026-11-26 [mail_events.csv#1632]"
+      ]
+    },
+    {
+      "user_id": "U211",
+      "name": "Lamia Louati",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C079-01 at 09:41 on 2026-11-26 [mail_events.csv#1380]"
+      ]
+    },
+    {
+      "user_id": "U213",
+      "name": "Fatma Nasri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C074-01 at 10:14 on 2026-11-26 [mail_events.csv#1509]"
+      ]
+    },
+    {
+      "user_id": "U214",
+      "name": "Asma Maaloul",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C065-02 at 10:36 on 2026-11-26 [mail_events.csv#1586]"
+      ]
+    },
+    {
+      "user_id": "U215",
+      "name": "Mehdi Triki",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C016 at 09:22 on 2026-11-26 [mail_events.csv#1282]",
+        "opened C016 at 11:03 on 2026-11-26 [mail_events.csv#1662]"
+      ]
+    },
+    {
+      "user_id": "U216",
+      "name": "Youssef Jlassi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C048 at 09:28 on 2026-11-26 [mail_events.csv#1327]",
+        "opened C048 at 11:26 on 2026-11-26 [mail_events.csv#1697]"
+      ]
+    },
+    {
+      "user_id": "U217",
+      "name": "Marouane Jlassi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C031-02 at 09:38 on 2026-11-26 [mail_events.csv#1371]",
+        "opened C031-02 at 11:48 on 2026-11-26 [mail_events.csv#1736]"
+      ]
+    },
+    {
+      "user_id": "U218",
+      "name": "Samar Ben Youssef",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C021 at 09:26 on 2026-11-26 [mail_events.csv#1316]"
+      ]
+    },
+    {
+      "user_id": "U219",
+      "name": "Hanen Mejri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C054-02 at 09:19 on 2026-11-26 [mail_events.csv#1251]",
+        "opened C054-02 at 11:14 on 2026-11-26 [mail_events.csv#1683]"
+      ]
+    },
+    {
+      "user_id": "U221",
+      "name": "Imen Mejri",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C016-01 at 10:22 on 2026-11-26 [mail_events.csv#1532]"
+      ]
+    },
+    {
+      "user_id": "U222",
+      "name": "Skander Gharbi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C007-02 at 09:20 on 2026-11-26 [mail_events.csv#1260]",
+        "opened C007-02 at 10:32 on 2026-11-26 [mail_events.csv#1575]"
+      ]
+    },
+    {
+      "user_id": "U223",
+      "name": "Fatma Souissi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C015 at 09:21 on 2026-11-26 [mail_events.csv#1276]",
+        "opened C015 at 09:37 on 2026-11-26 [mail_events.csv#1366]"
+      ]
+    },
+    {
+      "user_id": "U224",
+      "name": "Meriem Gabsi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C030-01 at 09:58 on 2026-11-26 [mail_events.csv#1459]"
+      ]
+    },
+    {
+      "user_id": "U225",
+      "name": "Khaled Sassi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C083-02 at 09:33 on 2026-11-26 [mail_events.csv#1359]",
+        "opened C083-02 at 10:39 on 2026-11-26 [mail_events.csv#1597]"
+      ]
+    },
+    {
+      "user_id": "U226",
+      "name": "Skander Sassi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C011-02 at 09:12 on 2026-11-26 [mail_events.csv#1192]"
+      ]
+    },
+    {
+      "user_id": "U228",
+      "name": "Emna Khemiri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C069-02 at 09:47 on 2026-11-26 [mail_events.csv#1411]"
+      ]
+    },
+    {
+      "user_id": "U229",
+      "name": "Fares Jlassi",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C033-01 at 10:13 on 2026-11-26 [mail_events.csv#1505]",
+        "opened C033-01 at 12:04 on 2026-11-26 [mail_events.csv#1763]"
+      ]
+    },
+    {
+      "user_id": "U230",
+      "name": "Mouna Ben Romdhane",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C095 at 09:24 on 2026-11-26 [mail_events.csv#1297]",
+        "opened C095 at 09:46 on 2026-11-26 [mail_events.csv#1407]"
+      ]
+    },
+    {
+      "user_id": "U231",
+      "name": "Olfa Ayari",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C097 at 09:25 on 2026-11-26 [mail_events.csv#1312]"
+      ]
+    },
+    {
+      "user_id": "U232",
+      "name": "Rahma Bouazizi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C093-02 at 09:40 on 2026-11-26 [mail_events.csv#1378]"
+      ]
+    },
+    {
+      "user_id": "U233",
+      "name": "Marouane Marzouki",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C079 at 09:15 on 2026-11-26 [mail_events.csv#1212]",
+        "opened C079 at 11:41 on 2026-11-26 [mail_events.csv#1716]"
+      ]
+    },
+    {
+      "user_id": "U235",
+      "name": "Ahlem Gabsi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C027 at 09:12 on 2026-11-26 [mail_events.csv#1190]"
+      ]
+    },
+    {
+      "user_id": "U236",
+      "name": "Rania Mansouri",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C078-02 at 10:25 on 2026-11-26 [mail_events.csv#1541]",
+        "opened C078-02 at 11:56 on 2026-11-26 [mail_events.csv#1751]"
+      ]
+    },
+    {
+      "user_id": "U237",
+      "name": "Ahlem Triki",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C072-02 at 09:29 on 2026-11-26 [mail_events.csv#1338]"
+      ]
+    },
+    {
+      "user_id": "U238",
+      "name": "Ahmed Zouari",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C088-01 at 09:52 on 2026-11-26 [mail_events.csv#1439]",
+        "opened C088-01 at 12:07 on 2026-11-26 [mail_events.csv#1767]"
+      ]
+    },
+    {
+      "user_id": "U239",
+      "name": "Habib Tlili",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C001-01 at 09:40 on 2026-11-26 [mail_events.csv#1379]",
+        "opened C001-01 at 12:08 on 2026-11-26 [mail_events.csv#1770]"
+      ]
+    },
+    {
+      "user_id": "U240",
+      "name": "Nour Louati",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C040 at 09:19 on 2026-11-26 [mail_events.csv#1246]",
+        "opened C040 at 11:48 on 2026-11-26 [mail_events.csv#1734]"
+      ]
+    },
+    {
+      "user_id": "U241",
+      "name": "Emna Marzouki",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C038-02 at 09:18 on 2026-11-26 [mail_events.csv#1243]"
+      ]
+    },
+    {
+      "user_id": "U242",
+      "name": "Cyrine Hammami",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C063-02 at 09:45 on 2026-11-26 [mail_events.csv#1403]"
+      ]
+    },
+    {
+      "user_id": "U243",
+      "name": "Dorra Triki",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C013-02 at 09:43 on 2026-11-26 [mail_events.csv#1392]",
+        "opened C013-02 at 09:50 on 2026-11-26 [mail_events.csv#1431]"
+      ]
+    },
+    {
+      "user_id": "U244",
+      "name": "Yasmine Ouertani",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C093-01 at 10:34 on 2026-11-26 [mail_events.csv#1581]"
+      ]
+    },
+    {
+      "user_id": "U245",
+      "name": "Aymen Belhaj",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C049 at 09:28 on 2026-11-26 [mail_events.csv#1333]",
+        "opened C049 at 09:45 on 2026-11-26 [mail_events.csv#1404]"
+      ]
+    },
+    {
+      "user_id": "U246",
+      "name": "Ghazi Hammami",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C019-01 at 09:30 on 2026-11-26 [mail_events.csv#1343]"
+      ]
+    },
+    {
+      "user_id": "U248",
+      "name": "Slim Ben Youssef",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C095-01 at 10:38 on 2026-11-26 [mail_events.csv#1595]",
+        "opened C095-01 at 12:39 on 2026-11-26 [mail_events.csv#1809]"
+      ]
+    },
+    {
+      "user_id": "U249",
+      "name": "Dorra Nasri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C055 at 09:14 on 2026-11-26 [mail_events.csv#1206]",
+        "opened C055 at 10:37 on 2026-11-26 [mail_events.csv#1591]"
+      ]
+    },
+    {
+      "user_id": "U250",
+      "name": "Lamia Bouazizi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C080-02 at 09:30 on 2026-11-26 [mail_events.csv#1345]"
+      ]
+    },
+    {
+      "user_id": "U251",
+      "name": "Asma Triki",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C081-01 at 09:59 on 2026-11-26 [mail_events.csv#1463]"
+      ]
+    },
+    {
+      "user_id": "U252",
+      "name": "Ghazi Tlili",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C006-01 at 09:28 on 2026-11-26 [mail_events.csv#1332]",
+        "opened C006-01 at 09:59 on 2026-11-26 [mail_events.csv#1461]"
+      ]
+    },
+    {
+      "user_id": "U253",
+      "name": "Amira Louati",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C050-02 at 09:37 on 2026-11-26 [mail_events.csv#1367]",
+        "opened C050-02 at 11:44 on 2026-11-26 [mail_events.csv#1720]"
+      ]
+    },
+    {
+      "user_id": "U254",
+      "name": "Hela Triki",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C056-01 at 10:17 on 2026-11-26 [mail_events.csv#1515]",
+        "opened C056-01 at 11:54 on 2026-11-26 [mail_events.csv#1748]"
+      ]
+    },
+    {
+      "user_id": "U255",
+      "name": "Rached Dridi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C056 at 09:16 on 2026-11-26 [mail_events.csv#1220]"
+      ]
+    },
+    {
+      "user_id": "U256",
+      "name": "Rania Mejri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C069-01 at 09:55 on 2026-11-26 [mail_events.csv#1447]",
+        "opened C069-01 at 12:25 on 2026-11-26 [mail_events.csv#1791]"
+      ]
+    },
+    {
+      "user_id": "U257",
+      "name": "Sonia Tlili",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C093 at 09:23 on 2026-11-26 [mail_events.csv#1294]",
+        "opened C093 at 11:13 on 2026-11-26 [mail_events.csv#1676]"
+      ]
+    },
+    {
+      "user_id": "U258",
+      "name": "Cyrine Kefi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C066-01 at 09:23 on 2026-11-26 [mail_events.csv#1292]",
+        "opened C066-01 at 09:41 on 2026-11-26 [mail_events.csv#1384]"
+      ]
+    },
+    {
+      "user_id": "U259",
+      "name": "Asma Mejri",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C045-02 at 10:03 on 2026-11-26 [mail_events.csv#1472]"
+      ]
+    },
+    {
+      "user_id": "U261",
+      "name": "Walid Ben Romdhane",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C065-01 at 09:17 on 2026-11-26 [mail_events.csv#1231]",
+        "opened C065-01 at 09:51 on 2026-11-26 [mail_events.csv#1436]"
+      ]
+    },
+    {
+      "user_id": "U262",
+      "name": "Khaled Ayari",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C032-01 at 09:37 on 2026-11-26 [mail_events.csv#1368]"
+      ]
+    },
+    {
+      "user_id": "U265",
+      "name": "Raouf Abidi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C032 at 09:15 on 2026-11-26 [mail_events.csv#1211]",
+        "opened C032 at 11:06 on 2026-11-26 [mail_events.csv#1671]"
+      ]
+    },
+    {
+      "user_id": "U268",
+      "name": "Wafa Saidi",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C060 at 09:20 on 2026-11-26 [mail_events.csv#1259]",
+        "opened C060 at 09:51 on 2026-11-26 [mail_events.csv#1434]"
+      ]
+    },
+    {
+      "user_id": "U269",
+      "name": "Raouf Hammami",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C052-01 at 09:19 on 2026-11-26 [mail_events.csv#1252]"
+      ]
+    },
+    {
+      "user_id": "U270",
+      "name": "Salma Mansouri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C018-01 at 09:41 on 2026-11-26 [mail_events.csv#1382]"
+      ]
+    },
+    {
+      "user_id": "U271",
+      "name": "Chokri Louati",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C061 at 09:21 on 2026-11-26 [mail_events.csv#1267]",
+        "opened C061 at 09:49 on 2026-11-26 [mail_events.csv#1424]"
+      ]
+    },
+    {
+      "user_id": "U272",
+      "name": "Karim Tlili",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C088-02 at 09:26 on 2026-11-26 [mail_events.csv#1314]",
+        "opened C088-02 at 11:06 on 2026-11-26 [mail_events.csv#1667]"
+      ]
+    },
+    {
+      "user_id": "U273",
+      "name": "Aymen Bouazizi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C100-01 at 09:18 on 2026-11-26 [mail_events.csv#1234]"
+      ]
+    },
+    {
+      "user_id": "U274",
+      "name": "Slim Bouslama",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C067 at 09:22 on 2026-11-26 [mail_events.csv#1287]"
+      ]
+    },
+    {
+      "user_id": "U275",
+      "name": "Meriem Ferchichi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C006 at 09:15 on 2026-11-26 [mail_events.csv#1214]",
+        "opened C006 at 11:02 on 2026-11-26 [mail_events.csv#1656]"
+      ]
+    },
+    {
+      "user_id": "U276",
+      "name": "Adel Ben Youssef",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C063 at 09:21 on 2026-11-26 [mail_events.csv#1274]",
+        "opened C063 at 11:49 on 2026-11-26 [mail_events.csv#1738]"
+      ]
+    },
+    {
+      "user_id": "U277",
+      "name": "Sami Mansouri",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C005-01 at 10:22 on 2026-11-26 [mail_events.csv#1534]"
+      ]
+    },
+    {
+      "user_id": "U278",
+      "name": "Ines Louati",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C002-02 at 09:54 on 2026-11-26 [mail_events.csv#1443]",
+        "opened C002-02 at 11:53 on 2026-11-26 [mail_events.csv#1745]"
+      ]
+    },
+    {
+      "user_id": "U279",
+      "name": "Skander Triki",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C021-01 at 09:45 on 2026-11-26 [mail_events.csv#1401]",
+        "opened C021-01 at 10:08 on 2026-11-26 [mail_events.csv#1492]"
+      ]
+    },
+    {
+      "user_id": "U280",
+      "name": "Slim Jebali",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C072 at 09:26 on 2026-11-26 [mail_events.csv#1317]",
+        "opened C072 at 11:54 on 2026-11-26 [mail_events.csv#1750]"
+      ]
+    },
+    {
+      "user_id": "U281",
+      "name": "Hanen Abidi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C035 at 09:17 on 2026-11-26 [mail_events.csv#1229]",
+        "opened C035 at 11:37 on 2026-11-26 [mail_events.csv#1710]"
+      ]
+    },
+    {
+      "user_id": "U282",
+      "name": "Slim Abidi",
+      "role": "admin",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C014-01 at 09:21 on 2026-11-26 [mail_events.csv#1264]",
+        "opened C014-01 at 09:40 on 2026-11-26 [mail_events.csv#1377]"
+      ]
+    },
+    {
+      "user_id": "U283",
+      "name": "Amira Bouazizi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C020 at 09:25 on 2026-11-26 [mail_events.csv#1309]",
+        "opened C020 at 09:30 on 2026-11-26 [mail_events.csv#1346]"
+      ]
+    },
+    {
+      "user_id": "U284",
+      "name": "Hela Mejri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C072-01 at 10:06 on 2026-11-26 [mail_events.csv#1476]"
+      ]
+    },
+    {
+      "user_id": "U285",
+      "name": "Nadia Hammami",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C047 at 09:27 on 2026-11-26 [mail_events.csv#1324]"
+      ]
+    },
+    {
+      "user_id": "U286",
+      "name": "Yasmine Ayari",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C033 at 09:15 on 2026-11-26 [mail_events.csv#1219]",
+        "opened C033 at 10:42 on 2026-11-26 [mail_events.csv#1617]"
+      ]
+    },
+    {
+      "user_id": "U287",
+      "name": "Yasmine Mansouri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C099-01 at 10:09 on 2026-11-26 [mail_events.csv#1498]",
+        "opened C099-01 at 12:34 on 2026-11-26 [mail_events.csv#1805]",
+        "reported C099-01 at 12:41 on 2026-11-26 [mail_events.csv#1811]"
+      ]
+    },
+    {
+      "user_id": "U288",
+      "name": "Dorra Kefi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C087 at 09:20 on 2026-11-26 [mail_events.csv#1262]",
+        "opened C087 at 11:07 on 2026-11-26 [mail_events.csv#1673]"
+      ]
+    },
+    {
+      "user_id": "U289",
+      "name": "Mohamed Jlassi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C066 at 09:22 on 2026-11-26 [mail_events.csv#1286]"
+      ]
+    },
+    {
+      "user_id": "U290",
+      "name": "Hichem Mejri",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C023 at 09:27 on 2026-11-26 [mail_events.csv#1323]"
+      ]
+    },
+    {
+      "user_id": "U291",
+      "name": "Amira Kefi",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C086-01 at 10:41 on 2026-11-26 [mail_events.csv#1609]",
+        "opened C086-01 at 12:38 on 2026-11-26 [mail_events.csv#1808]"
+      ]
+    },
+    {
+      "user_id": "U292",
+      "name": "Fatma Rekik",
+      "role": "reception",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C082-01 at 09:45 on 2026-11-26 [mail_events.csv#1402]"
+      ]
+    },
+    {
+      "user_id": "U293",
+      "name": "Syrine Bouazizi",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C088 at 09:21 on 2026-11-26 [mail_events.csv#1265]"
+      ]
+    },
+    {
+      "user_id": "U295",
+      "name": "Oussama Jlassi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C061-01 at 09:21 on 2026-11-26 [mail_events.csv#1266]"
+      ]
+    },
+    {
+      "user_id": "U296",
+      "name": "Rahma Abidi",
+      "role": "doctor",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C012-01 at 09:21 on 2026-11-26 [mail_events.csv#1273]"
+      ]
+    },
+    {
+      "user_id": "U297",
+      "name": "Asma Louati",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C046-02 at 10:05 on 2026-11-26 [mail_events.csv#1474]",
+        "opened C046-02 at 10:48 on 2026-11-26 [mail_events.csv#1627]"
+      ]
+    },
+    {
+      "user_id": "U298",
+      "name": "Amira Ben Youssef",
+      "role": "pharmacy",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C028 at 09:13 on 2026-11-26 [mail_events.csv#1194]",
+        "opened C028 at 09:16 on 2026-11-26 [mail_events.csv#1226]"
+      ]
+    },
+    {
+      "user_id": "U299",
+      "name": "Fares Zouari",
+      "role": "nurse",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C009 at 09:16 on 2026-11-26 [mail_events.csv#1227]"
+      ]
+    },
+    {
+      "user_id": "U300",
+      "name": "Tarek Triki",
+      "role": "lab",
+      "status": "received",
+      "risk": "low",
+      "evidence": [
+        "received C033-02 at 09:31 on 2026-11-26 [mail_events.csv#1349]"
       ]
     }
   ],
   "timeline": [
     {
-      "time": "2026-11-24T08:58:12",
-      "event": "First campaign email delivered",
-      "evidence": "C001-01 [mail_events.csv#1]"
+      "time": "2026-11-26T09:12:00",
+      "event": "First campaign email delivered (C001 to U166)",
+      "evidence": "C001 [mail_events.csv#1184]"
     },
     {
-      "time": "2026-11-24T09:06:40",
-      "event": "First click on the fake CNAM link",
-      "evidence": "C001-19 [mail_events.csv#498]"
+      "time": "2026-11-26T09:33:16",
+      "event": "First click on the fake link (U096)",
+      "evidence": "C026 [mail_events.csv#1357]"
     },
     {
-      "time": "2026-11-24T09:09:02",
-      "event": "First password submitted (patient zero: U077)",
-      "evidence": "proxy.csv#228"
+      "time": "2026-11-26T09:58:16",
+      "event": "U192 gave their password on the fake site (patient zero)",
+      "evidence": "[proxy.csv#1633]"
     },
     {
-      "time": "2026-11-24T09:31:15",
-      "event": "U150 reports the email to IT",
-      "evidence": "C003-07 [mail_events.csv#702]"
+      "time": "2026-11-26T10:07:40",
+      "event": "U208 reports the email to IT (6 reports in total)",
+      "evidence": "C071 [mail_events.csv#1489]"
     },
     {
-      "time": "2026-11-25T02:07:33",
-      "event": "U042 logs in from Sfax on a new device",
-      "evidence": "auth.csv#1880"
+      "time": "2026-11-26T10:33:52",
+      "event": "U191 gave their password on the fake site",
+      "evidence": "[proxy.csv#1665]"
     },
     {
-      "time": "2026-11-25T02:15:10",
-      "event": "U042 exports patient files",
-      "evidence": "ehr_access.csv#4021"
+      "time": "2026-11-26T10:41:50",
+      "event": "U186 gave their password on the fake site",
+      "evidence": "[proxy.csv#1675]"
+    },
+    {
+      "time": "2026-11-26T10:41:58",
+      "event": "Last of 300 campaign emails delivered",
+      "evidence": "C024-01 [mail_events.csv#1611]"
+    },
+    {
+      "time": "2026-11-26T10:45:35",
+      "event": "U264 gave their password on the fake site",
+      "evidence": "[proxy.csv#1683]"
+    },
+    {
+      "time": "2026-11-26T10:49:02",
+      "event": "U130 gave their password on the fake site",
+      "evidence": "[proxy.csv#1688]"
+    },
+    {
+      "time": "2026-11-26T10:50:22",
+      "event": "U052 gave their password on the fake site",
+      "evidence": "[proxy.csv#1690]"
+    },
+    {
+      "time": "2026-11-26T12:04:13",
+      "event": "U024 gave their password on the fake site",
+      "evidence": "[proxy.csv#1757]"
+    },
+    {
+      "time": "2026-11-27T02:09:29",
+      "event": "Failed login to U024 from Sfax on LAPTOP-7Q2K9X (outside shift (02:09), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt)",
+      "evidence": "[auth.csv#3182]"
+    },
+    {
+      "time": "2026-11-27T02:10:00",
+      "event": "Successful login to U024 from Sfax on LAPTOP-7Q2K9X (outside shift (02:10), new city Sfax, new device LAPTOP-7Q2K9X)",
+      "evidence": "[auth.csv#3183]"
+    },
+    {
+      "time": "2026-11-27T02:11:47",
+      "event": "U024 account starts opening patient files (11 patients)",
+      "evidence": "[ehr_access.csv#3606]"
+    },
+    {
+      "time": "2026-11-27T02:12:03",
+      "event": "U024 account exports patient files (3 exports)",
+      "evidence": "[ehr_access.csv#3607]"
+    },
+    {
+      "time": "2026-11-27T02:30:50",
+      "event": "Failed login to U186 from Sfax on LAPTOP-7Q2K9X (outside shift (02:30), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt)",
+      "evidence": "[auth.csv#3186]"
+    },
+    {
+      "time": "2026-11-27T02:31:13",
+      "event": "Successful login to U186 from Sfax on LAPTOP-7Q2K9X (outside shift (02:31), new city Sfax, new device LAPTOP-7Q2K9X)",
+      "evidence": "[auth.csv#3188]"
+    },
+    {
+      "time": "2026-11-27T02:32:35",
+      "event": "U186 account starts opening patient files (16 patients)",
+      "evidence": "[ehr_access.csv#3630]"
+    },
+    {
+      "time": "2026-11-27T02:32:47",
+      "event": "U186 account exports patient files (4 exports)",
+      "evidence": "[ehr_access.csv#3631]"
     }
   ],
   "patients_accessed": [
     {
-      "patient_id": "P017",
+      "patient_id": "P238",
       "sensitivity": "high",
-      "by_user": "U042",
-      "time": "2026-11-25T02:15:10"
+      "by_user": "U024",
+      "time": "2026-11-27T02:11:47"
     },
     {
-      "patient_id": "P203",
+      "patient_id": "P201",
+      "sensitivity": "high",
+      "by_user": "U024",
+      "time": "2026-11-27T02:17:57"
+    },
+    {
+      "patient_id": "P172",
+      "sensitivity": "high",
+      "by_user": "U024",
+      "time": "2026-11-27T02:19:16"
+    },
+    {
+      "patient_id": "P146",
+      "sensitivity": "high",
+      "by_user": "U024",
+      "time": "2026-11-27T02:19:57"
+    },
+    {
+      "patient_id": "P020",
+      "sensitivity": "high",
+      "by_user": "U024",
+      "time": "2026-11-27T02:22:43"
+    },
+    {
+      "patient_id": "P123",
+      "sensitivity": "high",
+      "by_user": "U024",
+      "time": "2026-11-27T02:27:13"
+    },
+    {
+      "patient_id": "P021",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:36:29"
+    },
+    {
+      "patient_id": "P228",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:39:23"
+    },
+    {
+      "patient_id": "P293",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:41:47"
+    },
+    {
+      "patient_id": "P091",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:43:48"
+    },
+    {
+      "patient_id": "P202",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:45:00"
+    },
+    {
+      "patient_id": "P022",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:51:18"
+    },
+    {
+      "patient_id": "P229",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:53:45"
+    },
+    {
+      "patient_id": "P221",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:55:19"
+    },
+    {
+      "patient_id": "P281",
+      "sensitivity": "high",
+      "by_user": "U186",
+      "time": "2026-11-27T02:56:26"
+    },
+    {
+      "patient_id": "P063",
       "sensitivity": "medium",
-      "by_user": "U042",
-      "time": "2026-11-25T02:16:02"
+      "by_user": "U024",
+      "time": "2026-11-27T02:14:12"
     },
     {
-      "patient_id": "P088",
-      "sensitivity": "high",
-      "by_user": "U118",
-      "time": "2026-11-25T02:24:47"
+      "patient_id": "P292",
+      "sensitivity": "medium",
+      "by_user": "U024",
+      "time": "2026-11-27T02:20:44"
+    },
+    {
+      "patient_id": "P212",
+      "sensitivity": "medium",
+      "by_user": "U024",
+      "time": "2026-11-27T02:24:55"
+    },
+    {
+      "patient_id": "P251",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:32:35"
+    },
+    {
+      "patient_id": "P110",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:34:36"
+    },
+    {
+      "patient_id": "P274",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:35:53"
+    },
+    {
+      "patient_id": "P061",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:37:53"
+    },
+    {
+      "patient_id": "P142",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:46:38"
+    },
+    {
+      "patient_id": "P083",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:48:02"
+    },
+    {
+      "patient_id": "P285",
+      "sensitivity": "medium",
+      "by_user": "U186",
+      "time": "2026-11-27T02:50:18"
+    },
+    {
+      "patient_id": "P097",
+      "sensitivity": "low",
+      "by_user": "U024",
+      "time": "2026-11-27T02:15:31"
+    },
+    {
+      "patient_id": "P206",
+      "sensitivity": "low",
+      "by_user": "U024",
+      "time": "2026-11-27T02:16:53"
     }
   ],
   "actions": [
     {
       "id": "A1",
       "priority": 1,
-      "title": "Disable U042 and U118 and revoke their sessions",
-      "why": "Abused at 02:00 from Sfax [auth.csv#1880, auth.csv#1884]"
+      "title": "Disable accounts U024, U186 and revoke all their active sessions",
+      "why": "Logged in at night from Sfax on an unknown device after giving their password to the fake site [auth.csv#3182, auth.csv#3183, auth.csv#3186, auth.csv#3188]"
     },
     {
       "id": "A2",
       "priority": 2,
-      "title": "Reset passwords of the 7 users who submitted credentials",
-      "why": "Credentials sent to the fake site [proxy.csv#228]"
+      "title": "Block attacker IP 198.51.100.23 at the firewall and VPN",
+      "why": "Source of the abusive logins [auth.csv#3182, auth.csv#3183]"
     },
     {
       "id": "A3",
       "priority": 3,
-      "title": "Purge the 300 campaign emails from all mailboxes",
-      "why": "Campaign still in inboxes [C003-07]"
+      "title": "Reset the passwords of the 7 users who submitted credentials and enforce MFA for them",
+      "why": "Credentials were typed into the fake CNAM page [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]"
     },
     {
       "id": "A4",
       "priority": 4,
-      "title": "Block cnam-mise-a-jour.example at the proxy",
-      "why": "Phishing domain [proxy.csv#228]"
+      "title": "Purge the 300 campaign emails from every mailbox",
+      "why": "Same campaign as the reported email, 09:12-10:41 [C071] C001 [mail_events.csv#1184]"
     },
     {
       "id": "A5",
       "priority": 5,
-      "title": "Notify INPDP and affected patients",
-      "why": "Patient files exported [ehr_access.csv#4021]"
+      "title": "Block cnam-tn.example at the web proxy and DNS",
+      "why": "Phishing landing page used by the campaign [proxy.csv#1633]"
+    },
+    {
+      "id": "A6",
+      "priority": 6,
+      "title": "Preserve EHR and login logs and review the 27 patient files opened by the abused accounts",
+      "why": "Evidence for the investigation and for notification [ehr_access.csv#3606, ehr_access.csv#3665]"
+    },
+    {
+      "id": "A7",
+      "priority": 7,
+      "title": "Prepare the notification to the INPDP and to the affected patients (Director + DPO decision)",
+      "why": "Health data of 27 patients was accessed without authorisation [ehr_access.csv#3606, ehr_access.csv#3665]"
+    },
+    {
+      "id": "A8",
+      "priority": 8,
+      "title": "Contact the 40 users who clicked; warn all staff about fake CNAM emails",
+      "why": "Clicks recorded on the campaign link [mail_events.csv#1573, C071]"
     }
   ],
   "reports": {
-    "director": "On 24 November a fake CNAM email reached all 300 staff [C003-07]. Two accounts were used at night from Sfax to open patient files [auth.csv#1880, auth.csv#1884].",
-    "staff": "Do not open emails asking you to update your CNAM account [C003-07]. If you entered your password, IT will reset it today [proxy.csv#228].",
-    "patients": "On 25 November an unauthorised person viewed some patient files using a staff account [ehr_access.csv#4021].",
-    "agency": "Personal health data of 25 patients was accessed without authorisation on 25 November between 02:07 and 02:40 [auth.csv#1880, ehr_access.csv#4021]."
+    "director": "On 2026-11-26 between 09:12 and 10:41, 300 differently worded fake CNAM emails reached our staff [C071, C062, C075]. 40 people clicked the link and 7 typed their password on the fake site [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. 2 of these accounts (U024, U186) were then used around 02:10 from Sfax to open 27 patient files, 15 of them highly sensitive [auth.csv#3182, auth.csv#3183, ehr_access.csv#3606]. A staff member (U208) reported it to IT at 10:07, which started this investigation [C071, mail_events.csv#1489]. The proposed containment actions are listed below and none has been executed yet [C071].",
+    "staff": "A fake email pretending to come from the CNAM asked staff to confirm their account on a fake website [C071]. The messages are all worded differently, for example \"Mot de passe expiré\" and \"Prise en charge hors Tunisie\" [C071, C075]. If you clicked the link or typed your password, tell IT today; the 7 affected passwords are being reset [proxy.csv#1633, proxy.csv#1665]. The CNAM never asks for your clinic password by email, and you can report suspicious messages with the Report button as a colleague did [C071].",
+    "patients": "On 2026-11-27 at night, a person outside the clinic used a stolen staff account to view patient files [auth.csv#3182, ehr_access.csv#3606]. Your file was among the 27 files opened during that session [ehr_access.csv#3606, ehr_access.csv#3665]. The account was used after a fake CNAM email tricked a staff member into giving their password [proxy.csv#1633]. We have proposed blocking the accounts involved and are reviewing exactly which information was seen [auth.csv#3182].",
+    "agency": "Clinique Ibn Sina (Tunis) reports a personal data breach following a phishing campaign on 2026-11-26 [C071]. 300 fake CNAM emails were delivered between 09:12 and 10:41 [C071, C062]. 7 staff credentials were captured, first at 09:58 [proxy.csv#1633, proxy.csv#1665]. 2 accounts were used from Sfax starting at 02:10 on 2026-11-27 [auth.csv#3182, auth.csv#3183]. Health records of 27 patients were viewed (15 of high sensitivity) and 7 were exported [ehr_access.csv#3606, ehr_access.csv#3665]. Containment measures (account suspension, password resets, email purge, domain blocking) have been proposed to the clinic's management [auth.csv#3182]."
   }
 }

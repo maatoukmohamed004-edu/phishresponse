@@ -31,6 +31,7 @@ from common import (AUTH, DATA_DIR, EHR, GENERATED_DIR, GROUND_TRUTH, MAIL_EVENT
 PROMPT_VERSION = "v1"
 N_CLICK, N_PASSWORD, N_ABUSED, N_REPORT = 40, 7, 2, 6
 DAYS = [datetime(2026, 11, d) for d in range(23, 28)]  # Mon 23 .. Fri 27 Nov 2026
+HISTORY_DAYS = [datetime(2026, 11, d) for d in range(16, 21)]  # baseline week (auth only): known devices/cities
 ABUSE_CITY = "Sfax"
 ATTACKER_IP = "198.51.100.23"  # RFC 5737 documentation range
 ATTACKER_DEVICE = "LAPTOP-7Q2K9X"
@@ -330,6 +331,23 @@ def simulate_logs(campaign, normal, tricky, staff: pd.DataFrame, patients: pd.Da
             auth.append((ts(t - timedelta(seconds=rng.randint(10, 40))), u, ip, city, device, "failure"))
         auth.append((ts(t), u, ip, city, device, "success"))
 
+    # ---- baseline week (auth only): every user's usual devices and cities are seen before the incident week
+    for day in HISTORY_DAYS:
+        for u in uids:
+            info = users[u]
+            if rng.random() > 0.8:
+                continue
+            start, _ = shift_windows(day, info["shift"])
+            t = start + timedelta(minutes=rng.randint(0, 120), seconds=rng.randint(0, 59))
+            login(t, u, ips[u], info["usual_city"], devices[u][0], fail_first=rng.random() < 0.03)
+            if len(devices[u]) > 1 or rng.random() < 0.3:  # phone owners use their phone every shift
+                if info["shift"] == "night":
+                    t2 = day + timedelta(days=1, hours=rng.randint(0, 4), minutes=rng.randint(0, 59))
+                else:
+                    t2 = day + timedelta(hours=rng.randint(12, 15), minutes=rng.randint(0, 59))
+                login(t2, u, ips[u], info["usual_city"], devices[u][-1])
+
+    # ---- incident week: auth + EHR + browsing
     for day_i, day in enumerate(DAYS):
         for u in uids:
             info = users[u]
