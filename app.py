@@ -132,3 +132,46 @@ else:
     nb_high = int((patients["sensitivity"] == "high").sum())
     st.metric("Dossiers de sensibilité « high »", nb_high)
     st.dataframe(patients, width="stretch", hide_index=True)
+
+    # ---------- Partie 4 : Étape 3 Chronologie ----------
+import plotly.express as px
+
+st.header("Étape 3 – Chronologie")
+
+chronologie = pd.DataFrame(incident.get("timeline", []))
+
+if chronologie.empty:
+    st.info("Aucun événement dans la chronologie.")
+else:
+    chronologie["time"] = pd.to_datetime(chronologie["time"], errors="coerce")
+    chronologie = chronologie.sort_values("time").reset_index(drop=True)
+
+    if "evidence" not in chronologie.columns:
+        chronologie["evidence"] = ""
+    chronologie["evidence"] = chronologie["evidence"].apply(
+        lambda e: ", ".join(e) if isinstance(e, list) else str(e)
+    )
+
+    # Les points sont alternés sur 3 hauteurs pour que les textes ne se chevauchent pas
+    chronologie["niveau"] = [i % 3 for i in range(len(chronologie))]
+
+    try:
+        fig = px.scatter(
+            chronologie,
+            x="time",
+            y="niveau",
+            hover_data={"event": True, "evidence": True, "time": True, "niveau": False},
+        )
+        fig.update_traces(marker=dict(size=14, color="#e53935"))
+        fig.update_yaxes(visible=False, range=[-1, 3])
+        fig.update_xaxes(title="Heure")
+        fig.update_layout(height=320, margin=dict(l=10, r=10, t=10, b=10))
+        st.plotly_chart(fig, width="stretch")
+    except Exception:
+        st.warning("Graphique indisponible, affichage en tableau.")
+
+    with st.expander("Voir la chronologie en tableau"):
+        tableau = chronologie[["time", "event", "evidence"]].copy()
+        tableau["time"] = tableau["time"].dt.strftime("%d/%m/%Y %H:%M")
+        tableau.columns = ["Heure", "Événement", "Preuve"]
+        st.dataframe(tableau, width="stretch", hide_index=True)
