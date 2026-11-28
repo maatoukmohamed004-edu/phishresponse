@@ -1,0 +1,24 @@
+[project]
+name = "phishresponse"
+version = "0.1.0"
+description = "AI agents for hospital phishing response — TuniHack 12.0"
+authors = [{ name = "Mohamed Maatouk" }]
+requires-python = ">=3.12"
+dependencies = [
+  "ollama>=0.6.3",
+  "pandas>=3.1.1",
+  "plotly>=7.2.0",
+  "scikit-learn>=1.9.1",
+  "sentence-transformers>=6.3.0",
+  "streamlit>=1.67.0",
+  "torch>=2.15.0",
+]
+
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
