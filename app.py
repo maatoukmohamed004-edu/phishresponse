@@ -41,3 +41,36 @@ with st.container(border=True):
         st.markdown(
             f"**Exemple de la campagne :** {exemples_campagne[0].get('subject', '(sans sujet)')}"
         )
+
+   # ---------- Partie 2 : Étape 1 Campagne ----------
+from datetime import datetime
+
+
+def format_date(valeur):
+    """Transforme 2026-11-25T02:07:33 en 25/11/2026 02:07."""
+    if not valeur:
+        return "n/a"
+    try:
+        return datetime.fromisoformat(str(valeur)).strftime("%d/%m/%Y %H:%M")
+    except ValueError:
+        return str(valeur)
+
+
+st.header("Étape 1 – Campagne")
+
+campagne = incident.get("campaign", {})
+nb_emails = campagne.get("size", len(campagne.get("email_ids", [])))
+
+col1, col2, col3 = st.columns(3)
+col1.metric("Emails dans la campagne", nb_emails)
+col2.metric("Premier email", format_date(campagne.get("first_seen")))
+col3.metric("Dernier email", format_date(campagne.get("last_seen")))
+
+st.subheader("Exemples d'emails")
+exemples = campagne.get("examples", [])
+if not exemples:
+    st.info("Aucun exemple d'email dans le fichier.")
+for ex in exemples:
+    with st.container(border=True):
+        st.markdown(f"**{ex.get('subject', '(sans sujet)')}**")
+        st.caption(ex.get("snippet", ""))     
