@@ -26,9 +26,18 @@ st.title("PhishResponse – Clinique Ibn Sina")
 
 st.subheader("Email signalé")
 email_id = incident.get("reported_email_id", "inconnu")
-sujet = incident.get("reported_subject")
+exemples_campagne = incident.get("campaign", {}).get("examples", [])
+
+# Cherche l'email signalé parmi les exemples de la campagne
+exemple_signale = next(
+    (ex for ex in exemples_campagne if ex.get("email_id") == email_id), None
+)
 
 with st.container(border=True):
     st.markdown(f"**Identifiant :** {email_id}")
-    if sujet:
-        st.markdown(f"**Sujet :** {sujet}")
+    if exemple_signale:
+        st.markdown(f"**Sujet :** {exemple_signale.get('subject', '(sans sujet)')}")
+    elif exemples_campagne:
+        st.markdown(
+            f"**Exemple de la campagne :** {exemples_campagne[0].get('subject', '(sans sujet)')}"
+        )
