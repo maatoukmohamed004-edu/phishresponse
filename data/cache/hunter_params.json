@@ -1,0 +1,7 @@
+{
+  "threshold": 0.5,
+  "tau_high": 0.775,
+  "tau_low": 0.3,
+  "domain_bonus": 0.1,
+  "tune_mean_f1": 1.0
+}

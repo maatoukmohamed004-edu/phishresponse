@@ -1,0 +1,40 @@
+{
+  "data_dir": "data",
+  "reported_email_id": "C023",
+  "first_reporter": "U290",
+  "first_report_time": "2026-11-26T09:55:44",
+  "demo_night_doctor": "U029",
+  "demo_night_doctor_name": "Cyrine Belhaj",
+  "attacker_ip": "198.51.100.23",
+  "attacker_city": "Sfax",
+  "attacker_device": "LAPTOP-7Q2K9X",
+  "attack_logins": [
+    {
+      "user_id": "U193",
+      "login": "2026-11-27T02:00:00"
+    },
+    {
+      "user_id": "U261",
+      "login": "2026-11-27T02:29:02"
+    }
+  ],
+  "travelers": [
+    "U088",
+    "U137",
+    "U072",
+    "U194"
+  ],
+  "new_phone_users": [
+    "U024",
+    "U250",
+    "U068",
+    "U221",
+    "U143"
+  ],
+  "log_rows": {
+    "mail_events": 2346,
+    "proxy": 2661,
+    "auth": 1632,
+    "ehr_access": 4958
+  }
+}
