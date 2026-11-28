@@ -32,17 +32,46 @@ def ref_exists(ref: str, ids: set[str], rows: dict[str, int]) -> bool:
     return ref in ids
 
 
-def check_citations(text: str, known=None) -> tuple[str, list[str]]:
-    """Keep only sentences with >= 1 citation, all of which resolve. Returns (kept_text, rejected_sentences)."""
+NUM_RE = re.compile(r"(?<![\w#.])\d+(?:[.,]\d+)?(?![\w])")
+BRACKET = re.compile(r"\[([^\[\]]+)\]")
+
+
+def numbers_in(text: str) -> set[str]:
+    """Numbers outside citations, normalized ('09' == '9'). Ids like U024 / C071 are not numbers."""
+    text = re.sub(r"(\d)T(\d)", r"\1 \2", text)  # ISO timestamps: 2026-11-26T09:12 -> 2026-11-26 09:12
+    return {str(int(float(n.replace(",", ".")))) if n.replace(",", ".").replace(".", "", 1).isdigit() else n
+            for n in NUM_RE.findall(BRACKET.sub(" ", text))}
+
+
+def sentence_ok(s: str, ids, rows, allowed_numbers: set[str] | None = None) -> bool:
+    brackets = BRACKET.findall(s)
+    if not brackets:
+        return False
+    for inner in brackets:  # EVERY token of every bracket must be a real email id / log row
+        if not all(ref_exists(t.strip(), ids, rows) for t in inner.split(",")):
+            return False
+    if len(re.findall(r"\w+", BRACKET.sub(" ", s))) < 4:  # a bare citation is not a sentence
+        return False
+    if allowed_numbers is not None and not numbers_in(s) <= allowed_numbers:
+        return False  # a number the agent was never given = invented
+    return True
+
+
+def check_citations(text: str, known=None, source: str | None = None) -> tuple[str, list[str]]:
+    """Keep only sentences whose citations all resolve (and, if `source` is given, whose numbers all appear
+    in it). Returns (kept_text, rejected_sentences)."""
     ids, rows = known or known_refs()
+    allowed = numbers_in(source) if source is not None else None
+    # citations written after the full stop belong to that sentence: "x [a]. [b]" -> "x [a, b]." ; "x. [b]" -> "x [b]."
+    text = re.sub(r"\]\.\s*\[([^\[\]]+)\]", r", \1].", text)
+    text = re.sub(r"(?<=[^\]\s])\.\s+\[([^\[\]]+)\](?=\s|$)", r" [\1].", text)
     kept, rejected = [], []
     for para in text.split("\n"):
         out = []
         for s in SENT_SPLIT.split(para.strip()):
             if not s:
                 continue
-            refs = extract_refs(s)
-            if refs and all(ref_exists(r, ids, rows) for r in refs):
+            if sentence_ok(s, ids, rows, allowed):
                 out.append(s)
             else:
                 rejected.append(s)
@@ -101,8 +130,8 @@ def propose_actions(state: dict) -> list[dict]:
         add(f"Reset the passwords of the {s['password']} users who submitted credentials and enforce MFA for them",
             f"Credentials were typed into the fake CNAM page {_c(*_pw_refs(state)[:3])}")
     add(f"Purge the {camp['size']} campaign emails from every mailbox",
-        f"Same campaign as the reported email, {camp['first_seen'][11:16]}-{camp['last_seen'][11:16]} {_c(rep)} "
-        f"{first_deliv if '[' in first_deliv else ''}".strip())
+        f"Same campaign as the reported email, delivered {camp['first_seen'][11:16]}-{camp['last_seen'][11:16]} "
+        f"{_c(rep, *extract_refs(first_deliv))}")
     doms = sorted(state["campaign_domains"])
     if doms:
         add(f"Block {', '.join(doms)} at the web proxy and DNS",

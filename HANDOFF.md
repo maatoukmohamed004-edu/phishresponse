@@ -5,9 +5,9 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 
 | File | Status |
 |---|---|
-| `output/incident.json` | **REAL** (from `run_all.py`, no LLM). Reported email C071; abused U024, U186; 27 patients. Reports will get LLM wording once `agents.py` lands. |
+| `output/incident.json` | **REAL**, from `agents.py` (LLM-written reports, every sentence cited and checked). `run_all.py` writes the same file with template reports; whichever runs last wins. Reported email C071; abused U024, U186; 27 patients. |
 | `output/test_predictions.csv` | **STUB** (random scores for T001–T080). The real exam is scored once, at the freeze (`hunter.py --exam`). |
-| `output/agent_trace.jsonl` | **STUB**. This is an extra file you can show as the agents' steps in the UI. |
+| `output/agent_trace.jsonl` | **REAL**, from `agents.py`. This is an extra file you can show as the agents' steps in the UI. |
 
 ## Citation format (used in `evidence`, `why` and `reports`)
 - **Email:** the bare `email_id`, e.g. `C003-07` (a rewording of campaign seed C003), `N0012`, `R002`.
@@ -30,7 +30,10 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 - Containment actions are **proposals only**. Nothing is ever executed.
 
 ## agent_trace.jsonl (one JSON object per line)
-`{"ts", "agent", "tool", "args", "summary", "fallback", "duration_s"}`
+`{"ts", "agent", "tool", "args", "summary", "fallback", "duration_s"}`, plus optionally
+`"rejected_sentences": [str]` (sentences the citation gate threw out: worth showing, it proves the gate works)
+and `"reason": str` (why a fallback happened).
+`summary` is the agent's own narration (cited) or, on fallback, a plain summary.
 `agent` is one of Commander, Hunter, Exposure, Forensics, Containment, Communicator.
 `fallback: true` means the LLM agent failed and the plain Python function was used instead,
 which is worth a small badge in the UI.

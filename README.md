@@ -17,3 +17,11 @@ See `HANDOFF.md` for the output format. Pipeline: `generate_logs.py` → `hunter
   (`demo_night_doctor`).
 - `patient_zero` in ground_truth = the first user who submitted their password on the fake site.
 - Fixed seed (42): same inputs and cache give byte-identical logs.
+
+### agents.py
+Commander (fixed order) → Hunter → Exposure → Forensics → Containment → Communicator, on Ollama qwen2.5:7b with tool calling.
+The LLM picks the tool arguments and writes the narration and reports; the plain functions do the work. The Commander checks
+every argument and result against the plain pipeline and falls back to the plain function on any error, timeout or mismatch.
+Containment only proposes actions. Communicator sentences must cite real email ids or log rows, and every number must
+appear in the facts the agent was given; other sentences are rejected (logged in `output/agent_trace.jsonl`).
+`uv run python agents.py` (~50 s); `--no-llm` forces the full fallback (= `run_all.py`).
