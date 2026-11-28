@@ -1,0 +1,6 @@
+{"ts": "2026-11-28T22:01:00", "agent": "Commander", "tool": null, "args": {}, "summary": "Start investigation of reported email C003-07", "fallback": false, "duration_s": 0.1}
+{"ts": "2026-11-28T22:01:04", "agent": "Hunter", "tool": "find_campaign", "args": {"email_id": "C003-07"}, "summary": "300 emails in campaign", "fallback": false, "duration_s": 4.2}
+{"ts": "2026-11-28T22:01:09", "agent": "Exposure", "tool": "user_status", "args": {}, "summary": "300 received, 40 clicked, 7 password", "fallback": false, "duration_s": 3.1}
+{"ts": "2026-11-28T22:01:15", "agent": "Forensics", "tool": "abused_accounts", "args": {}, "summary": "2 abused accounts, 25 patients accessed", "fallback": true, "duration_s": 6.0}
+{"ts": "2026-11-28T22:01:22", "agent": "Containment", "tool": "propose_action", "args": {"id": "A1"}, "summary": "5 actions proposed (not executed)", "fallback": false, "duration_s": 5.5}
+{"ts": "2026-11-28T22:01:40", "agent": "Communicator", "tool": null, "args": {}, "summary": "4 reports, 2 uncited sentences rejected", "fallback": false, "duration_s": 17.9}

@@ -1,0 +1,301 @@
+user_id,name,role,department,email,shift,usual_city
+U001,Zied Ouni,nurse,Maternité,zied.ouni@ibnsina-clinic.example,day,Ariana
+U002,Mehdi Hammami,receptionist,Accueil,mehdi.hammami@ibnsina-clinic.example,day,Tunis
+U003,Anis Ouni,doctor,Maternité,anis.ouni@ibnsina-clinic.example,night,Tunis
+U004,Sami Trabelsi,nurse,Maternité,sami.trabelsi@ibnsina-clinic.example,day,Ben Arous
+U005,Rania Trabelsi,doctor,Maternité,rania.trabelsi@ibnsina-clinic.example,night,Tunis
+U006,Yosra Riahi,administrative,Administration,yosra.riahi@ibnsina-clinic.example,day,Tunis
+U007,Fares Jaziri,lab technician,Laboratoire,fares.jaziri@ibnsina-clinic.example,day,Tunis
+U008,Hela Gharbi,nurse,Chirurgie,hela.gharbi@ibnsina-clinic.example,day,La Marsa
+U009,Bilel Sassi,doctor,Pédiatrie,bilel.sassi@ibnsina-clinic.example,night,Tunis
+U010,Salma Ayari,receptionist,Accueil,salma.ayari@ibnsina-clinic.example,night,Tunis
+U011,Oussama Sassi,doctor,Urgences,oussama.sassi@ibnsina-clinic.example,night,La Marsa
+U012,Anis Jaziri,IT,Informatique,anis.jaziri@ibnsina-clinic.example,day,Ben Arous
+U013,Hichem Mansouri,nurse,Pédiatrie,hichem.mansouri@ibnsina-clinic.example,day,Tunis
+U014,Asma Khelifi,receptionist,Accueil,asma.khelifi@ibnsina-clinic.example,day,Ben Arous
+U015,Zied Khelifi,pharmacist,Pharmacie,zied.khelifi@ibnsina-clinic.example,day,Ben Arous
+U016,Nour Jebali,IT,Informatique,nour.jebali@ibnsina-clinic.example,day,Tunis
+U017,Hichem Jaziri,IT,Informatique,hichem.jaziri@ibnsina-clinic.example,day,Tunis
+U018,Hichem Khelifi,doctor,Maternité,hichem.khelifi@ibnsina-clinic.example,night,Tunis
+U019,Karim Jebali,nurse,Pédiatrie,karim.jebali@ibnsina-clinic.example,day,Tunis
+U020,Aymen Trabelsi,lab technician,Laboratoire,aymen.trabelsi@ibnsina-clinic.example,day,Tunis
+U021,Sami Ben Salah,administrative,Facturation,sami.bensalah@ibnsina-clinic.example,day,Tunis
+U022,Rania Ouni,doctor,Chirurgie,rania.ouni@ibnsina-clinic.example,day,Tunis
+U023,Sarra Ben Salah,receptionist,Accueil,sarra.bensalah@ibnsina-clinic.example,night,Tunis
+U024,Sarra Trabelsi,administrative,Facturation,sarra.trabelsi@ibnsina-clinic.example,day,Tunis
+U025,Mariem Mansouri,nurse,Urgences,mariem.mansouri@ibnsina-clinic.example,night,Tunis
+U026,Aymen Mejri,nurse,Cardiologie,aymen.mejri@ibnsina-clinic.example,day,Tunis
+U027,Asma Belhadj,administrative,RH,asma.belhadj@ibnsina-clinic.example,day,Tunis
+U028,Hela Ouni,pharmacist,Pharmacie,hela.ouni@ibnsina-clinic.example,day,Tunis
+U029,Leila Bouazizi,nurse,Cardiologie,leila.bouazizi@ibnsina-clinic.example,day,Tunis
+U030,Khadija Sassi,doctor,Chirurgie,khadija.sassi@ibnsina-clinic.example,day,Tunis
+U031,Hichem Bouazizi,administrative,RH,hichem.bouazizi@ibnsina-clinic.example,day,Tunis
+U032,Leila Zouari,nurse,Cardiologie,leila.zouari@ibnsina-clinic.example,night,Ariana
+U033,Hamza Chaabane,lab technician,Laboratoire,hamza.chaabane@ibnsina-clinic.example,night,Tunis
+U034,Fares Sassi,doctor,Pédiatrie,fares.sassi@ibnsina-clinic.example,day,Tunis
+U035,Asma Saidi,receptionist,Accueil,asma.saidi@ibnsina-clinic.example,day,Ben Arous
+U036,Walid Ben Salah,lab technician,Laboratoire,walid.bensalah@ibnsina-clinic.example,day,Tunis
+U037,Rania Haddad,administrative,Facturation,rania.haddad@ibnsina-clinic.example,day,La Marsa
+U038,Mariem Mejri,nurse,Pédiatrie,mariem.mejri@ibnsina-clinic.example,day,Ben Arous
+U039,Ines Dridi,nurse,Maternité,ines.dridi@ibnsina-clinic.example,night,Tunis
+U040,Zied Ferchichi,doctor,Urgences,zied.ferchichi@ibnsina-clinic.example,day,Ben Arous
+U041,Amira Ouni,administrative,RH,amira.ouni@ibnsina-clinic.example,day,Tunis
+U042,Asma Ferchichi,administrative,Administration,asma.ferchichi@ibnsina-clinic.example,day,Tunis
+U043,Hela Sassi,administrative,RH,hela.sassi@ibnsina-clinic.example,day,Tunis
+U044,Bilel Khelifi,nurse,Chirurgie,bilel.khelifi@ibnsina-clinic.example,night,Tunis
+U045,Sarra Mansouri,administrative,Administration,sarra.mansouri@ibnsina-clinic.example,day,Tunis
+U046,Aymen Bouazizi,nurse,Maternité,aymen.bouazizi@ibnsina-clinic.example,day,Tunis
+U047,Nour Khelifi,administrative,Administration,nour.khelifi@ibnsina-clinic.example,day,La Marsa
+U048,Hela Saidi,nurse,Pédiatrie,hela.saidi@ibnsina-clinic.example,day,Ariana
+U049,Amira Hammami,pharmacist,Pharmacie,amira.hammami@ibnsina-clinic.example,day,Tunis
+U050,Amira Gharbi,doctor,Pédiatrie,amira.gharbi@ibnsina-clinic.example,day,La Marsa
+U051,Walid Gharbi,doctor,Cardiologie,walid.gharbi@ibnsina-clinic.example,day,Tunis
+U052,Dorra Hammami,administrative,Administration,dorra.hammami@ibnsina-clinic.example,day,Tunis
+U053,Emna Riahi,doctor,Urgences,emna.riahi@ibnsina-clinic.example,day,La Marsa
+U054,Karim Tlili,receptionist,Accueil,karim.tlili@ibnsina-clinic.example,day,Tunis
+U055,Mehdi Saidi,nurse,Urgences,mehdi.saidi@ibnsina-clinic.example,day,Tunis
+U056,Rami Ferchichi,nurse,Cardiologie,rami.ferchichi@ibnsina-clinic.example,night,Ben Arous
+U057,Oussama Trabelsi,nurse,Maternité,oussama.trabelsi@ibnsina-clinic.example,night,Tunis
+U058,Oussama Mansouri,nurse,Chirurgie,oussama.mansouri@ibnsina-clinic.example,day,Ben Arous
+U059,Rami Baccouche,administrative,RH,rami.baccouche@ibnsina-clinic.example,day,Ben Arous
+U060,Mariem Mabrouk,lab technician,Radiologie,mariem.mabrouk@ibnsina-clinic.example,day,Ariana
+U061,Oussama Ayari,receptionist,Accueil,oussama.ayari@ibnsina-clinic.example,day,Tunis
+U062,Rami Belhadj,administrative,RH,rami.belhadj@ibnsina-clinic.example,day,Tunis
+U063,Hichem Baccouche,doctor,Urgences,hichem.baccouche@ibnsina-clinic.example,day,Tunis
+U064,Hichem Sassi,administrative,Facturation,hichem.sassi@ibnsina-clinic.example,day,Tunis
+U065,Mehdi Mansouri,receptionist,Accueil,mehdi.mansouri@ibnsina-clinic.example,day,Tunis
+U066,Zied Hammami,receptionist,Accueil,zied.hammami@ibnsina-clinic.example,day,Tunis
+U067,Sarra Baccouche,receptionist,Accueil,sarra.baccouche@ibnsina-clinic.example,night,Tunis
+U068,Fares Belhadj,nurse,Maternité,fares.belhadj@ibnsina-clinic.example,day,Tunis
+U069,Leila Belhadj,nurse,Maternité,leila.belhadj@ibnsina-clinic.example,day,Tunis
+U070,Rami Dridi,pharmacist,Pharmacie,rami.dridi@ibnsina-clinic.example,day,Ben Arous
+U071,Dorra Riahi,doctor,Cardiologie,dorra.riahi@ibnsina-clinic.example,day,Tunis
+U072,Mariem Zouari,nurse,Urgences,mariem.zouari@ibnsina-clinic.example,day,Tunis
+U073,Olfa Bouazizi,administrative,Facturation,olfa.bouazizi@ibnsina-clinic.example,day,La Marsa
+U074,Khadija Dridi,administrative,RH,khadija.dridi@ibnsina-clinic.example,day,Tunis
+U075,Yosra Saidi,receptionist,Accueil,yosra.saidi@ibnsina-clinic.example,night,Ariana
+U076,Hichem Dridi,doctor,Pédiatrie,hichem.dridi@ibnsina-clinic.example,night,Tunis
+U077,Walid Belhadj,nurse,Chirurgie,walid.belhadj@ibnsina-clinic.example,night,Tunis
+U078,Hichem Gharbi,nurse,Chirurgie,hichem.gharbi@ibnsina-clinic.example,night,Ben Arous
+U079,Sami Mejri,administrative,Administration,sami.mejri@ibnsina-clinic.example,day,Tunis
+U080,Rami Ben Salah,nurse,Cardiologie,rami.bensalah@ibnsina-clinic.example,night,Tunis
+U081,Hela Mansouri,administrative,Administration,hela.mansouri@ibnsina-clinic.example,day,Tunis
+U082,Anis Hammami,nurse,Chirurgie,anis.hammami@ibnsina-clinic.example,day,Tunis
+U083,Rania Riahi,nurse,Maternité,rania.riahi@ibnsina-clinic.example,day,Tunis
+U084,Rami Bouazizi,receptionist,Accueil,rami.bouazizi@ibnsina-clinic.example,night,Tunis
+U085,Khadija Khelifi,nurse,Maternité,khadija.khelifi@ibnsina-clinic.example,day,Tunis
+U086,Fares Tlili,pharmacist,Pharmacie,fares.tlili@ibnsina-clinic.example,night,Tunis
+U087,Ines Tlili,doctor,Pédiatrie,ines.tlili@ibnsina-clinic.example,day,La Marsa
+U088,Dorra Jaziri,administrative,RH,dorra.jaziri@ibnsina-clinic.example,day,Tunis
+U089,Sarra Ferchichi,IT,Informatique,sarra.ferchichi@ibnsina-clinic.example,night,Tunis
+U090,Amine Ferchichi,nurse,Chirurgie,amine.ferchichi@ibnsina-clinic.example,night,Tunis
+U091,Skander Baccouche,lab technician,Laboratoire,skander.baccouche@ibnsina-clinic.example,day,Ben Arous
+U092,Skander Ayari,administrative,RH,skander.ayari@ibnsina-clinic.example,day,Ben Arous
+U093,Rami Zouari,pharmacist,Pharmacie,rami.zouari@ibnsina-clinic.example,day,La Marsa
+U094,Leila Chaabane,nurse,Urgences,leila.chaabane@ibnsina-clinic.example,night,Ariana
+U095,Salma Belhadj,doctor,Chirurgie,salma.belhadj@ibnsina-clinic.example,day,Tunis
+U096,Emna Sassi,nurse,Cardiologie,emna.sassi@ibnsina-clinic.example,day,Tunis
+U097,Dorra Ayari,nurse,Pédiatrie,dorra.ayari@ibnsina-clinic.example,night,La Marsa
+U098,Zied Ayari,administrative,RH,zied.ayari@ibnsina-clinic.example,day,Tunis
+U099,Yosra Chaabane,nurse,Chirurgie,yosra.chaabane@ibnsina-clinic.example,day,Tunis
+U100,Zied Zouari,nurse,Chirurgie,zied.zouari@ibnsina-clinic.example,day,Tunis
+U101,Yosra Khelifi,nurse,Cardiologie,yosra.khelifi@ibnsina-clinic.example,day,Tunis
+U102,Anis Mejri,receptionist,Accueil,anis.mejri@ibnsina-clinic.example,day,Tunis
+U103,Mariem Ouni,pharmacist,Pharmacie,mariem.ouni@ibnsina-clinic.example,day,Ariana
+U104,Hichem Chaabane,lab technician,Laboratoire,hichem.chaabane@ibnsina-clinic.example,day,Tunis
+U105,Ines Ouni,nurse,Maternité,ines.ouni@ibnsina-clinic.example,day,Tunis
+U106,Karim Hammami,nurse,Chirurgie,karim.hammami@ibnsina-clinic.example,night,La Marsa
+U107,Rami Kammoun,doctor,Maternité,rami.kammoun@ibnsina-clinic.example,night,Tunis
+U108,Hamza Hammami,doctor,Pédiatrie,hamza.hammami@ibnsina-clinic.example,night,Tunis
+U109,Nour Ben Salah,nurse,Maternité,nour.bensalah@ibnsina-clinic.example,night,Tunis
+U110,Sami Mabrouk,nurse,Pédiatrie,sami.mabrouk@ibnsina-clinic.example,day,Tunis
+U111,Skander Belhadj,nurse,Chirurgie,skander.belhadj@ibnsina-clinic.example,night,Tunis
+U112,Anis Khelifi,nurse,Chirurgie,anis.khelifi@ibnsina-clinic.example,day,Tunis
+U113,Hichem Zouari,receptionist,Accueil,hichem.zouari@ibnsina-clinic.example,day,Tunis
+U114,Emna Gharbi,lab technician,Laboratoire,emna.gharbi@ibnsina-clinic.example,night,La Marsa
+U115,Nour Gharbi,nurse,Cardiologie,nour.gharbi@ibnsina-clinic.example,night,Tunis
+U116,Hela Riahi,administrative,RH,hela.riahi@ibnsina-clinic.example,day,Ben Arous
+U117,Fares Baccouche,pharmacist,Pharmacie,fares.baccouche@ibnsina-clinic.example,day,La Marsa
+U118,Mariem Khelifi,nurse,Maternité,mariem.khelifi@ibnsina-clinic.example,day,La Marsa
+U119,Olfa Jaziri,receptionist,Accueil,olfa.jaziri@ibnsina-clinic.example,day,Tunis
+U120,Rania Chaabane,administrative,Administration,rania.chaabane@ibnsina-clinic.example,day,Tunis
+U121,Oussama Tlili,nurse,Maternité,oussama.tlili@ibnsina-clinic.example,day,Tunis
+U122,Salma Khelifi,doctor,Pédiatrie,salma.khelifi@ibnsina-clinic.example,day,Ariana
+U123,Yosra Jebali,nurse,Cardiologie,yosra.jebali@ibnsina-clinic.example,day,La Marsa
+U124,Mariem Jaziri,nurse,Maternité,mariem.jaziri@ibnsina-clinic.example,night,Tunis
+U125,Khadija Ayari,administrative,Administration,khadija.ayari@ibnsina-clinic.example,day,Tunis
+U126,Dorra Khelifi,doctor,Maternité,dorra.khelifi@ibnsina-clinic.example,day,La Marsa
+U127,Oussama Jaziri,doctor,Chirurgie,oussama.jaziri@ibnsina-clinic.example,day,Tunis
+U128,Hichem Kammoun,nurse,Maternité,hichem.kammoun@ibnsina-clinic.example,day,Tunis
+U129,Hela Trabelsi,nurse,Chirurgie,hela.trabelsi@ibnsina-clinic.example,day,La Marsa
+U130,Hichem Ben Salah,lab technician,Laboratoire,hichem.bensalah@ibnsina-clinic.example,day,La Marsa
+U131,Anis Ben Salah,receptionist,Accueil,anis.bensalah@ibnsina-clinic.example,day,Tunis
+U132,Emna Kammoun,doctor,Chirurgie,emna.kammoun@ibnsina-clinic.example,day,Tunis
+U133,Anis Ferchichi,IT,Informatique,anis.ferchichi@ibnsina-clinic.example,day,Ariana
+U134,Walid Sassi,nurse,Urgences,walid.sassi@ibnsina-clinic.example,day,Tunis
+U135,Mariem Tlili,administrative,Facturation,mariem.tlili@ibnsina-clinic.example,day,Tunis
+U136,Hamza Belhadj,administrative,RH,hamza.belhadj@ibnsina-clinic.example,day,Tunis
+U137,Walid Ayari,administrative,Facturation,walid.ayari@ibnsina-clinic.example,day,Tunis
+U138,Leila Kammoun,nurse,Urgences,leila.kammoun@ibnsina-clinic.example,day,Ben Arous
+U139,Oussama Ferchichi,lab technician,Laboratoire,oussama.ferchichi@ibnsina-clinic.example,night,Tunis
+U140,Hela Belhadj,doctor,Chirurgie,hela.belhadj@ibnsina-clinic.example,day,Tunis
+U141,Karim Ayari,administrative,RH,karim.ayari@ibnsina-clinic.example,day,Tunis
+U142,Emna Jaziri,nurse,Urgences,emna.jaziri@ibnsina-clinic.example,day,La Marsa
+U143,Dorra Chaabane,doctor,Cardiologie,dorra.chaabane@ibnsina-clinic.example,day,Tunis
+U144,Hamza Jaziri,nurse,Chirurgie,hamza.jaziri@ibnsina-clinic.example,day,Tunis
+U145,Emna Tlili,doctor,Pédiatrie,emna.tlili@ibnsina-clinic.example,day,Tunis
+U146,Emna Chaabane,nurse,Chirurgie,emna.chaabane@ibnsina-clinic.example,day,Tunis
+U147,Karim Riahi,administrative,RH,karim.riahi@ibnsina-clinic.example,day,Tunis
+U148,Leila Gharbi,doctor,Pédiatrie,leila.gharbi@ibnsina-clinic.example,day,Tunis
+U149,Walid Kammoun,receptionist,Accueil,walid.kammoun@ibnsina-clinic.example,day,Tunis
+U150,Olfa Khelifi,nurse,Maternité,olfa.khelifi@ibnsina-clinic.example,day,Ariana
+U151,Leila Mansouri,administrative,Facturation,leila.mansouri@ibnsina-clinic.example,day,Tunis
+U152,Walid Mabrouk,nurse,Maternité,walid.mabrouk@ibnsina-clinic.example,day,Tunis
+U153,Leila Hammami,receptionist,Accueil,leila.hammami@ibnsina-clinic.example,day,Tunis
+U154,Mariem Trabelsi,nurse,Pédiatrie,mariem.trabelsi@ibnsina-clinic.example,day,Tunis
+U155,Fares Jebali,pharmacist,Pharmacie,fares.jebali@ibnsina-clinic.example,day,Tunis
+U156,Mehdi Kammoun,lab technician,Radiologie,mehdi.kammoun@ibnsina-clinic.example,day,Ariana
+U157,Ines Kammoun,doctor,Chirurgie,ines.kammoun@ibnsina-clinic.example,night,Tunis
+U158,Mariem Saidi,doctor,Cardiologie,mariem.saidi@ibnsina-clinic.example,night,Tunis
+U159,Walid Riahi,nurse,Chirurgie,walid.riahi@ibnsina-clinic.example,day,Tunis
+U160,Leila Jebali,nurse,Maternité,leila.jebali@ibnsina-clinic.example,day,Tunis
+U161,Skander Tlili,administrative,Facturation,skander.tlili@ibnsina-clinic.example,day,Tunis
+U162,Salma Saidi,administrative,RH,salma.saidi@ibnsina-clinic.example,day,Tunis
+U163,Olfa Gharbi,nurse,Chirurgie,olfa.gharbi@ibnsina-clinic.example,day,Tunis
+U164,Oussama Bouazizi,administrative,RH,oussama.bouazizi@ibnsina-clinic.example,day,Tunis
+U165,Sami Sassi,nurse,Urgences,sami.sassi@ibnsina-clinic.example,night,Tunis
+U166,Salma Kammoun,pharmacist,Pharmacie,salma.kammoun@ibnsina-clinic.example,day,Tunis
+U167,Rania Bouazizi,nurse,Urgences,rania.bouazizi@ibnsina-clinic.example,day,Tunis
+U168,Hela Jebali,nurse,Cardiologie,hela.jebali@ibnsina-clinic.example,day,La Marsa
+U169,Mehdi Chaabane,administrative,Facturation,mehdi.chaabane@ibnsina-clinic.example,day,Ariana
+U170,Hichem Jebali,nurse,Urgences,hichem.jebali@ibnsina-clinic.example,day,Ariana
+U171,Aymen Khelifi,doctor,Maternité,aymen.khelifi@ibnsina-clinic.example,night,Ariana
+U172,Asma Haddad,doctor,Pédiatrie,asma.haddad@ibnsina-clinic.example,day,Tunis
+U173,Oussama Khelifi,IT,Informatique,oussama.khelifi@ibnsina-clinic.example,day,Ariana
+U174,Ines Chaabane,doctor,Chirurgie,ines.chaabane@ibnsina-clinic.example,day,La Marsa
+U175,Nour Tlili,nurse,Pédiatrie,nour.tlili@ibnsina-clinic.example,night,Tunis
+U176,Anis Jebali,nurse,Urgences,anis.jebali@ibnsina-clinic.example,day,Ariana
+U177,Hamza Khelifi,lab technician,Laboratoire,hamza.khelifi@ibnsina-clinic.example,day,Tunis
+U178,Rami Ouni,pharmacist,Pharmacie,rami.ouni@ibnsina-clinic.example,day,Tunis
+U179,Nour Baccouche,nurse,Urgences,nour.baccouche@ibnsina-clinic.example,day,Tunis
+U180,Walid Ouni,pharmacist,Pharmacie,walid.ouni@ibnsina-clinic.example,night,Tunis
+U181,Dorra Mabrouk,lab technician,Radiologie,dorra.mabrouk@ibnsina-clinic.example,day,Tunis
+U182,Hamza Bouazizi,nurse,Pédiatrie,hamza.bouazizi@ibnsina-clinic.example,day,Ariana
+U183,Olfa Sassi,nurse,Urgences,olfa.sassi@ibnsina-clinic.example,day,Tunis
+U184,Mehdi Belhadj,lab technician,Laboratoire,mehdi.belhadj@ibnsina-clinic.example,day,Tunis
+U185,Leila Mabrouk,nurse,Pédiatrie,leila.mabrouk@ibnsina-clinic.example,night,Tunis
+U186,Amine Ayari,nurse,Maternité,amine.ayari@ibnsina-clinic.example,night,Tunis
+U187,Amira Ayari,administrative,RH,amira.ayari@ibnsina-clinic.example,day,Tunis
+U188,Ines Jebali,doctor,Cardiologie,ines.jebali@ibnsina-clinic.example,day,La Marsa
+U189,Aymen Mabrouk,nurse,Pédiatrie,aymen.mabrouk@ibnsina-clinic.example,day,Tunis
+U190,Skander Gharbi,doctor,Chirurgie,skander.gharbi@ibnsina-clinic.example,day,Tunis
+U191,Skander Ferchichi,nurse,Urgences,skander.ferchichi@ibnsina-clinic.example,night,Tunis
+U192,Nour Zouari,nurse,Urgences,nour.zouari@ibnsina-clinic.example,night,Ben Arous
+U193,Mehdi Dridi,administrative,Facturation,mehdi.dridi@ibnsina-clinic.example,day,Ben Arous
+U194,Mariem Haddad,nurse,Cardiologie,mariem.haddad@ibnsina-clinic.example,day,Tunis
+U195,Hamza Zouari,nurse,Maternité,hamza.zouari@ibnsina-clinic.example,day,Tunis
+U196,Sami Tlili,lab technician,Radiologie,sami.tlili@ibnsina-clinic.example,day,Ariana
+U197,Salma Mejri,pharmacist,Pharmacie,salma.mejri@ibnsina-clinic.example,day,Tunis
+U198,Sarra Saidi,administrative,Facturation,sarra.saidi@ibnsina-clinic.example,day,Tunis
+U199,Karim Jaziri,nurse,Chirurgie,karim.jaziri@ibnsina-clinic.example,night,Tunis
+U200,Skander Saidi,doctor,Maternité,skander.saidi@ibnsina-clinic.example,day,Tunis
+U201,Dorra Sassi,administrative,Administration,dorra.sassi@ibnsina-clinic.example,day,La Marsa
+U202,Karim Gharbi,administrative,RH,karim.gharbi@ibnsina-clinic.example,day,Tunis
+U203,Mehdi Riahi,nurse,Urgences,mehdi.riahi@ibnsina-clinic.example,night,Tunis
+U204,Mehdi Mabrouk,nurse,Pédiatrie,mehdi.mabrouk@ibnsina-clinic.example,day,Tunis
+U205,Amira Ben Salah,doctor,Cardiologie,amira.bensalah@ibnsina-clinic.example,night,Tunis
+U206,Anis Sassi,administrative,Administration,anis.sassi@ibnsina-clinic.example,day,Tunis
+U207,Mehdi Ouni,doctor,Chirurgie,mehdi.ouni@ibnsina-clinic.example,day,Tunis
+U208,Emna Baccouche,lab technician,Radiologie,emna.baccouche@ibnsina-clinic.example,day,Tunis
+U209,Oussama Kammoun,lab technician,Laboratoire,oussama.kammoun@ibnsina-clinic.example,day,Tunis
+U210,Olfa Jebali,nurse,Maternité,olfa.jebali@ibnsina-clinic.example,night,Tunis
+U211,Sami Zouari,lab technician,Radiologie,sami.zouari@ibnsina-clinic.example,day,Tunis
+U212,Khadija Baccouche,doctor,Urgences,khadija.baccouche@ibnsina-clinic.example,day,Tunis
+U213,Yosra Mansouri,administrative,Facturation,yosra.mansouri@ibnsina-clinic.example,day,La Marsa
+U214,Sarra Tlili,administrative,Facturation,sarra.tlili@ibnsina-clinic.example,day,La Marsa
+U215,Hela Ferchichi,nurse,Urgences,hela.ferchichi@ibnsina-clinic.example,day,Tunis
+U216,Leila Saidi,nurse,Maternité,leila.saidi@ibnsina-clinic.example,day,Tunis
+U217,Mariem Baccouche,administrative,Administration,mariem.baccouche@ibnsina-clinic.example,day,Ariana
+U218,Fares Ferchichi,nurse,Urgences,fares.ferchichi@ibnsina-clinic.example,night,Tunis
+U219,Asma Mansouri,receptionist,Accueil,asma.mansouri@ibnsina-clinic.example,night,Tunis
+U220,Yosra Ferchichi,nurse,Urgences,yosra.ferchichi@ibnsina-clinic.example,day,Tunis
+U221,Dorra Mansouri,lab technician,Laboratoire,dorra.mansouri@ibnsina-clinic.example,day,Ben Arous
+U222,Sarra Sassi,nurse,Urgences,sarra.sassi@ibnsina-clinic.example,day,Tunis
+U223,Leila Ouni,doctor,Urgences,leila.ouni@ibnsina-clinic.example,day,La Marsa
+U224,Nour Mejri,receptionist,Accueil,nour.mejri@ibnsina-clinic.example,day,Tunis
+U225,Mehdi Jebali,nurse,Chirurgie,mehdi.jebali@ibnsina-clinic.example,night,Tunis
+U226,Asma Mabrouk,doctor,Pédiatrie,asma.mabrouk@ibnsina-clinic.example,night,Tunis
+U227,Anis Chaabane,nurse,Chirurgie,anis.chaabane@ibnsina-clinic.example,day,La Marsa
+U228,Skander Mabrouk,administrative,Administration,skander.mabrouk@ibnsina-clinic.example,day,Tunis
+U229,Amine Bouazizi,lab technician,Radiologie,amine.bouazizi@ibnsina-clinic.example,day,Tunis
+U230,Asma Ben Salah,nurse,Cardiologie,asma.bensalah@ibnsina-clinic.example,day,La Marsa
+U231,Amira Dridi,lab technician,Laboratoire,amira.dridi@ibnsina-clinic.example,night,Tunis
+U232,Yosra Ouni,doctor,Maternité,yosra.ouni@ibnsina-clinic.example,night,Tunis
+U233,Rania Mejri,nurse,Pédiatrie,rania.mejri@ibnsina-clinic.example,day,La Marsa
+U234,Mehdi Bouazizi,nurse,Maternité,mehdi.bouazizi@ibnsina-clinic.example,night,Tunis
+U235,Amira Ferchichi,doctor,Chirurgie,amira.ferchichi@ibnsina-clinic.example,day,Tunis
+U236,Hichem Hammami,nurse,Maternité,hichem.hammami@ibnsina-clinic.example,night,Tunis
+U237,Ines Khelifi,pharmacist,Pharmacie,ines.khelifi@ibnsina-clinic.example,day,Tunis
+U238,Sami Chaabane,nurse,Chirurgie,sami.chaabane@ibnsina-clinic.example,day,Tunis
+U239,Amine Hammami,nurse,Pédiatrie,amine.hammami@ibnsina-clinic.example,day,Tunis
+U240,Rami Ayari,IT,Informatique,rami.ayari@ibnsina-clinic.example,day,Tunis
+U241,Emna Ouni,nurse,Chirurgie,emna.ouni@ibnsina-clinic.example,night,Tunis
+U242,Sarra Jebali,doctor,Pédiatrie,sarra.jebali@ibnsina-clinic.example,night,Tunis
+U243,Mariem Ben Salah,receptionist,Accueil,mariem.bensalah@ibnsina-clinic.example,day,Tunis
+U244,Anis Dridi,doctor,Chirurgie,anis.dridi@ibnsina-clinic.example,night,Tunis
+U245,Amine Sassi,receptionist,Accueil,amine.sassi@ibnsina-clinic.example,day,La Marsa
+U246,Khadija Mejri,doctor,Urgences,khadija.mejri@ibnsina-clinic.example,day,Tunis
+U247,Salma Ferchichi,nurse,Maternité,salma.ferchichi@ibnsina-clinic.example,day,Tunis
+U248,Fares Khelifi,lab technician,Radiologie,fares.khelifi@ibnsina-clinic.example,day,Tunis
+U249,Yosra Kammoun,doctor,Urgences,yosra.kammoun@ibnsina-clinic.example,day,Tunis
+U250,Aymen Belhadj,nurse,Pédiatrie,aymen.belhadj@ibnsina-clinic.example,day,Tunis
+U251,Salma Jaziri,doctor,Cardiologie,salma.jaziri@ibnsina-clinic.example,night,Tunis
+U252,Rania Belhadj,doctor,Chirurgie,rania.belhadj@ibnsina-clinic.example,day,La Marsa
+U253,Rami Haddad,lab technician,Radiologie,rami.haddad@ibnsina-clinic.example,day,La Marsa
+U254,Walid Mansouri,administrative,Facturation,walid.mansouri@ibnsina-clinic.example,day,Ariana
+U255,Skander Khelifi,nurse,Pédiatrie,skander.khelifi@ibnsina-clinic.example,day,Tunis
+U256,Bilel Gharbi,lab technician,Radiologie,bilel.gharbi@ibnsina-clinic.example,day,Tunis
+U257,Bilel Dridi,nurse,Chirurgie,bilel.dridi@ibnsina-clinic.example,day,Tunis
+U258,Oussama Haddad,doctor,Cardiologie,oussama.haddad@ibnsina-clinic.example,day,Ariana
+U259,Bilel Mansouri,lab technician,Laboratoire,bilel.mansouri@ibnsina-clinic.example,day,Tunis
+U260,Zied Gharbi,nurse,Maternité,zied.gharbi@ibnsina-clinic.example,day,Tunis
+U261,Salma Tlili,receptionist,Accueil,salma.tlili@ibnsina-clinic.example,day,Ben Arous
+U262,Bilel Riahi,doctor,Cardiologie,bilel.riahi@ibnsina-clinic.example,day,Tunis
+U263,Rami Sassi,nurse,Maternité,rami.sassi@ibnsina-clinic.example,night,Tunis
+U264,Yosra Sassi,lab technician,Laboratoire,yosra.sassi@ibnsina-clinic.example,day,Tunis
+U265,Nour Ayari,lab technician,Laboratoire,nour.ayari@ibnsina-clinic.example,day,La Marsa
+U266,Amira Mansouri,doctor,Pédiatrie,amira.mansouri@ibnsina-clinic.example,day,Tunis
+U267,Nour Mabrouk,lab technician,Radiologie,nour.mabrouk@ibnsina-clinic.example,day,Tunis
+U268,Hamza Mansouri,administrative,RH,hamza.mansouri@ibnsina-clinic.example,day,Ben Arous
+U269,Bilel Mejri,IT,Informatique,bilel.mejri@ibnsina-clinic.example,day,Tunis
+U270,Karim Sassi,lab technician,Radiologie,karim.sassi@ibnsina-clinic.example,night,Tunis
+U271,Mehdi Gharbi,nurse,Pédiatrie,mehdi.gharbi@ibnsina-clinic.example,day,Tunis
+U272,Bilel Belhadj,nurse,Maternité,bilel.belhadj@ibnsina-clinic.example,day,Ben Arous
+U273,Sami Jebali,administrative,Facturation,sami.jebali@ibnsina-clinic.example,day,La Marsa
+U274,Fares Mansouri,lab technician,Laboratoire,fares.mansouri@ibnsina-clinic.example,night,La Marsa
+U275,Dorra Bouazizi,IT,Informatique,dorra.bouazizi@ibnsina-clinic.example,night,Tunis
+U276,Salma Baccouche,nurse,Maternité,salma.baccouche@ibnsina-clinic.example,night,Ariana
+U277,Salma Mabrouk,doctor,Cardiologie,salma.mabrouk@ibnsina-clinic.example,day,Ariana
+U278,Aymen Hammami,nurse,Pédiatrie,aymen.hammami@ibnsina-clinic.example,day,La Marsa
+U279,Oussama Baccouche,receptionist,Accueil,oussama.baccouche@ibnsina-clinic.example,day,Ben Arous
+U280,Bilel Ferchichi,nurse,Cardiologie,bilel.ferchichi@ibnsina-clinic.example,day,La Marsa
+U281,Mehdi Ayari,pharmacist,Pharmacie,mehdi.ayari@ibnsina-clinic.example,day,Tunis
+U282,Sarra Jaziri,IT,Informatique,sarra.jaziri@ibnsina-clinic.example,day,Tunis
+U283,Aymen Kammoun,nurse,Cardiologie,aymen.kammoun@ibnsina-clinic.example,day,Tunis
+U284,Khadija Chaabane,doctor,Chirurgie,khadija.chaabane@ibnsina-clinic.example,day,Tunis
+U285,Fares Kammoun,administrative,Facturation,fares.kammoun@ibnsina-clinic.example,day,Tunis
+U286,Asma Chaabane,nurse,Urgences,asma.chaabane@ibnsina-clinic.example,night,Tunis
+U287,Hamza Tlili,nurse,Pédiatrie,hamza.tlili@ibnsina-clinic.example,day,Tunis
+U288,Sami Khelifi,doctor,Chirurgie,sami.khelifi@ibnsina-clinic.example,day,Tunis
+U289,Rami Tlili,doctor,Chirurgie,rami.tlili@ibnsina-clinic.example,day,Tunis
+U290,Aymen Gharbi,doctor,Urgences,aymen.gharbi@ibnsina-clinic.example,night,Tunis
+U291,Sarra Ouni,receptionist,Accueil,sarra.ouni@ibnsina-clinic.example,night,Tunis
+U292,Ines Trabelsi,doctor,Cardiologie,ines.trabelsi@ibnsina-clinic.example,day,La Marsa
+U293,Oussama Gharbi,administrative,Administration,oussama.gharbi@ibnsina-clinic.example,day,Ariana
+U294,Hela Mabrouk,doctor,Urgences,hela.mabrouk@ibnsina-clinic.example,day,La Marsa
+U295,Mehdi Khelifi,nurse,Chirurgie,mehdi.khelifi@ibnsina-clinic.example,night,Tunis
+U296,Salma Haddad,nurse,Chirurgie,salma.haddad@ibnsina-clinic.example,night,Tunis
+U297,Sarra Kammoun,nurse,Maternité,sarra.kammoun@ibnsina-clinic.example,day,Tunis
+U298,Sami Saidi,nurse,Chirurgie,sami.saidi@ibnsina-clinic.example,day,Tunis
+U299,Olfa Ben Salah,doctor,Pédiatrie,olfa.bensalah@ibnsina-clinic.example,day,Tunis
+U300,Salma Ouni,doctor,Urgences,salma.ouni@ibnsina-clinic.example,day,Tunis

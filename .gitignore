@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PhishResponse: regenerable binary cache
+data/cache/embeddings.npz
