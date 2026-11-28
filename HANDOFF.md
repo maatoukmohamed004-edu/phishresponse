@@ -6,7 +6,7 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 | File | Status |
 |---|---|
 | `output/incident.json` | **REAL**, from `agents.py` (LLM-written reports, every sentence cited and checked). `run_all.py` writes the same file with template reports; whichever runs last wins. Reported email C071; abused U024, U186; 27 patients. |
-| `output/test_predictions.csv` | **STUB** (random scores for T001–T080). The real exam is scored once, at the freeze (`hunter.py --exam`). |
+| `output/test_predictions.csv` | **REAL, FINAL**: the full model on the exam, scored once after tag `model-freeze`. `test_predictions_textonly.csv` is the ablation. Results in `results.md`. |
 | `output/agent_trace.jsonl` | **REAL**, from `agents.py`. This is an extra file you can show as the agents' steps in the UI. |
 
 ## Citation format (used in `evidence`, `why` and `reports`)
