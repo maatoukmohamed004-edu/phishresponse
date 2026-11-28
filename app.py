@@ -74,3 +74,61 @@ for ex in exemples:
     with st.container(border=True):
         st.markdown(f"**{ex.get('subject', '(sans sujet)')}**")
         st.caption(ex.get("snippet", ""))     
+
+        # ---------- Partie 3 : Étape 2 Personnes à risque ----------
+import pandas as pd
+
+st.header("Étape 2 – Personnes à risque")
+
+ORDRE_RISQUE = {"very high": 0, "high": 1, "medium": 2, "low": 3}
+COULEURS_RISQUE = {
+    "very high": "#e53935",  # rouge
+    "high": "#fb8c00",       # orange
+    "medium": "#fdd835",     # jaune
+    "low": "#43a047",        # vert
+}
+
+personnel = pd.DataFrame(incident.get("users", []))
+
+if personnel.empty:
+    st.info("Aucun utilisateur dans le fichier.")
+else:
+    afficher_tout = st.checkbox("Afficher tout le personnel")
+
+    if not afficher_tout and "status" in personnel.columns:
+        personnel = personnel[personnel["status"] != "received"]
+
+    # Tri : risque le plus élevé d'abord
+    personnel = personnel.assign(
+        _ordre=personnel["risk"].map(ORDRE_RISQUE).fillna(99)
+    ).sort_values("_ordre").drop(columns="_ordre")
+
+    # Les preuves (liste) deviennent du texte simple
+    if "evidence" in personnel.columns:
+        personnel["evidence"] = personnel["evidence"].apply(
+            lambda e: ", ".join(e) if isinstance(e, list) else e
+        )
+
+    def colorer_risque(valeur):
+        couleur = COULEURS_RISQUE.get(valeur)
+        if couleur is None:
+            return ""
+        texte = "black" if valeur == "medium" else "white"
+        return f"background-color: {couleur}; color: {texte}"
+
+    st.caption(f"{len(personnel)} personne(s) affichée(s)")
+    st.dataframe(
+        personnel.style.map(colorer_risque, subset=["risk"]),
+        width="stretch",
+        hide_index=True,
+    )
+
+st.subheader("Dossiers patients consultés")
+patients = pd.DataFrame(incident.get("patients_accessed", []))
+
+if patients.empty:
+    st.info("Aucun dossier patient consulté.")
+else:
+    nb_high = int((patients["sensitivity"] == "high").sum())
+    st.metric("Dossiers de sensibilité « high »", nb_high)
+    st.dataframe(patients, width="stretch", hide_index=True)
