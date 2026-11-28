@@ -1,0 +1,13 @@
+email_id,predicted_label,score
+T001,phish,0.9988
+T002,legit,0.0275
+T003,phish,0.7193
+T004,legit,0.212
+T005,phish,0.8567
+T006,legit,0.0372
+T007,legit,0.0947
+T008,phish,0.9696
+T009,legit,0.0281
+T010,legit,0.555
+T011,phish,0.9139
+T012,legit,0.1492
