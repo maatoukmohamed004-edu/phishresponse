@@ -230,3 +230,6 @@ video/out/
 video/.venv/
 video/voices/
 video/bin/
+
+# manual-test scenario output (contains the tool's findings = spoilers)
+output_manual_test/

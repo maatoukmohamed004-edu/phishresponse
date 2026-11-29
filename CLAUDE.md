@@ -7,7 +7,8 @@ Our tool = local AI agents that investigate and help one IT person recover fast.
 
 ## Team & split
 - Med (this repo's engine): data generator, ML models, agents → writes output/ handshake files.
-- Yassine: app.py (Streamlit screen) + evaluate.py, built against the handshake files below.
+- Yassine: app.py (Streamlit screen), built against the handshake files below. Scoring is done by
+  hunter.py --exam (exam, once), run_all.py (self-check vs ground truth) and baselines.py.
 - Sadok, Rahma: data files below (arrive during the night). Until then use small practice
   files in the SAME format.
 

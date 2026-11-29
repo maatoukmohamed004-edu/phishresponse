@@ -60,3 +60,17 @@ These are not part of the running program. We list them because they helped prod
 
 - Section 6 of the report lists the same components.
 - Exact versions: uv.lock (with pyproject.toml), and requirements.txt for pip.
+
+## 7. Demo video only (not part of the prototype)
+
+These tools were used only to make the demo video (`video/`). The running program does not use them.
+
+| Tool | Used for | Licence (checked locally) |
+| --- | --- | --- |
+| Kokoro-82M TTS (`kokoro-onnx`, voice `af_heart`) | Narration voice (synthetic) | not checked |
+| Playwright + its Chromium build | Driving the live app (cursor, highlights, scrolling) and rendering the title/end cards | Playwright: Apache-2.0; Chromium: not checked |
+| wf-recorder | Recording the real screen | MIT |
+| asciicast format (our own pty recorder, `video/record_terminal.py`) + agg | Recording the genuine `agents.py` run and rendering it as video | agg: not checked |
+| ffmpeg | Editing, ×4 speed-up, crossfades, encoding | GPL-3.0-only |
+| faster-whisper (`base.en`) | Checking the narration's pronunciation and choosing the voice | MIT |
+| Piper TTS (`en_US-lessac-medium`) | Voice of the first video version only (v1) | GPL-3.0-or-later |
