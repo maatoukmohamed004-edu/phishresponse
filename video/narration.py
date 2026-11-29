@@ -1,4 +1,5 @@
-"""Narration: one Piper TTS WAV per scene, text checked against the REAL numbers of this run.
+"""Narration: one Kokoro-82M TTS WAV per scene (voice af_heart, speed 0.95), text checked against the REAL numbers
+of this run. Voice chosen with video/voice_test.py (lowest word error rate when transcribed back).
 
 Reads output/incident.json, output/normal_cases.json, output/agent_trace.jsonl and output/baselines/*.json.
 Every number spoken is asserted against these files; if one differs, the build stops instead of saying it.
@@ -10,11 +11,18 @@ import json
 import wave
 from pathlib import Path
 
-from piper import PiperVoice
+import numpy as np
+import soundfile as sf
+from kokoro_onnx import Kokoro
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "video" / "out"
-VOICE = ROOT / "video" / "voices" / "en_US-lessac-medium.onnx"
+VOICES = ROOT / "video" / "voices"
+VOICE, LANG, SPEED = "af_heart", "en-us", 0.95
+# pronunciation fixes for the TTS only (subtitles keep the real spelling); checked on Kokoro's phonemes:
+# "Sfax" was read as "ESS-fax" -> one syllable "sfæks"
+PHONEME_FIX = {"ˈɛsfˈæks": "sfˈæks"}
+TTS_TEXT = {"PhishResponse": "Phish Response", "TuniHack": "Tuni Hack"}
 
 WORDS = {1: "one", 2: "two", 4: "four", 7: "seven", 15: "fifteen", 20: "twenty", 21: "twenty-one", 27: "twenty-seven",
          40: "forty", 57: "fifty-seven", 300: "three hundred", 0: "zero"}
@@ -74,7 +82,7 @@ def script(f: dict) -> list[dict]:
     if f["patients_report_fallback"]:
         s6 += " This time, the AI's patient letter failed that check, so the tool used our verified template instead."
     return [
-        {"id": "S0", "text": "Phish Response. Tuni Hack twelve, track five: response and recovery."},
+        {"id": "S0", "text": "PhishResponse. TuniHack twelve, track five: response and recovery."},
         {"id": "S1", "text": "Clinique Ibn Sina: three hundred staff, one IT person. An AI-written phishing campaign hit every "
                              "mailbox, and every email is worded differently. One employee reports one email. Five local AI "
                              "agents investigate it, on this laptop, in under a minute. This is a real run, shown four times faster."},
@@ -99,14 +107,21 @@ def script(f: dict) -> list[dict]:
 def main():
     f = facts()
     segs = script(f)
-    voice = PiperVoice.load(str(VOICE))
+    k = Kokoro(str(VOICES / "kokoro-v1.0.onnx"), str(VOICES / "voices-v1.0.bin"))
     (OUT / "audio").mkdir(parents=True, exist_ok=True)
     for s in segs:
         path = OUT / "audio" / f"{s['id']}.wav"
-        with wave.open(str(path), "wb") as wf:
-            voice.synthesize_wav(s["text"], wf)
-        with wave.open(str(path)) as wf:
-            s["duration"] = round(wf.getnframes() / wf.getframerate(), 3)
+        tts = s["text"]
+        for a, b in TTS_TEXT.items():
+            tts = tts.replace(a, b)
+        ph = k.tokenizer.phonemize(tts, LANG)
+        for a, b in PHONEME_FIX.items():
+            ph = ph.replace(a, b)
+        audio, sr = k.create(ph, voice=VOICE, speed=SPEED, lang=LANG, is_phonemes=True)
+        audio = np.concatenate([np.zeros(int(0.05 * sr), np.float32), audio, np.zeros(int(0.1 * sr), np.float32)])
+        sf.write(str(path), audio, sr, subtype="PCM_16")
+        s["tts_text"], s["phonemes"] = tts, ph
+        s["duration"] = round(len(audio) / sr, 3)
         s["wav"] = str(path)
         print(f"{s['id']}: {s['duration']:5.2f} s  {s['text'][:70]}")
     (OUT / "segments.json").write_text(json.dumps({"facts": f, "segments": segs}, ensure_ascii=False, indent=1), encoding="utf-8")

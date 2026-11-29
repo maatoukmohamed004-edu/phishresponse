@@ -15,13 +15,15 @@ import sys
 import termios
 import time
 
-COLS, ROWS = 100, 28
-CMD = ["uv", "run", "python", "agents.py"]
+COLS, ROWS = 140, 33
+# the genuine run; `fold -s` only breaks long lines at spaces for display (no mid-word wraps)
+SHOWN = "uv run python agents.py | fold -s -w 138"
+CMD = ["bash", "-c", "PYTHONUNBUFFERED=1 uv run python agents.py 2>&1 | fold -s -w 138"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def main(out_path: str) -> None:
-    env = {**os.environ, "TERM": "xterm-256color", "COLUMNS": str(COLS), "LINES": str(ROWS)}
+    env = {**os.environ, "PYTHONUNBUFFERED": "1", "TERM": "xterm-256color", "COLUMNS": str(COLS), "LINES": str(ROWS)}
     pid, fd = pty.fork()
     if pid == 0:  # child: the real command, in the project folder
         os.chdir(ROOT)
@@ -29,8 +31,7 @@ def main(out_path: str) -> None:
     fcntl.ioctl(fd, termios.TIOCSWINSZ, struct.pack("HHHH", ROWS, COLS, 0, 0))
     t0 = time.time()
     events = []
-    prompt = "$ uv run python agents.py\r\n"
-    events.append([0.0, "o", "\x1b[1;32m$\x1b[0m uv run python agents.py\r\n"])
+    events.append([0.0, "o", f"\x1b[1;32m$\x1b[0m {SHOWN}\r\n"])
     while True:
         r, _, _ = select.select([fd], [], [], 0.5)
         if fd in r:
@@ -49,7 +50,7 @@ def main(out_path: str) -> None:
     elapsed = time.time() - t0
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(json.dumps({"version": 2, "width": COLS, "height": ROWS, "timestamp": int(t0),
-                            "command": " ".join(CMD), "env": {"TERM": "xterm-256color"}}) + "\n")
+                            "command": SHOWN, "env": {"TERM": "xterm-256color"}}) + "\n")
         for ev in events:
             f.write(json.dumps(ev, ensure_ascii=False) + "\n")
     print(f"recorded {len(events)} chunks in {elapsed:.1f} s -> {out_path}")

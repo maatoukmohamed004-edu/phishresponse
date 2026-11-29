@@ -65,7 +65,7 @@ INIT_JS = r"""
 class Rec:
     def __init__(self, page, t0):
         self.p, self.t0, self.cur = page, t0, (760, 430)
-        self.failures = []
+        self.failures, self.boxes, self.where = [], [], (None, None)
 
     def now(self):
         return time.monotonic() - self.t0
@@ -97,6 +97,8 @@ class Rec:
         if point:
             self.glide(x + min(w * 0.5, 160), y + h * 0.5)
         self.p.evaluate(f"() => __hlBox({x}, {y}, {w}, {h})")
+        self.boxes.append({"scene": self.where[0], "cue": self.where[1], "t": round(self.now(), 3),
+                           "x": x, "y": y, "w": w, "h": h})
 
     def hl(self, *locs, point=True):
         bbs = [l.bounding_box() for l in locs]
@@ -138,6 +140,7 @@ def run_scene(r, seg, actions, log):
         wait = start + frac * dur - r.now()
         if wait > 0:
             r.p.wait_for_timeout(int(wait * 1000))
+        r.where = (seg["id"], cue if isinstance(cue, str) else f"{cue:.2f}")
         try:
             fn()
         except Exception as e:  # keep recording; screenshot for debugging
@@ -149,6 +152,117 @@ def run_scene(r, seg, actions, log):
         r.p.wait_for_timeout(int(rest * 1000))
     log.append({"id": seg["id"], "start": round(start, 3), "end": round(r.now(), 3), "duration_voice": dur})
     print(f"  {seg['id']}: {start:6.2f} -> {r.now():6.2f} s")
+
+
+def run_scenes(page, r, segs):
+    """All scenes S2..S8 on an already loaded page (headless or real screen). Returns the scene log."""
+    log = []
+
+    # S2 (with the browser's top scene S1 at its start): reported email, metric 300, examples
+    run_scene(r, segs["S2"], [
+        (0.02, lambda: r.hl(heading(page, "Email signalé"), page.get_by_text("Sujet :").first)),
+        ("the tool finds", lambda: (r.clear(), r.scroll_to(heading(page, "Étape 1")),
+                                    r.hl(page.get_by_test_id("stMetric").filter(has_text="Emails dans la campagne")))),
+        ("Look at the examples", lambda: r.hl(heading(page, "Exemples d'emails"), page.locator(
+            f"xpath=//strong[normalize-space(.)=\"{EXAMPLES[-1]}\"]/ancestor::*[@data-testid='stVerticalBlock'][1]").first)),
+    ], log)
+
+    people = df_after(page, "Personnes à risque")
+    # S3: red rows U024/U186 -> patient files -> evidence column
+    run_scene(r, segs["S3"], [
+        (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Étape 2")))),
+        ("two accounts", lambda: r.df_rows(people, 0, 2)),
+        ("Twenty-seven", lambda: (r.clear(), r.scroll_to(heading(page, "Dossiers patients")),
+                                  r.hl(page.get_by_test_id("stMetric").filter(has_text="sensibilité"),
+                                       df_after(page, "Dossiers patients consultés")))),
+        ("Every line", lambda: (r.clear(), r.scroll_to(heading(page, "Étape 2")), r.df_col(people, 798, 1376, rows=6))),
+    ], log)
+
+    # S4: hover the 02:10 point of the timeline
+    def hover_point():
+        pts = page.locator(".scatterlayer .points path")
+        b = pts.nth(12).bounding_box()
+        r.glide(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2, ms=900)
+        page.mouse.move(b["x"] + b["width"] / 2 + 0.5, b["y"] + b["height"] / 2)
+    run_scene(r, segs["S4"], [
+        (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Étape 3"), offset=40))),
+        (0.12, hover_point),
+    ], log)
+
+    # S5: approve priority 1
+    def approve():
+        btn = page.get_by_role("button", name="Approuver").first
+        b = btn.bounding_box()
+        r.glide(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+        btn.click()
+        ok = page.get_by_text("Approuvé par Youssef").first
+        ok.wait_for(timeout=8000)
+        r.hl(ok, point=False)
+    run_scene(r, segs["S5"], [
+        (0.0, lambda: (r.glide(760, 430, 300), r.clear(), r.scroll_to(heading(page, "Étape 4")),
+                       r.hl(page.get_by_text("Priorité 1").first))),
+        ("approves", approve),
+    ], log)
+
+    # S6: reports, Patients tab, a grey citation
+    def patients_tab():
+        tab = page.get_by_role("tab", name="Patients")
+        b = tab.bounding_box()
+        r.glide(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+        tab.click()
+        page.wait_for_timeout(400)
+    run_scene(r, segs["S6"], [
+        (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Étape 5")))),
+        ("the patients", patients_tab),
+        ("A sentence without", lambda: r.hl(page.locator("span[style*='158, 158, 158'] >> visible=true").first)),
+    ], log)
+
+    # S7: normal case
+    night = df_after(page, "Cas normal")
+    def near_miss():
+        exp = page.get_by_text("Emails proches mais PAS dans la campagne").first
+        r.clear()
+        r.scroll_to(exp, offset=330)
+        b = exp.bounding_box()
+        r.glide(b["x"] + 120, b["y"] + b["height"] / 2)
+        exp.click()
+        page.wait_for_timeout(700)
+        df = page.locator("xpath=//*[contains(normalize-space(.), 'Emails proches mais PAS dans la campagne')]"
+                          "/following::*[@data-testid='stDataFrame'][1]").first
+        r.df_rows(df, 0, 1)
+    run_scene(r, segs["S7"], [
+        (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Cas normal")))),
+        ("Doctor", lambda: r.df_rows(night, 8, 1)),
+        ("Twenty-one", lambda: r.hl(page.get_by_test_id("stMetric").filter(has_text="Connexions de nuit"),
+                                    page.get_by_test_id("stMetric").filter(has_text="Innocents signalés"))),
+        ("And this real", near_miss),
+    ], log)
+
+    # S8: transparency, slow scroll through the agent cards
+    def open_reasoning():
+        exp = page.get_by_text("Voir le raisonnement des agents").first
+        r.clear()
+        r.scroll_to(heading(page, "Transparence"))
+        b = exp.bounding_box()
+        r.glide(b["x"] + 140, b["y"] + b["height"] / 2)
+        exp.click()
+        page.wait_for_timeout(800)
+    def slow_scroll():
+        m = page.evaluate("() => { const m = __main(); return [m.scrollTop, m.scrollHeight - m.clientHeight]; }")
+        badge = page.get_by_text("plan B").first
+        if badge.count() and badge.is_visible():
+            r.scroll_to(badge, offset=300, ms=1500)
+            r.hl(badge)
+        else:
+            remaining = max(1500, int((segs["S8"]["duration"] * 0.55) * 1000))
+            r.scroll_to_y(m[1], ms=remaining)
+            page.wait_for_timeout(remaining)
+    run_scene(r, segs["S8"], [
+        (0.0, open_reasoning),
+        (0.12, slow_scroll),
+    ], log)
+
+    return log
 
 
 def main():
@@ -168,119 +282,14 @@ def main():
         page.evaluate("() => __main().scrollTop = 0")
         page.mouse.move(*r.cur)
         page.wait_for_timeout(800)
-        log = []
-
-        # S2 (with the browser's top scene S1 at its start): reported email, metric 300, examples
-        run_scene(r, segs["S2"], [
-            (0.02, lambda: r.hl(heading(page, "Email signalé"), page.get_by_text("Sujet :").first)),
-            ("the tool finds", lambda: (r.clear(), r.scroll_to(heading(page, "Étape 1")),
-                                        r.hl(page.get_by_test_id("stMetric").filter(has_text="Emails dans la campagne")))),
-            ("Look at the examples", lambda: r.hl(heading(page, "Exemples d'emails"), page.locator(
-                f"xpath=//strong[normalize-space(.)=\"{EXAMPLES[-1]}\"]/ancestor::*[@data-testid='stVerticalBlock'][1]").first)),
-        ], log)
-
-        people = df_after(page, "Personnes à risque")
-        # S3: red rows U024/U186 -> patient files -> evidence column
-        run_scene(r, segs["S3"], [
-            (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Étape 2")))),
-            ("two accounts", lambda: r.df_rows(people, 0, 2)),
-            ("Twenty-seven", lambda: (r.clear(), r.scroll_to(heading(page, "Dossiers patients")),
-                                      r.hl(page.get_by_test_id("stMetric").filter(has_text="sensibilité"),
-                                           df_after(page, "Dossiers patients consultés")))),
-            ("Every line", lambda: (r.clear(), r.scroll_to(heading(page, "Étape 2")), r.df_col(people, 798, 1376, rows=6))),
-        ], log)
-
-        # S4: hover the 02:10 point of the timeline
-        def hover_point():
-            pts = page.locator(".scatterlayer .points path")
-            b = pts.nth(12).bounding_box()
-            r.glide(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2, ms=900)
-            page.mouse.move(b["x"] + b["width"] / 2 + 0.5, b["y"] + b["height"] / 2)
-        run_scene(r, segs["S4"], [
-            (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Étape 3"), offset=40))),
-            (0.12, hover_point),
-        ], log)
-
-        # S5: approve priority 1
-        def approve():
-            btn = page.get_by_role("button", name="Approuver").first
-            b = btn.bounding_box()
-            r.glide(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
-            btn.click()
-            ok = page.get_by_text("Approuvé par Youssef").first
-            ok.wait_for(timeout=8000)
-            r.hl(ok, point=False)
-        run_scene(r, segs["S5"], [
-            (0.0, lambda: (r.glide(760, 430, 300), r.clear(), r.scroll_to(heading(page, "Étape 4")),
-                           r.hl(page.get_by_text("Priorité 1").first))),
-            ("approves", approve),
-        ], log)
-
-        # S6: reports, Patients tab, a grey citation
-        def patients_tab():
-            tab = page.get_by_role("tab", name="Patients")
-            b = tab.bounding_box()
-            r.glide(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
-            tab.click()
-            page.wait_for_timeout(400)
-        run_scene(r, segs["S6"], [
-            (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Étape 5")))),
-            ("the patients", patients_tab),
-            ("A sentence without", lambda: r.hl(page.locator("span[style*='158, 158, 158'] >> visible=true").first)),
-        ], log)
-
-        # S7: normal case
-        night = df_after(page, "Cas normal")
-        def near_miss():
-            exp = page.get_by_text("Emails proches mais PAS dans la campagne").first
-            r.clear()
-            r.scroll_to(exp, offset=330)
-            b = exp.bounding_box()
-            r.glide(b["x"] + 120, b["y"] + b["height"] / 2)
-            exp.click()
-            page.wait_for_timeout(700)
-            df = page.locator("xpath=//*[contains(normalize-space(.), 'Emails proches mais PAS dans la campagne')]"
-                              "/following::*[@data-testid='stDataFrame'][1]").first
-            r.df_rows(df, 0, 1)
-        run_scene(r, segs["S7"], [
-            (0.0, lambda: (r.clear(), r.scroll_to(heading(page, "Cas normal")))),
-            ("Doctor", lambda: r.df_rows(night, 8, 1)),
-            ("Twenty-one", lambda: r.hl(page.get_by_test_id("stMetric").filter(has_text="Connexions de nuit"),
-                                        page.get_by_test_id("stMetric").filter(has_text="Innocents signalés"))),
-            ("And this real", near_miss),
-        ], log)
-
-        # S8: transparency, slow scroll through the agent cards
-        def open_reasoning():
-            exp = page.get_by_text("Voir le raisonnement des agents").first
-            r.clear()
-            r.scroll_to(heading(page, "Transparence"))
-            b = exp.bounding_box()
-            r.glide(b["x"] + 140, b["y"] + b["height"] / 2)
-            exp.click()
-            page.wait_for_timeout(800)
-        def slow_scroll():
-            m = page.evaluate("() => { const m = __main(); return [m.scrollTop, m.scrollHeight - m.clientHeight]; }")
-            badge = page.get_by_text("plan B").first
-            if badge.count() and badge.is_visible():
-                r.scroll_to(badge, offset=300, ms=1500)
-                r.hl(badge)
-            else:
-                remaining = max(1500, int((segs["S8"]["duration"] * 0.55) * 1000))
-                r.scroll_to_y(m[1], ms=remaining)
-                page.wait_for_timeout(remaining)
-        run_scene(r, segs["S8"], [
-            (0.0, open_reasoning),
-            (0.12, slow_scroll),
-        ], log)
-
+        log = run_scenes(page, r, segs)
         page.evaluate(f"() => __sync('{SYNC['END']}')")
         page.wait_for_timeout(1000)
         video_path = page.video.path()
         ctx.close()
         browser.close()
     shutil.copy(video_path, OUT / "browser.webm")
-    (OUT / "scenes.json").write_text(json.dumps({"scenes": log, "failures": r.failures}, indent=1))
+    (OUT / "scenes.json").write_text(json.dumps({"scenes": log, "failures": r.failures, "boxes": r.boxes}, indent=1))
     print("failures:", r.failures or "none")
 
 
