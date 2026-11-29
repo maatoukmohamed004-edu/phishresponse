@@ -81,10 +81,16 @@ Starting from the first reported email, the program answers five questions for t
 - **Header:** the id and subject of the reported email (C071).
 - **Step 1, Campaign:** the campaign size (300), the date and time of the first and last email, and 3 example emails: the reported one and the 2 most differently worded.
 - **Step 2, People at risk:** a table sorted by risk, coloured red, orange, yellow or green, with log citations as evidence. By default it hides people who only received the email, and a checkbox shows all 300. Below it: the number of highly sensitive patient files, and a table of the patient files opened.
+
+  ![Figure 1 – Step 2: people at risk, sorted by risk, each line with its log evidence.](screenshots/03_risques.png)
 - **Step 3, Timeline:** an interactive chart (hovering a point shows the event, its time and its evidence) and a table version.
 - **Step 4, Actions:** the 8 proposed actions in priority order, under the sentence "Ces actions sont des propositions. Rien n'est exécuté automatiquement." Each has an "Approuver" button that shows "Approuvé par Youssef à HH:MM", using the laptop's clock.
+
+  ![Figure 2 – Step 4: the proposed actions. The first has been approved (it shows who approved it and when), the others wait for approval. Nothing is executed.](screenshots/05_actions_approuvees.png)
 - **Step 5, Reports:** 4 tabs (Direction, Personnel, Patients, Agence), with citations in small grey text.
 - **Normal case:** a section 'Cas normal – ce que le programme N'A PAS signalé' with 3 numbers (21 logins on the attack night between 00:00 and 05:00, 4 flagged, 0 innocent flagged) and a table of those 21 logins with a ✅ Normal / 🔴 Suspect status, the reason and the log line; the night-shift doctor's 02:14 login is highlighted. An expander shows the 3 emails closest to the campaign that were correctly left out (for example R011 'Votre mot de passe expire demain').
+
+  ![Figure 3 – Normal case: the 21 logins on the attack night, with 4 flagged and 0 innocent ones flagged, including the night-shift doctor's 02:14 login.](screenshots/07_cas_normal.png)
 - **Transparency:** a section "Voir le raisonnement des agents" with one card per agent step: the agent, its tool, its summary and its duration. If a step fell back to plain code, the card shows a "plan B (fonction Python)" badge and the reason. It also shows the sentences the citation check rejected.
 
 The interface, actions, timeline events, evidence and reports are in French. The table column names, the risk and status values (for example "very high", "clicked") and the agents' summaries in the Transparency section are still in English.
@@ -99,7 +105,7 @@ The interface, actions, timeline events, evidence and reports are in French. The
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Staff                | 300 invented employees (roles, departments, shifts, usual city)                                                                                                                                                                                                                                                       |
 | Patients             | 300 invented patients, generated with Synthea, renamed with invented names, each given a sensitivity level (high, medium, low).                                                                                                                                                                                       |
-| Normal emails        | 1,000 normal clinic emails: 150 seed emails written with Claude, 321 rewordings by a local LLM (qwen2.5:7b), and 529 simple template variations (different greeting, sign-off or subject prefix). |
+| Normal emails        | 1,000 normal clinic emails: 150 seed emails written with Claude, 321 rewordings by a local LLM (qwen2.5:7b), and 529 simple template variations (different greeting, sign-off or subject prefix).                                                                                                                     |
 | Tricky normal emails | 50 urgent but harmless emails (real-looking CNAM reminders, password-expiry notices, director memos) that teach the program not to panic                                                                                                                                                                              |
 | Campaign emails      | The simulated CNAM phishing campaign: 300 emails, each worded differently (formal, urgent, friendly, very short, Darija). 100 seed emails written with Claude, plus 200 rewordings by a local LLM. In total the generated mailbox has 1,350 emails (300 campaign, 1,050 normal).                                      |
 | Logs                 | Generated by a script over two simulated weeks: email delivery, clicks, password submissions, logins and patient-file access, plus normal noise such as night-shift staff logging in at night. The attack in them: 40 clicks, 7 password submissions, 2 abused accounts logging in from Sfax, 27 patient files opened |
@@ -111,7 +117,7 @@ The interface, actions, timeline events, evidence and reports are in French. The
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `paraphrase-multilingual-MiniLM-L12-v2` (Sentence-Transformers) | Meaning fingerprints of emails                                                                                      | Used as is, not fine-tuned                                                                                                                                      |
 | scikit-learn (logistic regression, IsolationForest)             | Phishing classifier, login anomaly detection                                                                        | Our training data, link features, thresholds chosen on training data, training on split=train only, and the "unusual and has a concrete reason" rule for logins |
-| Ollama with `qwen2.5:7b`                                        | Rewording seed emails (200 campaign + 321 normal rewordings), agent tool calling, drafting the messages in French    | Our prompts, tool definitions and citation check                                                                                                                |
+| Ollama with `qwen2.5:7b`                                        | Rewording seed emails (200 campaign + 321 normal rewordings), agent tool calling, drafting the messages in French   | Our prompts, tool definitions and citation check                                                                                                                |
 | Synthea                                                         | Base for the synthetic patients                                                                                     | Renaming, sensitivity labels, 300-patient selection                                                                                                             |
 | Claude (Anthropic)                                              | Generating seed data (staff list, normal, tricky and campaign seed emails, patient renaming) and helping write code | Prompts, review and decisions by the team                                                                                                                       |
 | ChatGPT (OpenAI)                                                | Expanding the 10 team-written example phishing emails into the phishing exam emails                                 | The 10 example emails, the pretexts, and review by the team                                                                                                     |
@@ -233,12 +239,12 @@ Later runs during the demo and the video: ≈01:27 `demo.py` after a laptop rest
 
 We compared our tool with simple methods that do not use our solution (code: `baselines.py`, raw numbers: `output/baselines/`). The keyword filter and TF-IDF were each scored once on the exam, after `model-freeze`; the mailbox search and the login rule were run on our generated mailbox and logs.
 
-| Simple method | Its result | Ours |
-| --- | --- | --- |
-| Mailbox search, same subject as C071 | 1 of 300 | 300 of 300, 0 wrong |
-| Keyword filter, exam | 33/40 caught, 8/40 false alarms (19/50 tricky) | 33/40, 0/40 (0/50 tricky, out-of-fold) |
-| TF-IDF + logistic regression, text only, exam | 16/40 | 20/40 (text-only) |
-| Rule "flag every login 00:00–05:00" | 4/4 attacker logins, 219 innocent logins flagged (57 of 60 night-shift staff, incl. the night doctor 7/7) | 4/4, 0 innocent |
+| Simple method                                 | Its result                                                                                                | Ours                                   |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| Mailbox search, same subject as C071          | 1 of 300                                                                                                  | 300 of 300, 0 wrong                    |
+| Keyword filter, exam                          | 33/40 caught, 8/40 false alarms (19/50 tricky)                                                            | 33/40, 0/40 (0/50 tricky, out-of-fold) |
+| TF-IDF + logistic regression, text only, exam | 16/40                                                                                                     | 20/40 (text-only)                      |
+| Rule "flag every login 00:00–05:00"           | 4/4 attacker logins, 219 innocent logins flagged (57 of 60 night-shift staff, incl. the night doctor 7/7) | 4/4, 0 innocent                        |
 
 TF-IDF beats our text-only model on our own training data (out-of-fold F1 0.978 vs 0.898) but does worse on the unseen exam (16 vs 20 of 40). The login comparison uses logs we generated ourselves.
 
