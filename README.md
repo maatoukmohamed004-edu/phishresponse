@@ -1,5 +1,8 @@
-# phishresponse
+# PhishResponse
 AI agents that help a hospital respond to and recover from an AI-written phishing campaign — TuniHack 12.0, Track 5
+
+**Team:** Mohamed Sadok Zitouni, Rahma Rekik, Mohamed Maatouk, Yassine Chaabani · TuniHack 12.0 (OSSEC, ENSI), Track 5 Response & Recovery
+**Demo video:** [VIDEO LINK – to add] · **Report:** report/ · **All results and every mistake:** results.md
 
 The scenario: the fictional Clinique Ibn Sina (Tunis, 300 staff) receives ~300 differently worded fake CNAM emails.
 40 people click, 7 type their password, and 2 accounts are used at ~2 a.m. from another city to open patient files.
@@ -157,6 +160,15 @@ Citations: email ids are bare (`C071`), log rows are `<file>#<row>` (1-based dat
   it's an easy world.
 - **Night-shift doctor:** 7 logins between 00:00 and 06:00, 0 flagged. Only the 4 attack logins are flagged.
 - **Agents:** 0 to 1 template fallback per run, depending on the run.
+- **Comparison with simple methods** (results.md section 5): same-subject mailbox search finds 1/300 vs our 300/300;
+  keyword filter 8/40 false alarms vs our 0/40; "flag every night login" flags 219 innocent logins (57 of 60
+  night-shift staff) vs our 0.
+- **Normal case on the attack night** (`output/normal_cases.json`): 21 logins between 00:00 and 05:00, 4 flagged (the
+  attacker), 0 innocent.
+
+## Demo video
+See `video/README.md`. The video shows the real prototype: a genuine `agents.py` run, sped up ×4 and labelled as such,
+then the live Streamlit app recorded on screen. The narration voice is synthetic (Kokoro TTS).
 
 ## Known limits
 - **Narrow training data:** the classifier saw a single phishing theme (CNAM account update). It misses unseen
