@@ -1,0 +1,59 @@
+{
+  "truth_size": 300,
+  "reported_email_id": "C071",
+  "rule": "exact match (lowercase, spaces collapsed) of the subject, or of the body's first sentence",
+  "same_subject": {
+    "from_reported": {
+      "found": 1,
+      "false_matches": 0
+    },
+    "from_each_of_300": {
+      "found_mean": 2.47,
+      "found_min": 1,
+      "found_max": 16,
+      "false_matches_mean": 0.0,
+      "false_matches_max": 0
+    }
+  },
+  "same_first_sentence": {
+    "from_reported": {
+      "found": 1,
+      "false_matches": 0
+    },
+    "from_each_of_300": {
+      "found_mean": 28.83,
+      "found_min": 1,
+      "found_max": 74,
+      "false_matches_mean": 40.34,
+      "false_matches_max": 108
+    }
+  },
+  "subject_or_first_sentence": {
+    "from_reported": {
+      "found": 1,
+      "false_matches": 0
+    },
+    "from_each_of_300": {
+      "found_mean": 30.07,
+      "found_min": 1,
+      "found_max": 85,
+      "false_matches_mean": 40.34,
+      "false_matches_max": 108
+    }
+  },
+  "ours_find_campaign": {
+    "from_reported": {
+      "found": 300,
+      "false_matches": 0
+    },
+    "from_each_of_300": {
+      "found_mean": 300.0,
+      "found_min": 300,
+      "found_max": 300,
+      "false_matches_mean": 0.0,
+      "false_matches_max": 0
+    }
+  },
+  "reported_subject": "Mot de passe expiré",
+  "reported_first_sentence": "votre mot de passe cnam a expiré"
+}

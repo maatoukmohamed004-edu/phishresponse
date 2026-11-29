@@ -88,8 +88,60 @@ def run_keyword():
     print("exam errors:", [(x["email_id"], x["label"], x["keyword_hits"]) for x in res["exam_errors"]])
 
 
+# ---------------------------------------------------------------- 2. classic mailbox search
+def _norm(t: str) -> str:
+    return re.sub(r"\s+", " ", (t or "").strip().lower()).strip(" .!?:;,")
+
+
+def first_sentence(body: str) -> str:
+    """Text up to the first . ! ? or line break (what a person would copy into the search box)."""
+    m = re.match(r"\s*([^.!?\n]*[.!?]?)", body or "")
+    return _norm(m.group(1) if m else "")
+
+
+def run_search():
+    import numpy as np
+    import hunter
+    from common import GENERATED_DIR, GROUND_TRUTH, load_json
+    emails = hunter.mailbox()[0]
+    truth = set(load_json(GROUND_TRUTH)["campaign_email_ids"])
+    rep = load_json(GENERATED_DIR / "sim_meta.json")["reported_email_id"]
+    subj = [_norm(e["subject"]) for e in emails]
+    first = [first_sentence(e["body"]) for e in emails]
+
+    def search(q_idx, keys):
+        hits = {emails[i]["email_id"] for i, k in enumerate(keys) if k and k == keys[q_idx]}
+        return len(hits & truth), len(hits - truth)
+
+    def ours(q_idx):
+        found = set(hunter.find_campaign(emails[q_idx]["email_id"])["email_ids"])
+        return len(found & truth), len(found - truth)
+
+    pos = {e["email_id"]: i for i, e in enumerate(emails)}
+    queries = [pos[i] for i in sorted(truth)]
+    res = {"truth_size": len(truth), "reported_email_id": rep,
+           "rule": "exact match (lowercase, spaces collapsed) of the subject, or of the body's first sentence"}
+    for name, fn in [("same_subject", lambda q: search(q, subj)), ("same_first_sentence", lambda q: search(q, first)),
+                     ("subject_or_first_sentence", lambda q: tuple(map(len, (
+                         ({emails[i]['email_id'] for i in range(len(emails)) if subj[i] == subj[q] or (first[i] and first[i] == first[q])} & truth),
+                         ({emails[i]['email_id'] for i in range(len(emails)) if subj[i] == subj[q] or (first[i] and first[i] == first[q])} - truth))))),
+                     ("ours_find_campaign", ours)]:
+        found_rep, false_rep = fn(pos[rep])
+        allq = np.array([fn(q) for q in queries])
+        res[name] = {"from_reported": {"found": found_rep, "false_matches": false_rep},
+                     "from_each_of_300": {"found_mean": round(float(allq[:, 0].mean()), 2), "found_min": int(allq[:, 0].min()),
+                                          "found_max": int(allq[:, 0].max()), "false_matches_mean": round(float(allq[:, 1].mean()), 2),
+                                          "false_matches_max": int(allq[:, 1].max())}}
+        a, b = res[name]["from_reported"], res[name]["from_each_of_300"]
+        print(f"{name:26s} from {rep}: {a['found']}/{len(truth)} found, {a['false_matches']} false | from each of the 300: "
+              f"found mean {b['found_mean']} (min {b['found_min']}, max {b['found_max']}), false mean {b['false_matches_mean']} (max {b['false_matches_max']})")
+    res["reported_subject"], res["reported_first_sentence"] = emails[pos[rep]]["subject"], first[pos[rep]]
+    save_json(OUT / "search.json", res)
+    print("reported subject:", res["reported_subject"], "| first sentence:", res["reported_first_sentence"])
+
+
 if __name__ == "__main__":
-    cmds = {"keyword": run_keyword}
+    cmds = {"keyword": run_keyword, "search": run_search}
     if len(sys.argv) != 2 or sys.argv[1] not in cmds:
         sys.exit(f"usage: baselines.py {'|'.join(cmds)}")
     cmds[sys.argv[1]]()
