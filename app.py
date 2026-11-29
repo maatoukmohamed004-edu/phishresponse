@@ -175,3 +175,32 @@ else:
         tableau["time"] = tableau["time"].dt.strftime("%d/%m/%Y %H:%M")
         tableau.columns = ["Heure", "Événement", "Preuve"]
         st.dataframe(tableau, width="stretch", hide_index=True)
+
+        # ---------- Partie 5 : Étape 4 Actions ----------
+st.header("Étape 4 – Actions")
+st.caption("Ces actions sont des propositions. Rien n'est exécuté automatiquement.")
+
+if "approbations" not in st.session_state:
+    st.session_state["approbations"] = {}
+
+actions = sorted(incident.get("actions", []), key=lambda a: a.get("priority", 99))
+
+if not actions:
+    st.info("Aucune action proposée.")
+
+for i, action in enumerate(actions):
+    action_id = str(action.get("id", i))
+    heure = st.session_state["approbations"].get(action_id)
+
+    with st.container(border=True):
+        col_texte, col_bouton = st.columns([5, 1])
+        with col_texte:
+            st.markdown(f"**Priorité {action.get('priority', '?')} – {action.get('title', '')}**")
+            st.caption(action.get("why", ""))
+            if heure:
+                st.success(f"✅ Approuvé par Youssef à {heure}")
+        with col_bouton:
+            if not heure:
+                if st.button("Approuver", key=f"approuver_{action_id}"):
+                    st.session_state["approbations"][action_id] = datetime.now().strftime("%H:%M")
+                    st.rerun()
