@@ -195,3 +195,39 @@ Honest details:
   device). The doctor's logins have none of these.
 - With the IsolationForest set to choose its own cut-off (`contamination="auto"`) and without the reason rule, the
   IsolationForest alone *did* flag the doctor. That's why we chose 0.005 plus the reason rule. That choice was made on our own synthetic logs, not tested on real ones.
+
+## 5. Comparison with simple methods
+
+Baselines are methods *without* our solution. Each was scored once on the exam (allowed explicitly on 29 Nov,
+reported as baselines only). Tuning, where there was any, used train data only. Nothing of ours was changed because
+of them, and tag `model-freeze` still holds. Raw numbers: `output/baselines/*.json`, code: `baselines.py`.
+
+| Method | What it finds | False alarms | Ours: finds | Ours: false alarms |
+|---|---|---|---|---|
+| 1. Keyword filter ("mot de passe", "urgent", "cliquez", "compte", "vérifier", "suspendu" or any link), exam | 33/40 phish | 8/40 legit exam emails, 19/50 tricky emails | 33/40 (full model) | 0/40; tricky 0/50 out-of-fold |
+| 2a. Mailbox search: same subject as the reported email | 1/300 from C071; on average 2.47/300 from any campaign email | 0 | 300/300 from C071 and from each of the 300 | 0 |
+| 2b. Mailbox search: same first sentence | 1/300 from C071; on average 28.83/300 | on average 40.34 legit emails (up to 108) | 300/300 | 0 |
+| 3. TF-IDF + LogisticRegression, text only, exam | 16/40 phish; Arabic/darija subset 1/5 | 0/40; subset 0/3 | text-only 20/40, full 33/40; subset text-only 3/5, full 4/5 | text-only 1/40, full 0/40; subset 0/3 |
+| 4. Login rule "flag every login 00:00–05:00" | 4/4 attacker logins | 219 innocent logins: 57 of the 60 night-shift staff, including the night-shift doctor (7/7) | 4/4 | 0 |
+
+**1. Keyword filter.**
+It catches the same 33 phish as our model, because on this exam both are really catching links, and it misses the
+same 7 link-free scams. But it raises 8 false alarms on legit exam emails and 19 on the 50 tricky ones, against 0 for ours.
+
+**2a. Same subject.**
+Every campaign email has its own AI-written subject, so a subject search finds almost nothing (often only the
+reported email itself). Our campaign finder works from meaning and the shared link domain, and finds all 300 from any start.
+
+**2b. Same first sentence.**
+First-sentence search does a bit better (28.83 found on average), but drowns them in legit mail, because many
+first sentences are greetings like "Bonjour,". Ours: 300 found, 0 wrong, from any start. Measured on our own synthetic mailbox.
+
+**3. TF-IDF + LogisticRegression.**
+On the training data TF-IDF is actually *better* than our text-only embeddings (out-of-fold F1 0.978 vs 0.898): it
+memorises the campaign's words very well. On the unseen exam it catches less (16/40 vs 20/40), and on Arabic/darija
+1/5 vs 3/5. The subset has only 8 emails, too few to conclude much.
+
+**4. Login rule 00:00–05:00.**
+The rule catches the attacker only because this attack happened at 02:00. It also wrongly flags 219 logins by 57
+of the 60 night-shift staff, who were simply at work. Ours catches the same 4 logins and flags nobody innocent,
+thanks to the off-shift, new-city and new-device reasons. Again, these are logs we generated ourselves.
