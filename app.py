@@ -204,3 +204,39 @@ for i, action in enumerate(actions):
                 if st.button("Approuver", key=f"approuver_{action_id}"):
                     st.session_state["approbations"][action_id] = datetime.now().strftime("%H:%M")
                     st.rerun()
+
+                    # ---------- Partie 6 : Étape 5 Rapports ----------
+import re
+
+st.header("Étape 5 – Rapports")
+
+# Une citation = du texte entre crochets, par exemple [auth.csv#17] ou [E1042, auth.csv#3]
+MOTIF_CITATION = re.compile(r"\[([^\[\]]+)\]")
+
+
+def citations_en_gris(texte):
+    """Met les citations entre crochets en petit texte gris."""
+    return MOTIF_CITATION.sub(
+        lambda m: f"<span style='color:#9e9e9e;font-size:0.8em'>[{m.group(1)}]</span>",
+        texte,
+    )
+
+
+rapports = incident.get("reports", {})
+ONGLETS = [
+    ("Direction", "director"),
+    ("Personnel", "staff"),
+    ("Patients", "patients"),
+    ("Agence", "agency"),
+]
+
+onglets = st.tabs([nom for nom, _ in ONGLETS])
+for onglet, (nom, cle) in zip(onglets, ONGLETS):
+    with onglet:
+        texte = rapports.get(cle)
+        if not texte:
+            st.info("Aucun texte pour ce rapport.")
+            continue
+        for paragraphe in str(texte).split("\n"):
+            if paragraphe.strip():
+                st.markdown(citations_en_gris(paragraphe), unsafe_allow_html=True)
