@@ -134,7 +134,9 @@ def commander(reported: str, llm: LLM | None) -> dict:
         pw = [{"user_id": u["user_id"], "name": u["name"], "role": u["role"],
                "cite": f"[{response._first_ref([x for x in u['evidence'] if 'mot de passe' in x], 'proxy.csv')}]"}
               for u in users if u["status"] == "password"]
-        return users, {"counts": s, "password_users": pw, "cite_campaign": f"[{args.get('campaign_email_id')}]"}
+        return users, {"counts": {k: v for k, v in s.items() if k != "abused"}, "password_users": pw,
+                       "account_abuse": "NOT CHECKED YET: the Forensics agent checks logins next; say nothing about abuse",
+                       "cite_campaign": f"[{args.get('campaign_email_id')}]"}
 
     _, users_pre = run_agent(
         llm, "Exposure", f"The Hunter found a campaign of {campaign['size']} emails (reported email {reported}). "

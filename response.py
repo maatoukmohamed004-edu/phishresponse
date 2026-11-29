@@ -48,6 +48,13 @@ def sentence_ok(s: str, ids, rows, allowed_numbers: set[str] | None = None) -> b
     brackets = BRACKET.findall(s)
     if not brackets:
         return False
+    depth = 0  # brackets must be balanced and never nested: "[a, [b]]" is a malformed citation
+    for ch in s:
+        depth += (ch == "[") - (ch == "]")
+        if depth < 0 or depth > 1:
+            return False
+    if depth != 0:
+        return False
     for inner in brackets:  # EVERY token of every bracket must be a real email id / log row
         if not all(ref_exists(t.strip(), ids, rows) for t in inner.split(",")):
             return False

@@ -147,7 +147,13 @@ Measured on 3 consecutive runs of the final code:
   - The citation gate rejects invented numbers, citations that don't resolve, and citations with no sentence around them.
 - **Limit:** the gate checks that every number and citation exists. It cannot check that a sentence's *meaning* is
   true. In one development run, the Exposure agent wrote "no one was directly abused" with a valid citation, before
-  Forensics had run. We fixed it with a prompt instruction, not with a hard check.
+  Forensics had run. We first fixed it with a prompt instruction, but that **was not enough**: after the laptop
+  restart (29 Nov ~01:30), the Exposure step summary said "no accounts were abused" again. The abuse count is now
+  removed from what the Exposure agent sees, and replaced by an explicit "not checked yet" field. In the next run the
+  claim was gone, but this is still not a hard check.
+- **Gate hole found and closed (29 Nov):** a nested citation `[proxy.csv#1757, [proxy.csv#1688], …]` had passed the
+  gate, because the inner brackets were valid. Brackets must now be balanced and never nested. This only affected the
+  agents' step summaries in `agent_trace.jsonl`, not the reports in `incident.json`.
 
 ### After switching the user-facing text to French (29 Nov, later the same night)
 
