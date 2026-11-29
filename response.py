@@ -10,7 +10,8 @@ import re
 
 from common import AUTH, EHR, MAIL_EVENTS, MAILBOX, PROXY, REF_RE, extract_refs, hhmm, load_jsonl
 
-SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z؀-ۿ0-9\"'«(])")
+# sentence boundary: . ! ? then a space then a capital (incl. French accented À É Ç...), Arabic letter, digit, quote
+SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ\u0600-\u06FF0-9\"'«(])")
 
 
 # ---------------------------------------------------------------- citation gate
@@ -110,10 +111,15 @@ def _ehr_refs(state, n=3) -> list[str]:
 
 
 # ---------------------------------------------------------------- containment (proposals only)
+def _event(state, kind):
+    return next((e for e in state["timeline"] if e.get("kind") == kind), None)
+
+
 def propose_actions(state: dict) -> list[dict]:
     camp, abused, s = state["campaign"], state["abused"], state["summary"]
     rep = state["reported_email_id"]
-    first_deliv = next((e["evidence"] for e in state["timeline"] if e["event"].startswith("First campaign")), rep)
+    fd = _event(state, "first_delivery")
+    first_deliv = fd["evidence"] if fd else rep
     acts = []
 
     def add(title, why):
@@ -121,30 +127,31 @@ def propose_actions(state: dict) -> list[dict]:
 
     if abused:
         users = ", ".join(sorted(abused))
-        add(f"Disable accounts {users} and revoke all their active sessions",
-            f"Logged in at night from {', '.join(sorted({i['city'] for i in abused.values()}))} on an unknown device "
-            f"after giving their password to the fake site {_c(*_abuse_refs(state)[:4])}")
+        add(f"Désactiver les comptes {users} et révoquer toutes leurs sessions actives",
+            f"Connexions de nuit depuis {', '.join(sorted({i['city'] for i in abused.values()}))} sur un appareil inconnu, "
+            f"après saisie du mot de passe sur le faux site {_c(*_abuse_refs(state)[:4])}")
         ips = sorted({i["ip"] for i in abused.values()})
-        add(f"Block attacker IP {', '.join(ips)} at the firewall and VPN", f"Source of the abusive logins {_c(*_abuse_refs(state)[:2])}")
+        add(f"Bloquer l'adresse IP de l'attaquant {', '.join(ips)} sur le pare-feu et le VPN",
+            f"Origine des connexions frauduleuses {_c(*_abuse_refs(state)[:2])}")
     if s["password"]:
-        add(f"Reset the passwords of the {s['password']} users who submitted credentials and enforce MFA for them",
-            f"Credentials were typed into the fake CNAM page {_c(*_pw_refs(state)[:3])}")
-    add(f"Purge the {camp['size']} campaign emails from every mailbox",
-        f"Same campaign as the reported email, delivered {camp['first_seen'][11:16]}-{camp['last_seen'][11:16]} "
+        add(f"Réinitialiser les mots de passe des {s['password']} utilisateurs qui les ont saisis et leur imposer la MFA",
+            f"Identifiants saisis sur la fausse page CNAM {_c(*_pw_refs(state)[:3])}")
+    add(f"Supprimer les {camp['size']} e-mails de la campagne de toutes les boîtes de réception",
+        f"Même campagne que l'e-mail signalé, envoyée entre {camp['first_seen'][11:16]} et {camp['last_seen'][11:16]} "
         f"{_c(rep, *extract_refs(first_deliv))}")
     doms = sorted(state["campaign_domains"])
     if doms:
-        add(f"Block {', '.join(doms)} at the web proxy and DNS",
-            f"Phishing landing page used by the campaign {_c(*_pw_refs(state)[:1])}")
+        add(f"Bloquer {', '.join(doms)} sur le proxy web et le DNS",
+            f"Page de phishing utilisée par la campagne {_c(*_pw_refs(state)[:1])}")
     if state["patients_raw"]:
         n = len({p["patient_id"] for p in state["patients_raw"]})
-        add(f"Preserve EHR and login logs and review the {n} patient files opened by the abused accounts",
-            f"Evidence for the investigation and for notification {_c(*_ehr_refs(state))}")
-        add("Prepare the notification to the INPDP and to the affected patients (Director + DPO decision)",
-            f"Health data of {n} patients was accessed without authorisation {_c(*_ehr_refs(state, 2))}")
+        add(f"Conserver les journaux du DPI et des connexions, et examiner les {n} dossiers patients ouverts par les comptes compromis",
+            f"Preuves pour l'enquête et pour la notification {_c(*_ehr_refs(state))}")
+        add("Préparer la notification à l'INPDP et aux patients concernés (décision de la Direction et du DPO)",
+            f"Les données de santé de {n} patients ont été consultées sans autorisation {_c(*_ehr_refs(state, 2))}")
     if s["clicked"]:
-        add(f"Contact the {s['clicked']} users who clicked; warn all staff about fake CNAM emails",
-            f"Clicks recorded on the campaign link {_c(_first_ref(next((u['evidence'] for u in state['users'] if u['status'] == 'clicked'), []), 'mail_events.csv'), rep)}")
+        add(f"Contacter les {s['clicked']} utilisateurs qui ont cliqué et prévenir tout le personnel des faux e-mails CNAM",
+            f"Clics enregistrés sur le lien de la campagne {_c(_first_ref(next((u['evidence'] for u in state['users'] if u['status'] == 'clicked'), []), 'mail_events.csv'), rep)}")
     return acts
 
 
@@ -153,67 +160,71 @@ def draft_reports(state: dict) -> dict[str, str]:
     camp, s, abused = state["campaign"], state["summary"], state["abused"]
     rep = state["reported_email_id"]
     day = camp["first_seen"][:10]
-    pz = next((e for e in state["timeline"] if "patient zero" in e["event"]), None)
+    pz = _event(state, "patient_zero")
     abuse = _abuse_refs(state)
     ehr = _ehr_refs(state)
     n_pat = len({p["patient_id"] for p in state["patients_raw"]})
     n_high = len({p["patient_id"] for p in state["patients_raw"] if p["sensitivity"] == "high"})
     n_exp = len({p["patient_id"] for p in state["patients_raw"] if "export" in p["actions"]})
-    cities = ", ".join(sorted({i["city"] for i in abused.values()})) or "an unknown location"
+    cities = ", ".join(sorted({i["city"] for i in abused.values()})) or "un lieu inconnu"
     first_login = min((i["first_login"] for i in abused.values()), default=None)
     ex = camp["examples"]
 
     director = [
-        f"On {day} between {hhmm(camp['first_seen'])} and {hhmm(camp['last_seen'])}, {camp['size']} differently worded "
-        f"fake CNAM emails reached our staff {_c(*[e['email_id'] for e in ex])}.",
-        f"{s['clicked']} people clicked the link and {s['password']} typed their password on the fake site {_c(*_pw_refs(state)[:3])}.",
+        f"Le {day}, entre {hhmm(camp['first_seen'])} et {hhmm(camp['last_seen'])}, {camp['size']} faux e-mails CNAM, "
+        f"tous rédigés différemment, ont été reçus par notre personnel {_c(*[e['email_id'] for e in ex])}.",
+        f"{s['clicked']} personnes ont cliqué sur le lien et {s['password']} ont saisi leur mot de passe sur le faux site "
+        f"{_c(*_pw_refs(state)[:3])}.",
     ]
     if abused:
-        director.append(f"{len(abused)} of these accounts ({', '.join(sorted(abused))}) were then used around "
-                        f"{hhmm(first_login)} from {cities} to open {n_pat} patient files, {n_high} of them highly sensitive "
+        director.append(f"{len(abused)} de ces comptes ({', '.join(sorted(abused))}) ont ensuite été utilisés vers "
+                        f"{hhmm(first_login)} depuis {cities} pour ouvrir {n_pat} dossiers patients, dont {n_high} très sensibles "
                         f"{_c(*(abuse[:2] + ehr[:1]))}.")
-    first_rep = next((e for e in state["timeline"] if "reports the email" in e["event"]), None)
+    first_rep = _event(state, "first_report")
     if first_rep:
-        director.append(f"A staff member ({first_rep['event'].split()[0]}) reported it to IT at {hhmm(first_rep['time'])}, "
-                        f"which started this investigation {_c(rep, *extract_refs(first_rep['evidence']))}.")
-    director.append(f"The proposed containment actions are listed below and none has been executed yet {_c(rep)}.")
+        director.append(f"Un membre du personnel ({first_rep['user']}) l'a signalé à l'informatique à {hhmm(first_rep['time'])}, "
+                        f"ce qui a déclenché cette enquête {_c(rep, *extract_refs(first_rep['evidence']))}.")
+    director.append(f"Les mesures de confinement proposées figurent ci-dessous et aucune n'a encore été exécutée {_c(rep)}.")
 
     staff = [
-        f"A fake email pretending to come from the CNAM asked staff to confirm their account on a fake website {_c(rep)}.",
-        f"The messages are all worded differently, for example \"{ex[0]['subject']}\" and \"{ex[-1]['subject']}\" "
+        f"Un faux e-mail se faisant passer pour la CNAM a demandé au personnel de confirmer son compte sur un faux site {_c(rep)}.",
+        f"Les messages sont tous rédigés différemment, par exemple « {ex[0]['subject']} » et « {ex[-1]['subject']} » "
         f"{_c(ex[0]['email_id'], ex[-1]['email_id'])}.",
-        f"If you clicked the link or typed your password, tell IT today; the {s['password']} affected passwords are being reset "
-        f"{_c(*_pw_refs(state)[:2])}.",
-        f"The CNAM never asks for your clinic password by email, and you can report suspicious messages with the Report button "
-        f"as a colleague did {_c(rep)}.",
+        f"Si vous avez cliqué sur le lien ou saisi votre mot de passe, prévenez l'informatique aujourd'hui ; les {s['password']} "
+        f"mots de passe concernés sont en cours de réinitialisation {_c(*_pw_refs(state)[:2])}.",
+        f"La CNAM ne demande jamais votre mot de passe de la clinique par e-mail, et vous pouvez signaler un message suspect "
+        f"avec le bouton Signaler, comme l'a fait un collègue {_c(rep)}.",
     ]
 
-    patients = []
     if abused:
         patients = [
-            f"On {first_login[:10]} at night, a person outside the clinic used a stolen staff account to view patient files "
-            f"{_c(*(abuse[:1] + ehr[:1]))}.",
-            f"Your file was among the {n_pat} files opened during that session {_c(*ehr[:2])}.",
-            f"The account was used after a fake CNAM email tricked a staff member into giving their password {_c(*_pw_refs(state)[:1])}.",
-            f"We have proposed blocking the accounts involved and are reviewing exactly which information was seen {_c(*abuse[:1])}.",
+            f"Dans la nuit du {first_login[:10]}, une personne extérieure à la clinique a utilisé un compte du personnel volé "
+            f"pour consulter des dossiers patients {_c(*(abuse[:1] + ehr[:1]))}.",
+            f"Votre dossier fait partie des {n_pat} dossiers ouverts pendant cette session {_c(*ehr[:2])}.",
+            f"Le compte a été utilisé après qu'un faux e-mail de la CNAM a piégé un membre du personnel, qui a donné son mot "
+            f"de passe {_c(*_pw_refs(state)[:1])}.",
+            f"Nous avons proposé le blocage des comptes concernés et nous vérifions précisément quelles informations ont été vues "
+            f"{_c(*abuse[:1])}.",
         ]
     else:
-        patients = [f"No patient file was accessed by the compromised accounts {_c(rep)}."]
+        patients = [f"Aucun dossier patient n'a été consulté par les comptes compromis {_c(rep)}."]
 
     agency = [
-        f"Clinique Ibn Sina (Tunis) reports a personal data breach following a phishing campaign on {day} {_c(rep)}.",
-        f"{camp['size']} fake CNAM emails were delivered between {hhmm(camp['first_seen'])} and {hhmm(camp['last_seen'])} "
+        f"La Clinique Ibn Sina (Tunis) notifie une violation de données personnelles à la suite d'une campagne de phishing "
+        f"le {day} {_c(rep)}.",
+        f"{camp['size']} faux e-mails CNAM ont été livrés entre {hhmm(camp['first_seen'])} et {hhmm(camp['last_seen'])} "
         f"{_c(*[e['email_id'] for e in ex[:2]])}.",
-        f"{s['password']} staff credentials were captured" + (f", first at {hhmm(pz['time'])}" if pz else "") +
+        f"{s['password']} identifiants du personnel ont été capturés" + (f", le premier à {hhmm(pz['time'])}" if pz else "") +
         f" {_c(*_pw_refs(state)[:2])}.",
     ]
     if abused:
         agency += [
-            f"{len(abused)} accounts were used from {cities} starting at {hhmm(first_login)} on {first_login[:10]} {_c(*abuse[:2])}.",
-            f"Health records of {n_pat} patients were viewed ({n_high} of high sensitivity) and {n_exp} were exported "
-            f"{_c(*ehr)}.",
-            f"Containment measures (account suspension, password resets, email purge, domain blocking) have been proposed "
-            f"to the clinic's management {_c(*abuse[:1])}.",
+            f"{len(abused)} comptes ont été utilisés depuis {cities} à partir de {hhmm(first_login)} le {first_login[:10]} "
+            f"{_c(*abuse[:2])}.",
+            f"Les dossiers médicaux de {n_pat} patients ont été consultés (dont {n_high} de sensibilité élevée) et {n_exp} "
+            f"ont été exportés {_c(*ehr)}.",
+            f"Des mesures de confinement (suspension des comptes, réinitialisation des mots de passe, suppression des e-mails, "
+            f"blocage du domaine) ont été proposées à la direction de la clinique {_c(*abuse[:1])}.",
         ]
     return {"director": " ".join(director), "staff": " ".join(staff),
             "patients": " ".join(patients), "agency": " ".join(agency)}

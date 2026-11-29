@@ -332,16 +332,16 @@
       "status": "abused",
       "risk": "very high",
       "evidence": [
-        "received C029-02 at 10:06 on 2026-11-26 [mail_events.csv#1482]",
-        "opened C029-02 at 12:00 on 2026-11-26 [mail_events.csv#1757]",
-        "clicked the link in C029-02 at 12:03 on 2026-11-26 [mail_events.csv#1762]",
-        "visited cnam-tn.example at 12:03 [proxy.csv#1754]",
-        "submitted the login form (password) on cnam-tn.example at 12:04 [proxy.csv#1757]",
-        "failed login at 02:09 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:09), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt [auth.csv#3182]",
-        "successful login at 02:10 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:10), new city Sfax, new device LAPTOP-7Q2K9X [auth.csv#3183]",
-        "same IP 198.51.100.23 also used on account(s) U186 [auth.csv#3186, auth.csv#3188]",
-        "opened 11 patient files between 02:11 and 02:27 [ehr_access.csv#3606, ehr_access.csv#3627]",
-        "exported 3 patient files [ehr_access.csv#3607, ehr_access.csv#3613, ehr_access.csv#3622]"
+        "a reçu C029-02 à 10:06 le 2026-11-26 [mail_events.csv#1482]",
+        "a ouvert C029-02 à 12:00 le 2026-11-26 [mail_events.csv#1757]",
+        "a cliqué sur le lien de C029-02 à 12:03 le 2026-11-26 [mail_events.csv#1762]",
+        "a visité cnam-tn.example à 12:03 [proxy.csv#1754]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 12:04 [proxy.csv#1757]",
+        "connexion échouée à 02:09 le 2026-11-27 depuis Sfax (198.51.100.23, LAPTOP-7Q2K9X) : hors horaire de travail (02:09), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X, tentative échouée [auth.csv#3182]",
+        "connexion réussie à 02:10 le 2026-11-27 depuis Sfax (198.51.100.23, LAPTOP-7Q2K9X) : hors horaire de travail (02:10), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X [auth.csv#3183]",
+        "même adresse IP 198.51.100.23 utilisée aussi sur le(s) compte(s) U186 [auth.csv#3186, auth.csv#3188]",
+        "a ouvert 11 dossiers patients entre 02:11 et 02:27 [ehr_access.csv#3606, ehr_access.csv#3627]",
+        "a exporté 3 dossiers patients [ehr_access.csv#3607, ehr_access.csv#3613, ehr_access.csv#3622]"
       ]
     },
     {
@@ -351,16 +351,16 @@
       "status": "abused",
       "risk": "very high",
       "evidence": [
-        "received C094-02 at 09:39 on 2026-11-26 [mail_events.csv#1374]",
-        "opened C094-02 at 10:37 on 2026-11-26 [mail_events.csv#1590]",
-        "clicked the link in C094-02 at 10:40 on 2026-11-26 [mail_events.csv#1599]",
-        "visited cnam-tn.example at 10:40 [proxy.csv#1673]",
-        "submitted the login form (password) on cnam-tn.example at 10:41 [proxy.csv#1675]",
-        "failed login at 02:30 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:30), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt [auth.csv#3186]",
-        "successful login at 02:31 on 2026-11-27 from Sfax (198.51.100.23, LAPTOP-7Q2K9X): outside shift (02:31), new city Sfax, new device LAPTOP-7Q2K9X [auth.csv#3188]",
-        "same IP 198.51.100.23 also used on account(s) U024 [auth.csv#3182, auth.csv#3183]",
-        "opened 16 patient files between 02:32 and 02:56 [ehr_access.csv#3630, ehr_access.csv#3665]",
-        "exported 4 patient files [ehr_access.csv#3631, ehr_access.csv#3639, ehr_access.csv#3647, ehr_access.csv#3657]"
+        "a reçu C094-02 à 09:39 le 2026-11-26 [mail_events.csv#1374]",
+        "a ouvert C094-02 à 10:37 le 2026-11-26 [mail_events.csv#1590]",
+        "a cliqué sur le lien de C094-02 à 10:40 le 2026-11-26 [mail_events.csv#1599]",
+        "a visité cnam-tn.example à 10:40 [proxy.csv#1673]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 10:41 [proxy.csv#1675]",
+        "connexion échouée à 02:30 le 2026-11-27 depuis Sfax (198.51.100.23, LAPTOP-7Q2K9X) : hors horaire de travail (02:30), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X, tentative échouée [auth.csv#3186]",
+        "connexion réussie à 02:31 le 2026-11-27 depuis Sfax (198.51.100.23, LAPTOP-7Q2K9X) : hors horaire de travail (02:31), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X [auth.csv#3188]",
+        "même adresse IP 198.51.100.23 utilisée aussi sur le(s) compte(s) U024 [auth.csv#3182, auth.csv#3183]",
+        "a ouvert 16 dossiers patients entre 02:32 et 02:56 [ehr_access.csv#3630, ehr_access.csv#3665]",
+        "a exporté 4 dossiers patients [ehr_access.csv#3631, ehr_access.csv#3639, ehr_access.csv#3647, ehr_access.csv#3657]"
       ]
     },
     {
@@ -370,11 +370,11 @@
       "status": "password",
       "risk": "very high",
       "evidence": [
-        "received C023-02 at 09:25 on 2026-11-26 [mail_events.csv#1306]",
-        "opened C023-02 at 10:42 on 2026-11-26 [mail_events.csv#1615]",
-        "clicked the link in C023-02 at 10:48 on 2026-11-26 [mail_events.csv#1626]",
-        "visited cnam-tn.example at 10:48 [proxy.csv#1686]",
-        "submitted the login form (password) on cnam-tn.example at 10:49 [proxy.csv#1688]"
+        "a reçu C023-02 à 09:25 le 2026-11-26 [mail_events.csv#1306]",
+        "a ouvert C023-02 à 10:42 le 2026-11-26 [mail_events.csv#1615]",
+        "a cliqué sur le lien de C023-02 à 10:48 le 2026-11-26 [mail_events.csv#1626]",
+        "a visité cnam-tn.example à 10:48 [proxy.csv#1686]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 10:49 [proxy.csv#1688]"
       ]
     },
     {
@@ -384,11 +384,11 @@
       "status": "password",
       "risk": "very high",
       "evidence": [
-        "received C092-01 at 09:49 on 2026-11-26 [mail_events.csv#1423]",
-        "opened C092-01 at 10:24 on 2026-11-26 [mail_events.csv#1539]",
-        "clicked the link in C092-01 at 10:30 on 2026-11-26 [mail_events.csv#1566]",
-        "visited cnam-tn.example at 10:30 [proxy.csv#1660]",
-        "submitted the login form (password) on cnam-tn.example at 10:33 [proxy.csv#1665]"
+        "a reçu C092-01 à 09:49 le 2026-11-26 [mail_events.csv#1423]",
+        "a ouvert C092-01 à 10:24 le 2026-11-26 [mail_events.csv#1539]",
+        "a cliqué sur le lien de C092-01 à 10:30 le 2026-11-26 [mail_events.csv#1566]",
+        "a visité cnam-tn.example à 10:30 [proxy.csv#1660]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 10:33 [proxy.csv#1665]"
       ]
     },
     {
@@ -398,11 +398,11 @@
       "status": "password",
       "risk": "very high",
       "evidence": [
-        "received C053 at 09:13 on 2026-11-26 [mail_events.csv#1199]",
-        "opened C053 at 09:56 on 2026-11-26 [mail_events.csv#1451]",
-        "clicked the link in C053 at 09:57 on 2026-11-26 [mail_events.csv#1452]",
-        "visited cnam-tn.example at 09:57 [proxy.csv#1631]",
-        "submitted the login form (password) on cnam-tn.example at 09:58 [proxy.csv#1633]"
+        "a reçu C053 à 09:13 le 2026-11-26 [mail_events.csv#1199]",
+        "a ouvert C053 à 09:56 le 2026-11-26 [mail_events.csv#1451]",
+        "a cliqué sur le lien de C053 à 09:57 le 2026-11-26 [mail_events.csv#1452]",
+        "a visité cnam-tn.example à 09:57 [proxy.csv#1631]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 09:58 [proxy.csv#1633]"
       ]
     },
     {
@@ -412,11 +412,11 @@
       "status": "password",
       "risk": "very high",
       "evidence": [
-        "received C021-02 at 10:16 on 2026-11-26 [mail_events.csv#1514]",
-        "opened C021-02 at 10:40 on 2026-11-26 [mail_events.csv#1605]",
-        "clicked the link in C021-02 at 10:43 on 2026-11-26 [mail_events.csv#1620]",
-        "visited cnam-tn.example at 10:43 [proxy.csv#1680]",
-        "submitted the login form (password) on cnam-tn.example at 10:45 [proxy.csv#1683]"
+        "a reçu C021-02 à 10:16 le 2026-11-26 [mail_events.csv#1514]",
+        "a ouvert C021-02 à 10:40 le 2026-11-26 [mail_events.csv#1605]",
+        "a cliqué sur le lien de C021-02 à 10:43 le 2026-11-26 [mail_events.csv#1620]",
+        "a visité cnam-tn.example à 10:43 [proxy.csv#1680]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 10:45 [proxy.csv#1683]"
       ]
     },
     {
@@ -426,11 +426,11 @@
       "status": "password",
       "risk": "high",
       "evidence": [
-        "received C044-02 at 09:20 on 2026-11-26 [mail_events.csv#1253]",
-        "opened C044-02 at 10:48 on 2026-11-26 [mail_events.csv#1624]",
-        "clicked the link in C044-02 at 10:48 on 2026-11-26 [mail_events.csv#1628]",
-        "visited cnam-tn.example at 10:48 [proxy.csv#1687]",
-        "submitted the login form (password) on cnam-tn.example at 10:50 [proxy.csv#1690]"
+        "a reçu C044-02 à 09:20 le 2026-11-26 [mail_events.csv#1253]",
+        "a ouvert C044-02 à 10:48 le 2026-11-26 [mail_events.csv#1624]",
+        "a cliqué sur le lien de C044-02 à 10:48 le 2026-11-26 [mail_events.csv#1628]",
+        "a visité cnam-tn.example à 10:48 [proxy.csv#1687]",
+        "a saisi son mot de passe dans le formulaire de cnam-tn.example à 10:50 [proxy.csv#1690]"
       ]
     },
     {
@@ -440,10 +440,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C009-01 at 10:32 on 2026-11-26 [mail_events.csv#1573]",
-        "opened C009-01 at 11:04 on 2026-11-26 [mail_events.csv#1663]",
-        "clicked the link in C009-01 at 11:06 on 2026-11-26 [mail_events.csv#1670]",
-        "visited cnam-tn.example at 11:06 [proxy.csv#1705]"
+        "a reçu C009-01 à 10:32 le 2026-11-26 [mail_events.csv#1573]",
+        "a ouvert C009-01 à 11:04 le 2026-11-26 [mail_events.csv#1663]",
+        "a cliqué sur le lien de C009-01 à 11:06 le 2026-11-26 [mail_events.csv#1670]",
+        "a visité cnam-tn.example à 11:06 [proxy.csv#1705]"
       ]
     },
     {
@@ -453,10 +453,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C013 at 09:19 on 2026-11-26 [mail_events.csv#1245]",
-        "opened C013 at 11:00 on 2026-11-26 [mail_events.csv#1650]",
-        "clicked the link in C013 at 11:03 on 2026-11-26 [mail_events.csv#1661]",
-        "visited cnam-tn.example at 11:03 [proxy.csv#1700]"
+        "a reçu C013 à 09:19 le 2026-11-26 [mail_events.csv#1245]",
+        "a ouvert C013 à 11:00 le 2026-11-26 [mail_events.csv#1650]",
+        "a cliqué sur le lien de C013 à 11:03 le 2026-11-26 [mail_events.csv#1661]",
+        "a visité cnam-tn.example à 11:03 [proxy.csv#1700]"
       ]
     },
     {
@@ -466,10 +466,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C004 at 09:14 on 2026-11-26 [mail_events.csv#1202]",
-        "opened C004 at 11:03 on 2026-11-26 [mail_events.csv#1659]",
-        "clicked the link in C004 at 11:05 on 2026-11-26 [mail_events.csv#1664]",
-        "visited cnam-tn.example at 11:05 [proxy.csv#1702]"
+        "a reçu C004 à 09:14 le 2026-11-26 [mail_events.csv#1202]",
+        "a ouvert C004 à 11:03 le 2026-11-26 [mail_events.csv#1659]",
+        "a cliqué sur le lien de C004 à 11:05 le 2026-11-26 [mail_events.csv#1664]",
+        "a visité cnam-tn.example à 11:05 [proxy.csv#1702]"
       ]
     },
     {
@@ -479,10 +479,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C032-02 at 10:25 on 2026-11-26 [mail_events.csv#1540]",
-        "opened C032-02 at 11:44 on 2026-11-26 [mail_events.csv#1721]",
-        "clicked the link in C032-02 at 11:47 on 2026-11-26 [mail_events.csv#1729]",
-        "visited cnam-tn.example at 11:47 [proxy.csv#1736]"
+        "a reçu C032-02 à 10:25 le 2026-11-26 [mail_events.csv#1540]",
+        "a ouvert C032-02 à 11:44 le 2026-11-26 [mail_events.csv#1721]",
+        "a cliqué sur le lien de C032-02 à 11:47 le 2026-11-26 [mail_events.csv#1729]",
+        "a visité cnam-tn.example à 11:47 [proxy.csv#1736]"
       ]
     },
     {
@@ -492,10 +492,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C005-02 at 10:13 on 2026-11-26 [mail_events.csv#1506]",
-        "opened C005-02 at 12:20 on 2026-11-26 [mail_events.csv#1785]",
-        "clicked the link in C005-02 at 12:27 on 2026-11-26 [mail_events.csv#1794]",
-        "visited cnam-tn.example at 12:27 [proxy.csv#1769]"
+        "a reçu C005-02 à 10:13 le 2026-11-26 [mail_events.csv#1506]",
+        "a ouvert C005-02 à 12:20 le 2026-11-26 [mail_events.csv#1785]",
+        "a cliqué sur le lien de C005-02 à 12:27 le 2026-11-26 [mail_events.csv#1794]",
+        "a visité cnam-tn.example à 12:27 [proxy.csv#1769]"
       ]
     },
     {
@@ -505,10 +505,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C019 at 09:24 on 2026-11-26 [mail_events.csv#1302]",
-        "opened C019 at 10:25 on 2026-11-26 [mail_events.csv#1545]",
-        "clicked the link in C019 at 10:30 on 2026-11-26 [mail_events.csv#1564]",
-        "visited cnam-tn.example at 10:30 [proxy.csv#1659]"
+        "a reçu C019 à 09:24 le 2026-11-26 [mail_events.csv#1302]",
+        "a ouvert C019 à 10:25 le 2026-11-26 [mail_events.csv#1545]",
+        "a cliqué sur le lien de C019 à 10:30 le 2026-11-26 [mail_events.csv#1564]",
+        "a visité cnam-tn.example à 10:30 [proxy.csv#1659]"
       ]
     },
     {
@@ -518,10 +518,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C065 at 09:22 on 2026-11-26 [mail_events.csv#1283]",
-        "opened C065 at 09:49 on 2026-11-26 [mail_events.csv#1422]",
-        "clicked the link in C065 at 09:52 on 2026-11-26 [mail_events.csv#1437]",
-        "visited cnam-tn.example at 09:52 [proxy.csv#1627]"
+        "a reçu C065 à 09:22 le 2026-11-26 [mail_events.csv#1283]",
+        "a ouvert C065 à 09:49 le 2026-11-26 [mail_events.csv#1422]",
+        "a cliqué sur le lien de C065 à 09:52 le 2026-11-26 [mail_events.csv#1437]",
+        "a visité cnam-tn.example à 09:52 [proxy.csv#1627]"
       ]
     },
     {
@@ -531,10 +531,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C075 at 09:30 on 2026-11-26 [mail_events.csv#1341]",
-        "opened C075 at 10:14 on 2026-11-26 [mail_events.csv#1508]",
-        "clicked the link in C075 at 10:20 on 2026-11-26 [mail_events.csv#1526]",
-        "visited cnam-tn.example at 10:20 [proxy.csv#1650]"
+        "a reçu C075 à 09:30 le 2026-11-26 [mail_events.csv#1341]",
+        "a ouvert C075 à 10:14 le 2026-11-26 [mail_events.csv#1508]",
+        "a cliqué sur le lien de C075 à 10:20 le 2026-11-26 [mail_events.csv#1526]",
+        "a visité cnam-tn.example à 10:20 [proxy.csv#1650]"
       ]
     },
     {
@@ -544,11 +544,11 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C064-02 at 10:33 on 2026-11-26 [mail_events.csv#1576]",
-        "opened C064-02 at 12:59 on 2026-11-26 [mail_events.csv#1825]",
-        "clicked the link in C064-02 at 13:01 on 2026-11-26 [mail_events.csv#1828]",
-        "visited cnam-tn.example at 13:01 [proxy.csv#1791]",
-        "reported C064-02 at 13:37 on 2026-11-26 [mail_events.csv#1836]"
+        "a reçu C064-02 à 10:33 le 2026-11-26 [mail_events.csv#1576]",
+        "a ouvert C064-02 à 12:59 le 2026-11-26 [mail_events.csv#1825]",
+        "a cliqué sur le lien de C064-02 à 13:01 le 2026-11-26 [mail_events.csv#1828]",
+        "a visité cnam-tn.example à 13:01 [proxy.csv#1791]",
+        "a signalé C064-02 à 13:37 le 2026-11-26 [mail_events.csv#1836]"
       ]
     },
     {
@@ -558,10 +558,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C026 at 09:12 on 2026-11-26 [mail_events.csv#1185]",
-        "opened C026 at 09:28 on 2026-11-26 [mail_events.csv#1328]",
-        "clicked the link in C026 at 09:33 on 2026-11-26 [mail_events.csv#1357]",
-        "visited cnam-tn.example at 09:33 [proxy.csv#1615]"
+        "a reçu C026 à 09:12 le 2026-11-26 [mail_events.csv#1185]",
+        "a ouvert C026 à 09:28 le 2026-11-26 [mail_events.csv#1328]",
+        "a cliqué sur le lien de C026 à 09:33 le 2026-11-26 [mail_events.csv#1357]",
+        "a visité cnam-tn.example à 09:33 [proxy.csv#1615]"
       ]
     },
     {
@@ -571,10 +571,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C068-01 at 10:29 on 2026-11-26 [mail_events.csv#1559]",
-        "opened C068-01 at 11:16 on 2026-11-26 [mail_events.csv#1686]",
-        "clicked the link in C068-01 at 11:19 on 2026-11-26 [mail_events.csv#1694]",
-        "visited cnam-tn.example at 11:19 [proxy.csv#1712]"
+        "a reçu C068-01 à 10:29 le 2026-11-26 [mail_events.csv#1559]",
+        "a ouvert C068-01 à 11:16 le 2026-11-26 [mail_events.csv#1686]",
+        "a cliqué sur le lien de C068-01 à 11:19 le 2026-11-26 [mail_events.csv#1694]",
+        "a visité cnam-tn.example à 11:19 [proxy.csv#1712]"
       ]
     },
     {
@@ -584,10 +584,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C055-01 at 09:18 on 2026-11-26 [mail_events.csv#1242]",
-        "opened C055-01 at 10:37 on 2026-11-26 [mail_events.csv#1593]",
-        "clicked the link in C055-01 at 10:42 on 2026-11-26 [mail_events.csv#1613]",
-        "visited cnam-tn.example at 10:42 [proxy.csv#1676]"
+        "a reçu C055-01 à 09:18 le 2026-11-26 [mail_events.csv#1242]",
+        "a ouvert C055-01 à 10:37 le 2026-11-26 [mail_events.csv#1593]",
+        "a cliqué sur le lien de C055-01 à 10:42 le 2026-11-26 [mail_events.csv#1613]",
+        "a visité cnam-tn.example à 10:42 [proxy.csv#1676]"
       ]
     },
     {
@@ -597,10 +597,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C020-02 at 10:16 on 2026-11-26 [mail_events.csv#1513]",
-        "opened C020-02 at 12:19 on 2026-11-26 [mail_events.csv#1783]",
-        "clicked the link in C020-02 at 12:25 on 2026-11-26 [mail_events.csv#1790]",
-        "visited cnam-tn.example at 12:25 [proxy.csv#1767]"
+        "a reçu C020-02 à 10:16 le 2026-11-26 [mail_events.csv#1513]",
+        "a ouvert C020-02 à 12:19 le 2026-11-26 [mail_events.csv#1783]",
+        "a cliqué sur le lien de C020-02 à 12:25 le 2026-11-26 [mail_events.csv#1790]",
+        "a visité cnam-tn.example à 12:25 [proxy.csv#1767]"
       ]
     },
     {
@@ -610,10 +610,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C036-01 at 09:46 on 2026-11-26 [mail_events.csv#1408]",
-        "opened C036-01 at 10:50 on 2026-11-26 [mail_events.csv#1630]",
-        "clicked the link in C036-01 at 10:54 on 2026-11-26 [mail_events.csv#1639]",
-        "visited cnam-tn.example at 10:54 [proxy.csv#1692]"
+        "a reçu C036-01 à 09:46 le 2026-11-26 [mail_events.csv#1408]",
+        "a ouvert C036-01 à 10:50 le 2026-11-26 [mail_events.csv#1630]",
+        "a cliqué sur le lien de C036-01 à 10:54 le 2026-11-26 [mail_events.csv#1639]",
+        "a visité cnam-tn.example à 10:54 [proxy.csv#1692]"
       ]
     },
     {
@@ -623,10 +623,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C099-02 at 09:49 on 2026-11-26 [mail_events.csv#1425]",
-        "opened C099-02 at 11:00 on 2026-11-26 [mail_events.csv#1652]",
-        "clicked the link in C099-02 at 11:06 on 2026-11-26 [mail_events.csv#1668]",
-        "visited cnam-tn.example at 11:06 [proxy.csv#1704]"
+        "a reçu C099-02 à 09:49 le 2026-11-26 [mail_events.csv#1425]",
+        "a ouvert C099-02 à 11:00 le 2026-11-26 [mail_events.csv#1652]",
+        "a cliqué sur le lien de C099-02 à 11:06 le 2026-11-26 [mail_events.csv#1668]",
+        "a visité cnam-tn.example à 11:06 [proxy.csv#1704]"
       ]
     },
     {
@@ -636,10 +636,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C074-02 at 09:55 on 2026-11-26 [mail_events.csv#1446]",
-        "opened C074-02 at 10:52 on 2026-11-26 [mail_events.csv#1636]",
-        "clicked the link in C074-02 at 10:54 on 2026-11-26 [mail_events.csv#1640]",
-        "visited cnam-tn.example at 10:54 [proxy.csv#1693]"
+        "a reçu C074-02 à 09:55 le 2026-11-26 [mail_events.csv#1446]",
+        "a ouvert C074-02 à 10:52 le 2026-11-26 [mail_events.csv#1636]",
+        "a cliqué sur le lien de C074-02 à 10:54 le 2026-11-26 [mail_events.csv#1640]",
+        "a visité cnam-tn.example à 10:54 [proxy.csv#1693]"
       ]
     },
     {
@@ -649,10 +649,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C062-02 at 09:28 on 2026-11-26 [mail_events.csv#1331]",
-        "opened C062-02 at 10:39 on 2026-11-26 [mail_events.csv#1598]",
-        "clicked the link in C062-02 at 10:45 on 2026-11-26 [mail_events.csv#1622]",
-        "visited cnam-tn.example at 10:45 [proxy.csv#1684]"
+        "a reçu C062-02 à 09:28 le 2026-11-26 [mail_events.csv#1331]",
+        "a ouvert C062-02 à 10:39 le 2026-11-26 [mail_events.csv#1598]",
+        "a cliqué sur le lien de C062-02 à 10:45 le 2026-11-26 [mail_events.csv#1622]",
+        "a visité cnam-tn.example à 10:45 [proxy.csv#1684]"
       ]
     },
     {
@@ -662,10 +662,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C008-01 at 09:58 on 2026-11-26 [mail_events.csv#1456]",
-        "opened C008-01 at 10:17 on 2026-11-26 [mail_events.csv#1516]",
-        "clicked the link in C008-01 at 10:18 on 2026-11-26 [mail_events.csv#1522]",
-        "visited cnam-tn.example at 10:18 [proxy.csv#1649]"
+        "a reçu C008-01 à 09:58 le 2026-11-26 [mail_events.csv#1456]",
+        "a ouvert C008-01 à 10:17 le 2026-11-26 [mail_events.csv#1516]",
+        "a cliqué sur le lien de C008-01 à 10:18 le 2026-11-26 [mail_events.csv#1522]",
+        "a visité cnam-tn.example à 10:18 [proxy.csv#1649]"
       ]
     },
     {
@@ -675,10 +675,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C077-02 at 09:25 on 2026-11-26 [mail_events.csv#1310]",
-        "opened C077-02 at 10:51 on 2026-11-26 [mail_events.csv#1631]",
-        "clicked the link in C077-02 at 10:54 on 2026-11-26 [mail_events.csv#1642]",
-        "visited cnam-tn.example at 10:54 [proxy.csv#1695]"
+        "a reçu C077-02 à 09:25 le 2026-11-26 [mail_events.csv#1310]",
+        "a ouvert C077-02 à 10:51 le 2026-11-26 [mail_events.csv#1631]",
+        "a cliqué sur le lien de C077-02 à 10:54 le 2026-11-26 [mail_events.csv#1642]",
+        "a visité cnam-tn.example à 10:54 [proxy.csv#1695]"
       ]
     },
     {
@@ -688,10 +688,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C089 at 09:21 on 2026-11-26 [mail_events.csv#1271]",
-        "opened C089 at 09:59 on 2026-11-26 [mail_events.csv#1462]",
-        "clicked the link in C089 at 10:02 on 2026-11-26 [mail_events.csv#1469]",
-        "visited cnam-tn.example at 10:02 [proxy.csv#1636]"
+        "a reçu C089 à 09:21 le 2026-11-26 [mail_events.csv#1271]",
+        "a ouvert C089 à 09:59 le 2026-11-26 [mail_events.csv#1462]",
+        "a cliqué sur le lien de C089 à 10:02 le 2026-11-26 [mail_events.csv#1469]",
+        "a visité cnam-tn.example à 10:02 [proxy.csv#1636]"
       ]
     },
     {
@@ -701,10 +701,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C059-01 at 09:22 on 2026-11-26 [mail_events.csv#1289]",
-        "opened C059-01 at 09:31 on 2026-11-26 [mail_events.csv#1351]",
-        "clicked the link in C059-01 at 09:38 on 2026-11-26 [mail_events.csv#1370]",
-        "visited cnam-tn.example at 09:38 [proxy.csv#1618]"
+        "a reçu C059-01 à 09:22 le 2026-11-26 [mail_events.csv#1289]",
+        "a ouvert C059-01 à 09:31 le 2026-11-26 [mail_events.csv#1351]",
+        "a cliqué sur le lien de C059-01 à 09:38 le 2026-11-26 [mail_events.csv#1370]",
+        "a visité cnam-tn.example à 09:38 [proxy.csv#1618]"
       ]
     },
     {
@@ -714,10 +714,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C098 at 09:28 on 2026-11-26 [mail_events.csv#1329]",
-        "opened C098 at 11:38 on 2026-11-26 [mail_events.csv#1712]",
-        "clicked the link in C098 at 11:39 on 2026-11-26 [mail_events.csv#1714]",
-        "visited cnam-tn.example at 11:39 [proxy.csv#1727]"
+        "a reçu C098 à 09:28 le 2026-11-26 [mail_events.csv#1329]",
+        "a ouvert C098 à 11:38 le 2026-11-26 [mail_events.csv#1712]",
+        "a cliqué sur le lien de C098 à 11:39 le 2026-11-26 [mail_events.csv#1714]",
+        "a visité cnam-tn.example à 11:39 [proxy.csv#1727]"
       ]
     },
     {
@@ -727,10 +727,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C053-02 at 09:20 on 2026-11-26 [mail_events.csv#1258]",
-        "opened C053-02 at 09:33 on 2026-11-26 [mail_events.csv#1354]",
-        "clicked the link in C053-02 at 09:36 on 2026-11-26 [mail_events.csv#1362]",
-        "visited cnam-tn.example at 09:36 [proxy.csv#1617]"
+        "a reçu C053-02 à 09:20 le 2026-11-26 [mail_events.csv#1258]",
+        "a ouvert C053-02 à 09:33 le 2026-11-26 [mail_events.csv#1354]",
+        "a cliqué sur le lien de C053-02 à 09:36 le 2026-11-26 [mail_events.csv#1362]",
+        "a visité cnam-tn.example à 09:36 [proxy.csv#1617]"
       ]
     },
     {
@@ -740,10 +740,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C043-02 at 09:41 on 2026-11-26 [mail_events.csv#1381]",
-        "opened C043-02 at 11:18 on 2026-11-26 [mail_events.csv#1693]",
-        "clicked the link in C043-02 at 11:22 on 2026-11-26 [mail_events.csv#1695]",
-        "visited cnam-tn.example at 11:22 [proxy.csv#1714]"
+        "a reçu C043-02 à 09:41 le 2026-11-26 [mail_events.csv#1381]",
+        "a ouvert C043-02 à 11:18 le 2026-11-26 [mail_events.csv#1693]",
+        "a cliqué sur le lien de C043-02 à 11:22 le 2026-11-26 [mail_events.csv#1695]",
+        "a visité cnam-tn.example à 11:22 [proxy.csv#1714]"
       ]
     },
     {
@@ -753,10 +753,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C011 at 09:18 on 2026-11-26 [mail_events.csv#1235]",
-        "opened C011 at 10:53 on 2026-11-26 [mail_events.csv#1638]",
-        "clicked the link in C011 at 10:59 on 2026-11-26 [mail_events.csv#1649]",
-        "visited cnam-tn.example at 10:59 [proxy.csv#1698]"
+        "a reçu C011 à 09:18 le 2026-11-26 [mail_events.csv#1235]",
+        "a ouvert C011 à 10:53 le 2026-11-26 [mail_events.csv#1638]",
+        "a cliqué sur le lien de C011 à 10:59 le 2026-11-26 [mail_events.csv#1649]",
+        "a visité cnam-tn.example à 10:59 [proxy.csv#1698]"
       ]
     },
     {
@@ -766,10 +766,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C020-01 at 10:30 on 2026-11-26 [mail_events.csv#1565]",
-        "opened C020-01 at 11:47 on 2026-11-26 [mail_events.csv#1730]",
-        "clicked the link in C020-01 at 11:53 on 2026-11-26 [mail_events.csv#1746]",
-        "visited cnam-tn.example at 11:53 [proxy.csv#1741]"
+        "a reçu C020-01 à 10:30 le 2026-11-26 [mail_events.csv#1565]",
+        "a ouvert C020-01 à 11:47 le 2026-11-26 [mail_events.csv#1730]",
+        "a cliqué sur le lien de C020-01 à 11:53 le 2026-11-26 [mail_events.csv#1746]",
+        "a visité cnam-tn.example à 11:53 [proxy.csv#1741]"
       ]
     },
     {
@@ -779,10 +779,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C049-01 at 10:27 on 2026-11-26 [mail_events.csv#1554]",
-        "opened C049-01 at 10:37 on 2026-11-26 [mail_events.csv#1592]",
-        "clicked the link in C049-01 at 10:42 on 2026-11-26 [mail_events.csv#1616]",
-        "visited cnam-tn.example at 10:42 [proxy.csv#1678]"
+        "a reçu C049-01 à 10:27 le 2026-11-26 [mail_events.csv#1554]",
+        "a ouvert C049-01 à 10:37 le 2026-11-26 [mail_events.csv#1592]",
+        "a cliqué sur le lien de C049-01 à 10:42 le 2026-11-26 [mail_events.csv#1616]",
+        "a visité cnam-tn.example à 10:42 [proxy.csv#1678]"
       ]
     },
     {
@@ -792,10 +792,10 @@
       "status": "clicked",
       "risk": "high",
       "evidence": [
-        "received C030 at 09:14 on 2026-11-26 [mail_events.csv#1207]",
-        "opened C030 at 11:13 on 2026-11-26 [mail_events.csv#1682]",
-        "clicked the link in C030 at 11:14 on 2026-11-26 [mail_events.csv#1684]",
-        "visited cnam-tn.example at 11:14 [proxy.csv#1708]"
+        "a reçu C030 à 09:14 le 2026-11-26 [mail_events.csv#1207]",
+        "a ouvert C030 à 11:13 le 2026-11-26 [mail_events.csv#1682]",
+        "a cliqué sur le lien de C030 à 11:14 le 2026-11-26 [mail_events.csv#1684]",
+        "a visité cnam-tn.example à 11:14 [proxy.csv#1708]"
       ]
     },
     {
@@ -805,10 +805,10 @@
       "status": "clicked",
       "risk": "medium",
       "evidence": [
-        "received C026-01 at 10:08 on 2026-11-26 [mail_events.csv#1490]",
-        "opened C026-01 at 10:18 on 2026-11-26 [mail_events.csv#1520]",
-        "clicked the link in C026-01 at 10:21 on 2026-11-26 [mail_events.csv#1531]",
-        "visited cnam-tn.example at 10:21 [proxy.csv#1652]"
+        "a reçu C026-01 à 10:08 le 2026-11-26 [mail_events.csv#1490]",
+        "a ouvert C026-01 à 10:18 le 2026-11-26 [mail_events.csv#1520]",
+        "a cliqué sur le lien de C026-01 à 10:21 le 2026-11-26 [mail_events.csv#1531]",
+        "a visité cnam-tn.example à 10:21 [proxy.csv#1652]"
       ]
     },
     {
@@ -818,10 +818,10 @@
       "status": "clicked",
       "risk": "medium",
       "evidence": [
-        "received C042-01 at 10:07 on 2026-11-26 [mail_events.csv#1487]",
-        "opened C042-01 at 10:51 on 2026-11-26 [mail_events.csv#1633]",
-        "clicked the link in C042-01 at 10:54 on 2026-11-26 [mail_events.csv#1641]",
-        "visited cnam-tn.example at 10:54 [proxy.csv#1694]"
+        "a reçu C042-01 à 10:07 le 2026-11-26 [mail_events.csv#1487]",
+        "a ouvert C042-01 à 10:51 le 2026-11-26 [mail_events.csv#1633]",
+        "a cliqué sur le lien de C042-01 à 10:54 le 2026-11-26 [mail_events.csv#1641]",
+        "a visité cnam-tn.example à 10:54 [proxy.csv#1694]"
       ]
     },
     {
@@ -831,10 +831,10 @@
       "status": "clicked",
       "risk": "medium",
       "evidence": [
-        "received C042-02 at 10:18 on 2026-11-26 [mail_events.csv#1519]",
-        "opened C042-02 at 11:46 on 2026-11-26 [mail_events.csv#1723]",
-        "clicked the link in C042-02 at 11:47 on 2026-11-26 [mail_events.csv#1727]",
-        "visited cnam-tn.example at 11:47 [proxy.csv#1734]"
+        "a reçu C042-02 à 10:18 le 2026-11-26 [mail_events.csv#1519]",
+        "a ouvert C042-02 à 11:46 le 2026-11-26 [mail_events.csv#1723]",
+        "a cliqué sur le lien de C042-02 à 11:47 le 2026-11-26 [mail_events.csv#1727]",
+        "a visité cnam-tn.example à 11:47 [proxy.csv#1734]"
       ]
     },
     {
@@ -844,10 +844,10 @@
       "status": "clicked",
       "risk": "medium",
       "evidence": [
-        "received C090-02 at 09:26 on 2026-11-26 [mail_events.csv#1319]",
-        "opened C090-02 at 09:56 on 2026-11-26 [mail_events.csv#1449]",
-        "clicked the link in C090-02 at 10:00 on 2026-11-26 [mail_events.csv#1466]",
-        "visited cnam-tn.example at 10:00 [proxy.csv#1634]"
+        "a reçu C090-02 à 09:26 le 2026-11-26 [mail_events.csv#1319]",
+        "a ouvert C090-02 à 09:56 le 2026-11-26 [mail_events.csv#1449]",
+        "a cliqué sur le lien de C090-02 à 10:00 le 2026-11-26 [mail_events.csv#1466]",
+        "a visité cnam-tn.example à 10:00 [proxy.csv#1634]"
       ]
     },
     {
@@ -857,10 +857,10 @@
       "status": "clicked",
       "risk": "medium",
       "evidence": [
-        "received C080 at 09:15 on 2026-11-26 [mail_events.csv#1213]",
-        "opened C080 at 10:06 on 2026-11-26 [mail_events.csv#1477]",
-        "clicked the link in C080 at 10:07 on 2026-11-26 [mail_events.csv#1485]",
-        "visited cnam-tn.example at 10:07 [proxy.csv#1641]"
+        "a reçu C080 à 09:15 le 2026-11-26 [mail_events.csv#1213]",
+        "a ouvert C080 à 10:06 le 2026-11-26 [mail_events.csv#1477]",
+        "a cliqué sur le lien de C080 à 10:07 le 2026-11-26 [mail_events.csv#1485]",
+        "a visité cnam-tn.example à 10:07 [proxy.csv#1641]"
       ]
     },
     {
@@ -870,7 +870,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C073-01 at 10:40 on 2026-11-26 [mail_events.csv#1600]"
+        "a reçu C073-01 à 10:40 le 2026-11-26 [mail_events.csv#1600]"
       ]
     },
     {
@@ -880,7 +880,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C037 at 09:17 on 2026-11-26 [mail_events.csv#1233]"
+        "a reçu C037 à 09:17 le 2026-11-26 [mail_events.csv#1233]"
       ]
     },
     {
@@ -890,8 +890,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C017-01 at 09:50 on 2026-11-26 [mail_events.csv#1426]",
-        "opened C017-01 at 11:29 on 2026-11-26 [mail_events.csv#1700]"
+        "a reçu C017-01 à 09:50 le 2026-11-26 [mail_events.csv#1426]",
+        "a ouvert C017-01 à 11:29 le 2026-11-26 [mail_events.csv#1700]"
       ]
     },
     {
@@ -901,8 +901,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C090 at 09:21 on 2026-11-26 [mail_events.csv#1277]",
-        "opened C090 at 11:50 on 2026-11-26 [mail_events.csv#1741]"
+        "a reçu C090 à 09:21 le 2026-11-26 [mail_events.csv#1277]",
+        "a ouvert C090 à 11:50 le 2026-11-26 [mail_events.csv#1741]"
       ]
     },
     {
@@ -912,8 +912,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C097-01 at 09:46 on 2026-11-26 [mail_events.csv#1410]",
-        "opened C097-01 at 10:36 on 2026-11-26 [mail_events.csv#1588]"
+        "a reçu C097-01 à 09:46 le 2026-11-26 [mail_events.csv#1410]",
+        "a ouvert C097-01 à 10:36 le 2026-11-26 [mail_events.csv#1588]"
       ]
     },
     {
@@ -923,7 +923,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C091-01 at 10:27 on 2026-11-26 [mail_events.csv#1550]"
+        "a reçu C091-01 à 10:27 le 2026-11-26 [mail_events.csv#1550]"
       ]
     },
     {
@@ -933,7 +933,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C050-01 at 09:33 on 2026-11-26 [mail_events.csv#1355]"
+        "a reçu C050-01 à 09:33 le 2026-11-26 [mail_events.csv#1355]"
       ]
     },
     {
@@ -943,7 +943,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C038 at 09:18 on 2026-11-26 [mail_events.csv#1236]"
+        "a reçu C038 à 09:18 le 2026-11-26 [mail_events.csv#1236]"
       ]
     },
     {
@@ -953,8 +953,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C086-02 at 10:24 on 2026-11-26 [mail_events.csv#1537]",
-        "opened C086-02 at 11:53 on 2026-11-26 [mail_events.csv#1744]"
+        "a reçu C086-02 à 10:24 le 2026-11-26 [mail_events.csv#1537]",
+        "a ouvert C086-02 à 11:53 le 2026-11-26 [mail_events.csv#1744]"
       ]
     },
     {
@@ -964,8 +964,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C086 at 09:18 on 2026-11-26 [mail_events.csv#1240]",
-        "opened C086 at 09:50 on 2026-11-26 [mail_events.csv#1428]"
+        "a reçu C086 à 09:18 le 2026-11-26 [mail_events.csv#1240]",
+        "a ouvert C086 à 09:50 le 2026-11-26 [mail_events.csv#1428]"
       ]
     },
     {
@@ -975,7 +975,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C002-01 at 09:39 on 2026-11-26 [mail_events.csv#1373]"
+        "a reçu C002-01 à 09:39 le 2026-11-26 [mail_events.csv#1373]"
       ]
     },
     {
@@ -985,8 +985,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C008-02 at 09:14 on 2026-11-26 [mail_events.csv#1210]",
-        "opened C008-02 at 10:28 on 2026-11-26 [mail_events.csv#1555]"
+        "a reçu C008-02 à 09:14 le 2026-11-26 [mail_events.csv#1210]",
+        "a ouvert C008-02 à 10:28 le 2026-11-26 [mail_events.csv#1555]"
       ]
     },
     {
@@ -996,8 +996,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C039-02 at 10:25 on 2026-11-26 [mail_events.csv#1544]",
-        "opened C039-02 at 11:58 on 2026-11-26 [mail_events.csv#1754]"
+        "a reçu C039-02 à 10:25 le 2026-11-26 [mail_events.csv#1544]",
+        "a ouvert C039-02 à 11:58 le 2026-11-26 [mail_events.csv#1754]"
       ]
     },
     {
@@ -1007,8 +1007,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C079-02 at 10:21 on 2026-11-26 [mail_events.csv#1529]",
-        "opened C079-02 at 12:23 on 2026-11-26 [mail_events.csv#1787]"
+        "a reçu C079-02 à 10:21 le 2026-11-26 [mail_events.csv#1529]",
+        "a ouvert C079-02 à 12:23 le 2026-11-26 [mail_events.csv#1787]"
       ]
     },
     {
@@ -1018,8 +1018,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C024-02 at 10:10 on 2026-11-26 [mail_events.csv#1499]",
-        "opened C024-02 at 12:02 on 2026-11-26 [mail_events.csv#1760]"
+        "a reçu C024-02 à 10:10 le 2026-11-26 [mail_events.csv#1499]",
+        "a ouvert C024-02 à 12:02 le 2026-11-26 [mail_events.csv#1760]"
       ]
     },
     {
@@ -1029,7 +1029,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C084-02 at 10:26 on 2026-11-26 [mail_events.csv#1547]"
+        "a reçu C084-02 à 10:26 le 2026-11-26 [mail_events.csv#1547]"
       ]
     },
     {
@@ -1039,8 +1039,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C097-02 at 09:18 on 2026-11-26 [mail_events.csv#1244]",
-        "opened C097-02 at 11:01 on 2026-11-26 [mail_events.csv#1654]"
+        "a reçu C097-02 à 09:18 le 2026-11-26 [mail_events.csv#1244]",
+        "a ouvert C097-02 à 11:01 le 2026-11-26 [mail_events.csv#1654]"
       ]
     },
     {
@@ -1050,8 +1050,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C066-02 at 10:09 on 2026-11-26 [mail_events.csv#1494]",
-        "opened C066-02 at 12:24 on 2026-11-26 [mail_events.csv#1788]"
+        "a reçu C066-02 à 10:09 le 2026-11-26 [mail_events.csv#1494]",
+        "a ouvert C066-02 à 12:24 le 2026-11-26 [mail_events.csv#1788]"
       ]
     },
     {
@@ -1061,7 +1061,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C090-01 at 09:27 on 2026-11-26 [mail_events.csv#1325]"
+        "a reçu C090-01 à 09:27 le 2026-11-26 [mail_events.csv#1325]"
       ]
     },
     {
@@ -1071,8 +1071,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C071-02 at 09:48 on 2026-11-26 [mail_events.csv#1417]",
-        "opened C071-02 at 09:58 on 2026-11-26 [mail_events.csv#1458]"
+        "a reçu C071-02 à 09:48 le 2026-11-26 [mail_events.csv#1417]",
+        "a ouvert C071-02 à 09:58 le 2026-11-26 [mail_events.csv#1458]"
       ]
     },
     {
@@ -1082,8 +1082,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C045 at 09:25 on 2026-11-26 [mail_events.csv#1311]",
-        "opened C045 at 11:35 on 2026-11-26 [mail_events.csv#1708]"
+        "a reçu C045 à 09:25 le 2026-11-26 [mail_events.csv#1311]",
+        "a ouvert C045 à 11:35 le 2026-11-26 [mail_events.csv#1708]"
       ]
     },
     {
@@ -1093,8 +1093,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C057-02 at 09:33 on 2026-11-26 [mail_events.csv#1358]",
-        "opened C057-02 at 10:01 on 2026-11-26 [mail_events.csv#1467]"
+        "a reçu C057-02 à 09:33 le 2026-11-26 [mail_events.csv#1358]",
+        "a ouvert C057-02 à 10:01 le 2026-11-26 [mail_events.csv#1467]"
       ]
     },
     {
@@ -1104,7 +1104,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C067-01 at 10:41 on 2026-11-26 [mail_events.csv#1610]"
+        "a reçu C067-01 à 10:41 le 2026-11-26 [mail_events.csv#1610]"
       ]
     },
     {
@@ -1114,7 +1114,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C027-01 at 09:19 on 2026-11-26 [mail_events.csv#1248]"
+        "a reçu C027-01 à 09:19 le 2026-11-26 [mail_events.csv#1248]"
       ]
     },
     {
@@ -1124,8 +1124,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C041-01 at 09:44 on 2026-11-26 [mail_events.csv#1397]",
-        "opened C041-01 at 12:07 on 2026-11-26 [mail_events.csv#1768]"
+        "a reçu C041-01 à 09:44 le 2026-11-26 [mail_events.csv#1397]",
+        "a ouvert C041-01 à 12:07 le 2026-11-26 [mail_events.csv#1768]"
       ]
     },
     {
@@ -1135,7 +1135,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C010 at 09:16 on 2026-11-26 [mail_events.csv#1228]"
+        "a reçu C010 à 09:16 le 2026-11-26 [mail_events.csv#1228]"
       ]
     },
     {
@@ -1145,7 +1145,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C022 at 09:26 on 2026-11-26 [mail_events.csv#1318]"
+        "a reçu C022 à 09:26 le 2026-11-26 [mail_events.csv#1318]"
       ]
     },
     {
@@ -1155,7 +1155,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C007-01 at 09:42 on 2026-11-26 [mail_events.csv#1390]"
+        "a reçu C007-01 à 09:42 le 2026-11-26 [mail_events.csv#1390]"
       ]
     },
     {
@@ -1165,7 +1165,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C091 at 09:22 on 2026-11-26 [mail_events.csv#1285]"
+        "a reçu C091 à 09:22 le 2026-11-26 [mail_events.csv#1285]"
       ]
     },
     {
@@ -1175,9 +1175,9 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C009-02 at 10:27 on 2026-11-26 [mail_events.csv#1551]",
-        "opened C009-02 at 12:01 on 2026-11-26 [mail_events.csv#1758]",
-        "reported C009-02 at 12:19 on 2026-11-26 [mail_events.csv#1782]"
+        "a reçu C009-02 à 10:27 le 2026-11-26 [mail_events.csv#1551]",
+        "a ouvert C009-02 à 12:01 le 2026-11-26 [mail_events.csv#1758]",
+        "a signalé C009-02 à 12:19 le 2026-11-26 [mail_events.csv#1782]"
       ]
     },
     {
@@ -1187,8 +1187,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C022-02 at 09:37 on 2026-11-26 [mail_events.csv#1369]",
-        "opened C022-02 at 11:40 on 2026-11-26 [mail_events.csv#1715]"
+        "a reçu C022-02 à 09:37 le 2026-11-26 [mail_events.csv#1369]",
+        "a ouvert C022-02 à 11:40 le 2026-11-26 [mail_events.csv#1715]"
       ]
     },
     {
@@ -1198,8 +1198,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C017 at 09:22 on 2026-11-26 [mail_events.csv#1284]",
-        "opened C017 at 10:42 on 2026-11-26 [mail_events.csv#1612]"
+        "a reçu C017 à 09:22 le 2026-11-26 [mail_events.csv#1284]",
+        "a ouvert C017 à 10:42 le 2026-11-26 [mail_events.csv#1612]"
       ]
     },
     {
@@ -1209,7 +1209,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C005 at 09:14 on 2026-11-26 [mail_events.csv#1203]"
+        "a reçu C005 à 09:14 le 2026-11-26 [mail_events.csv#1203]"
       ]
     },
     {
@@ -1219,8 +1219,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C081 at 09:15 on 2026-11-26 [mail_events.csv#1217]",
-        "opened C081 at 10:31 on 2026-11-26 [mail_events.csv#1570]"
+        "a reçu C081 à 09:15 le 2026-11-26 [mail_events.csv#1217]",
+        "a ouvert C081 à 10:31 le 2026-11-26 [mail_events.csv#1570]"
       ]
     },
     {
@@ -1230,8 +1230,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C052-02 at 10:31 on 2026-11-26 [mail_events.csv#1568]",
-        "opened C052-02 at 11:18 on 2026-11-26 [mail_events.csv#1692]"
+        "a reçu C052-02 à 10:31 le 2026-11-26 [mail_events.csv#1568]",
+        "a ouvert C052-02 à 11:18 le 2026-11-26 [mail_events.csv#1692]"
       ]
     },
     {
@@ -1241,7 +1241,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C041 at 09:20 on 2026-11-26 [mail_events.csv#1254]"
+        "a reçu C041 à 09:20 le 2026-11-26 [mail_events.csv#1254]"
       ]
     },
     {
@@ -1251,8 +1251,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C001-02 at 10:25 on 2026-11-26 [mail_events.csv#1542]",
-        "opened C001-02 at 11:48 on 2026-11-26 [mail_events.csv#1732]"
+        "a reçu C001-02 à 10:25 le 2026-11-26 [mail_events.csv#1542]",
+        "a ouvert C001-02 à 11:48 le 2026-11-26 [mail_events.csv#1732]"
       ]
     },
     {
@@ -1262,7 +1262,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C049-02 at 10:18 on 2026-11-26 [mail_events.csv#1521]"
+        "a reçu C049-02 à 10:18 le 2026-11-26 [mail_events.csv#1521]"
       ]
     },
     {
@@ -1272,8 +1272,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C014 at 09:19 on 2026-11-26 [mail_events.csv#1249]",
-        "opened C014 at 10:06 on 2026-11-26 [mail_events.csv#1478]"
+        "a reçu C014 à 09:19 le 2026-11-26 [mail_events.csv#1249]",
+        "a ouvert C014 à 10:06 le 2026-11-26 [mail_events.csv#1478]"
       ]
     },
     {
@@ -1283,7 +1283,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C091-02 at 09:33 on 2026-11-26 [mail_events.csv#1356]"
+        "a reçu C091-02 à 09:33 le 2026-11-26 [mail_events.csv#1356]"
       ]
     },
     {
@@ -1293,7 +1293,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C007 at 09:15 on 2026-11-26 [mail_events.csv#1215]"
+        "a reçu C007 à 09:15 le 2026-11-26 [mail_events.csv#1215]"
       ]
     },
     {
@@ -1303,7 +1303,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C081-02 at 09:21 on 2026-11-26 [mail_events.csv#1269]"
+        "a reçu C081-02 à 09:21 le 2026-11-26 [mail_events.csv#1269]"
       ]
     },
     {
@@ -1313,8 +1313,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C058-01 at 09:19 on 2026-11-26 [mail_events.csv#1250]",
-        "opened C058-01 at 09:32 on 2026-11-26 [mail_events.csv#1352]"
+        "a reçu C058-01 à 09:19 le 2026-11-26 [mail_events.csv#1250]",
+        "a ouvert C058-01 à 09:32 le 2026-11-26 [mail_events.csv#1352]"
       ]
     },
     {
@@ -1324,7 +1324,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C004-02 at 10:11 on 2026-11-26 [mail_events.csv#1501]"
+        "a reçu C004-02 à 10:11 le 2026-11-26 [mail_events.csv#1501]"
       ]
     },
     {
@@ -1334,8 +1334,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C092 at 09:23 on 2026-11-26 [mail_events.csv#1291]",
-        "opened C092 at 10:42 on 2026-11-26 [mail_events.csv#1614]"
+        "a reçu C092 à 09:23 le 2026-11-26 [mail_events.csv#1291]",
+        "a ouvert C092 à 10:42 le 2026-11-26 [mail_events.csv#1614]"
       ]
     },
     {
@@ -1345,7 +1345,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C084-01 at 10:11 on 2026-11-26 [mail_events.csv#1502]"
+        "a reçu C084-01 à 10:11 le 2026-11-26 [mail_events.csv#1502]"
       ]
     },
     {
@@ -1355,7 +1355,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C052 at 09:13 on 2026-11-26 [mail_events.csv#1198]"
+        "a reçu C052 à 09:13 le 2026-11-26 [mail_events.csv#1198]"
       ]
     },
     {
@@ -1365,8 +1365,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C085-02 at 10:35 on 2026-11-26 [mail_events.csv#1584]",
-        "opened C085-02 at 11:45 on 2026-11-26 [mail_events.csv#1722]"
+        "a reçu C085-02 à 10:35 le 2026-11-26 [mail_events.csv#1584]",
+        "a ouvert C085-02 à 11:45 le 2026-11-26 [mail_events.csv#1722]"
       ]
     },
     {
@@ -1376,8 +1376,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C070-01 at 09:39 on 2026-11-26 [mail_events.csv#1375]",
-        "opened C070-01 at 11:46 on 2026-11-26 [mail_events.csv#1724]"
+        "a reçu C070-01 à 09:39 le 2026-11-26 [mail_events.csv#1375]",
+        "a ouvert C070-01 à 11:46 le 2026-11-26 [mail_events.csv#1724]"
       ]
     },
     {
@@ -1387,8 +1387,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C019-02 at 10:29 on 2026-11-26 [mail_events.csv#1562]",
-        "opened C019-02 at 12:44 on 2026-11-26 [mail_events.csv#1814]"
+        "a reçu C019-02 à 10:29 le 2026-11-26 [mail_events.csv#1562]",
+        "a ouvert C019-02 à 12:44 le 2026-11-26 [mail_events.csv#1814]"
       ]
     },
     {
@@ -1398,7 +1398,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C082 at 09:15 on 2026-11-26 [mail_events.csv#1218]"
+        "a reçu C082 à 09:15 le 2026-11-26 [mail_events.csv#1218]"
       ]
     },
     {
@@ -1408,7 +1408,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C017-02 at 10:18 on 2026-11-26 [mail_events.csv#1518]"
+        "a reçu C017-02 à 10:18 le 2026-11-26 [mail_events.csv#1518]"
       ]
     },
     {
@@ -1418,7 +1418,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C035-01 at 09:50 on 2026-11-26 [mail_events.csv#1427]"
+        "a reçu C035-01 à 09:50 le 2026-11-26 [mail_events.csv#1427]"
       ]
     },
     {
@@ -1428,7 +1428,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C024 at 09:27 on 2026-11-26 [mail_events.csv#1326]"
+        "a reçu C024 à 09:27 le 2026-11-26 [mail_events.csv#1326]"
       ]
     },
     {
@@ -1438,8 +1438,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C089-02 at 09:48 on 2026-11-26 [mail_events.csv#1414]",
-        "opened C089-02 at 10:40 on 2026-11-26 [mail_events.csv#1606]"
+        "a reçu C089-02 à 09:48 le 2026-11-26 [mail_events.csv#1414]",
+        "a ouvert C089-02 à 10:40 le 2026-11-26 [mail_events.csv#1606]"
       ]
     },
     {
@@ -1449,7 +1449,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C073-02 at 09:52 on 2026-11-26 [mail_events.csv#1440]"
+        "a reçu C073-02 à 09:52 le 2026-11-26 [mail_events.csv#1440]"
       ]
     },
     {
@@ -1459,8 +1459,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C096-01 at 10:21 on 2026-11-26 [mail_events.csv#1528]",
-        "opened C096-01 at 11:13 on 2026-11-26 [mail_events.csv#1679]"
+        "a reçu C096-01 à 10:21 le 2026-11-26 [mail_events.csv#1528]",
+        "a ouvert C096-01 à 11:13 le 2026-11-26 [mail_events.csv#1679]"
       ]
     },
     {
@@ -1470,7 +1470,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C092-02 at 09:50 on 2026-11-26 [mail_events.csv#1429]"
+        "a reçu C092-02 à 09:50 le 2026-11-26 [mail_events.csv#1429]"
       ]
     },
     {
@@ -1480,8 +1480,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C063-01 at 10:29 on 2026-11-26 [mail_events.csv#1561]",
-        "opened C063-01 at 11:29 on 2026-11-26 [mail_events.csv#1698]"
+        "a reçu C063-01 à 10:29 le 2026-11-26 [mail_events.csv#1561]",
+        "a ouvert C063-01 à 11:29 le 2026-11-26 [mail_events.csv#1698]"
       ]
     },
     {
@@ -1491,7 +1491,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C087-02 at 10:27 on 2026-11-26 [mail_events.csv#1553]"
+        "a reçu C087-02 à 10:27 le 2026-11-26 [mail_events.csv#1553]"
       ]
     },
     {
@@ -1501,7 +1501,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C044-01 at 10:06 on 2026-11-26 [mail_events.csv#1481]"
+        "a reçu C044-01 à 10:06 le 2026-11-26 [mail_events.csv#1481]"
       ]
     },
     {
@@ -1511,8 +1511,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C029-01 at 09:20 on 2026-11-26 [mail_events.csv#1256]",
-        "opened C029-01 at 10:08 on 2026-11-26 [mail_events.csv#1493]"
+        "a reçu C029-01 à 09:20 le 2026-11-26 [mail_events.csv#1256]",
+        "a ouvert C029-01 à 10:08 le 2026-11-26 [mail_events.csv#1493]"
       ]
     },
     {
@@ -1522,8 +1522,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C013-01 at 09:20 on 2026-11-26 [mail_events.csv#1255]",
-        "opened C013-01 at 09:29 on 2026-11-26 [mail_events.csv#1336]"
+        "a reçu C013-01 à 09:20 le 2026-11-26 [mail_events.csv#1255]",
+        "a ouvert C013-01 à 09:29 le 2026-11-26 [mail_events.csv#1336]"
       ]
     },
     {
@@ -1533,7 +1533,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C054 at 09:14 on 2026-11-26 [mail_events.csv#1204]"
+        "a reçu C054 à 09:14 le 2026-11-26 [mail_events.csv#1204]"
       ]
     },
     {
@@ -1543,8 +1543,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C084 at 09:17 on 2026-11-26 [mail_events.csv#1232]",
-        "opened C084 at 11:31 on 2026-11-26 [mail_events.csv#1702]"
+        "a reçu C084 à 09:17 le 2026-11-26 [mail_events.csv#1232]",
+        "a ouvert C084 à 11:31 le 2026-11-26 [mail_events.csv#1702]"
       ]
     },
     {
@@ -1554,7 +1554,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C051-01 at 09:52 on 2026-11-26 [mail_events.csv#1438]"
+        "a reçu C051-01 à 09:52 le 2026-11-26 [mail_events.csv#1438]"
       ]
     },
     {
@@ -1564,7 +1564,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C078-01 at 09:22 on 2026-11-26 [mail_events.csv#1279]"
+        "a reçu C078-01 à 09:22 le 2026-11-26 [mail_events.csv#1279]"
       ]
     },
     {
@@ -1574,8 +1574,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C002 at 09:13 on 2026-11-26 [mail_events.csv#1197]",
-        "opened C002 at 09:40 on 2026-11-26 [mail_events.csv#1376]"
+        "a reçu C002 à 09:13 le 2026-11-26 [mail_events.csv#1197]",
+        "a ouvert C002 à 09:40 le 2026-11-26 [mail_events.csv#1376]"
       ]
     },
     {
@@ -1585,8 +1585,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C036-02 at 09:22 on 2026-11-26 [mail_events.csv#1280]",
-        "opened C036-02 at 09:41 on 2026-11-26 [mail_events.csv#1383]"
+        "a reçu C036-02 à 09:22 le 2026-11-26 [mail_events.csv#1280]",
+        "a ouvert C036-02 à 09:41 le 2026-11-26 [mail_events.csv#1383]"
       ]
     },
     {
@@ -1596,7 +1596,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C061-02 at 09:44 on 2026-11-26 [mail_events.csv#1396]"
+        "a reçu C061-02 à 09:44 le 2026-11-26 [mail_events.csv#1396]"
       ]
     },
     {
@@ -1606,7 +1606,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C010-01 at 09:43 on 2026-11-26 [mail_events.csv#1393]"
+        "a reçu C010-01 à 09:43 le 2026-11-26 [mail_events.csv#1393]"
       ]
     },
     {
@@ -1616,7 +1616,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C015-01 at 09:57 on 2026-11-26 [mail_events.csv#1453]"
+        "a reçu C015-01 à 09:57 le 2026-11-26 [mail_events.csv#1453]"
       ]
     },
     {
@@ -1626,7 +1626,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C004-01 at 10:02 on 2026-11-26 [mail_events.csv#1471]"
+        "a reçu C004-01 à 10:02 le 2026-11-26 [mail_events.csv#1471]"
       ]
     },
     {
@@ -1636,7 +1636,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C030-02 at 09:26 on 2026-11-26 [mail_events.csv#1321]"
+        "a reçu C030-02 à 09:26 le 2026-11-26 [mail_events.csv#1321]"
       ]
     },
     {
@@ -1646,7 +1646,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C010-02 at 10:32 on 2026-11-26 [mail_events.csv#1574]"
+        "a reçu C010-02 à 10:32 le 2026-11-26 [mail_events.csv#1574]"
       ]
     },
     {
@@ -1656,8 +1656,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C042 at 09:23 on 2026-11-26 [mail_events.csv#1293]",
-        "opened C042 at 10:40 on 2026-11-26 [mail_events.csv#1603]"
+        "a reçu C042 à 09:23 le 2026-11-26 [mail_events.csv#1293]",
+        "a ouvert C042 à 10:40 le 2026-11-26 [mail_events.csv#1603]"
       ]
     },
     {
@@ -1667,8 +1667,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C057 at 09:16 on 2026-11-26 [mail_events.csv#1222]",
-        "opened C057 at 09:20 on 2026-11-26 [mail_events.csv#1261]"
+        "a reçu C057 à 09:16 le 2026-11-26 [mail_events.csv#1222]",
+        "a ouvert C057 à 09:20 le 2026-11-26 [mail_events.csv#1261]"
       ]
     },
     {
@@ -1678,7 +1678,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C080-01 at 09:48 on 2026-11-26 [mail_events.csv#1416]"
+        "a reçu C080-01 à 09:48 le 2026-11-26 [mail_events.csv#1416]"
       ]
     },
     {
@@ -1688,8 +1688,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C082-02 at 10:02 on 2026-11-26 [mail_events.csv#1470]",
-        "opened C082-02 at 11:09 on 2026-11-26 [mail_events.csv#1674]"
+        "a reçu C082-02 à 10:02 le 2026-11-26 [mail_events.csv#1470]",
+        "a ouvert C082-02 à 11:09 le 2026-11-26 [mail_events.csv#1674]"
       ]
     },
     {
@@ -1699,8 +1699,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C003-02 at 10:40 on 2026-11-26 [mail_events.csv#1604]",
-        "opened C003-02 at 12:18 on 2026-11-26 [mail_events.csv#1781]"
+        "a reçu C003-02 à 10:40 le 2026-11-26 [mail_events.csv#1604]",
+        "a ouvert C003-02 à 12:18 le 2026-11-26 [mail_events.csv#1781]"
       ]
     },
     {
@@ -1710,7 +1710,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C055-02 at 10:31 on 2026-11-26 [mail_events.csv#1572]"
+        "a reçu C055-02 à 10:31 le 2026-11-26 [mail_events.csv#1572]"
       ]
     },
     {
@@ -1720,8 +1720,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C096-02 at 10:18 on 2026-11-26 [mail_events.csv#1523]",
-        "opened C096-02 at 12:27 on 2026-11-26 [mail_events.csv#1796]"
+        "a reçu C096-02 à 10:18 le 2026-11-26 [mail_events.csv#1523]",
+        "a ouvert C096-02 à 12:27 le 2026-11-26 [mail_events.csv#1796]"
       ]
     },
     {
@@ -1731,8 +1731,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C100-02 at 09:12 on 2026-11-26 [mail_events.csv#1189]",
-        "opened C100-02 at 11:35 on 2026-11-26 [mail_events.csv#1709]"
+        "a reçu C100-02 à 09:12 le 2026-11-26 [mail_events.csv#1189]",
+        "a ouvert C100-02 à 11:35 le 2026-11-26 [mail_events.csv#1709]"
       ]
     },
     {
@@ -1742,7 +1742,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C085 at 09:18 on 2026-11-26 [mail_events.csv#1238]"
+        "a reçu C085 à 09:18 le 2026-11-26 [mail_events.csv#1238]"
       ]
     },
     {
@@ -1752,7 +1752,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C024-01 at 10:41 on 2026-11-26 [mail_events.csv#1611]"
+        "a reçu C024-01 à 10:41 le 2026-11-26 [mail_events.csv#1611]"
       ]
     },
     {
@@ -1762,8 +1762,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C037-01 at 10:12 on 2026-11-26 [mail_events.csv#1504]",
-        "opened C037-01 at 11:17 on 2026-11-26 [mail_events.csv#1690]"
+        "a reçu C037-01 à 10:12 le 2026-11-26 [mail_events.csv#1504]",
+        "a ouvert C037-01 à 11:17 le 2026-11-26 [mail_events.csv#1690]"
       ]
     },
     {
@@ -1773,7 +1773,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C070 at 09:24 on 2026-11-26 [mail_events.csv#1299]"
+        "a reçu C070 à 09:24 le 2026-11-26 [mail_events.csv#1299]"
       ]
     },
     {
@@ -1783,7 +1783,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C096 at 09:25 on 2026-11-26 [mail_events.csv#1305]"
+        "a reçu C096 à 09:25 le 2026-11-26 [mail_events.csv#1305]"
       ]
     },
     {
@@ -1793,8 +1793,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C083-01 at 09:50 on 2026-11-26 [mail_events.csv#1432]",
-        "opened C083-01 at 11:57 on 2026-11-26 [mail_events.csv#1753]"
+        "a reçu C083-01 à 09:50 le 2026-11-26 [mail_events.csv#1432]",
+        "a ouvert C083-01 à 11:57 le 2026-11-26 [mail_events.csv#1753]"
       ]
     },
     {
@@ -1804,8 +1804,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C003-01 at 10:06 on 2026-11-26 [mail_events.csv#1480]",
-        "opened C003-01 at 11:13 on 2026-11-26 [mail_events.csv#1680]"
+        "a reçu C003-01 à 10:06 le 2026-11-26 [mail_events.csv#1480]",
+        "a ouvert C003-01 à 11:13 le 2026-11-26 [mail_events.csv#1680]"
       ]
     },
     {
@@ -1815,8 +1815,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C016-02 at 09:44 on 2026-11-26 [mail_events.csv#1399]",
-        "opened C016-02 at 10:49 on 2026-11-26 [mail_events.csv#1629]"
+        "a reçu C016-02 à 09:44 le 2026-11-26 [mail_events.csv#1399]",
+        "a ouvert C016-02 à 10:49 le 2026-11-26 [mail_events.csv#1629]"
       ]
     },
     {
@@ -1826,8 +1826,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C034 at 09:16 on 2026-11-26 [mail_events.csv#1223]",
-        "opened C034 at 11:06 on 2026-11-26 [mail_events.csv#1669]"
+        "a reçu C034 à 09:16 le 2026-11-26 [mail_events.csv#1223]",
+        "a ouvert C034 à 11:06 le 2026-11-26 [mail_events.csv#1669]"
       ]
     },
     {
@@ -1837,7 +1837,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C053-01 at 10:26 on 2026-11-26 [mail_events.csv#1546]"
+        "a reçu C053-01 à 10:26 le 2026-11-26 [mail_events.csv#1546]"
       ]
     },
     {
@@ -1847,7 +1847,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C076-02 at 10:36 on 2026-11-26 [mail_events.csv#1589]"
+        "a reçu C076-02 à 10:36 le 2026-11-26 [mail_events.csv#1589]"
       ]
     },
     {
@@ -1857,8 +1857,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C031-01 at 09:45 on 2026-11-26 [mail_events.csv#1406]",
-        "opened C031-01 at 12:00 on 2026-11-26 [mail_events.csv#1756]"
+        "a reçu C031-01 à 09:45 le 2026-11-26 [mail_events.csv#1406]",
+        "a ouvert C031-01 à 12:00 le 2026-11-26 [mail_events.csv#1756]"
       ]
     },
     {
@@ -1868,7 +1868,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C028-01 at 10:40 on 2026-11-26 [mail_events.csv#1602]"
+        "a reçu C028-01 à 10:40 le 2026-11-26 [mail_events.csv#1602]"
       ]
     },
     {
@@ -1878,7 +1878,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C012 at 09:18 on 2026-11-26 [mail_events.csv#1237]"
+        "a reçu C012 à 09:18 le 2026-11-26 [mail_events.csv#1237]"
       ]
     },
     {
@@ -1888,7 +1888,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C094-01 at 09:58 on 2026-11-26 [mail_events.csv#1460]"
+        "a reçu C094-01 à 09:58 le 2026-11-26 [mail_events.csv#1460]"
       ]
     },
     {
@@ -1898,8 +1898,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C040-01 at 09:14 on 2026-11-26 [mail_events.csv#1200]",
-        "opened C040-01 at 09:43 on 2026-11-26 [mail_events.csv#1394]"
+        "a reçu C040-01 à 09:14 le 2026-11-26 [mail_events.csv#1200]",
+        "a ouvert C040-01 à 09:43 le 2026-11-26 [mail_events.csv#1394]"
       ]
     },
     {
@@ -1909,8 +1909,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C062-01 at 10:07 on 2026-11-26 [mail_events.csv#1484]",
-        "opened C062-01 at 10:40 on 2026-11-26 [mail_events.csv#1601]"
+        "a reçu C062-01 à 10:07 le 2026-11-26 [mail_events.csv#1484]",
+        "a ouvert C062-01 à 10:40 le 2026-11-26 [mail_events.csv#1601]"
       ]
     },
     {
@@ -1920,8 +1920,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C025 at 09:30 on 2026-11-26 [mail_events.csv#1339]",
-        "opened C025 at 10:05 on 2026-11-26 [mail_events.csv#1473]"
+        "a reçu C025 à 09:30 le 2026-11-26 [mail_events.csv#1339]",
+        "a ouvert C025 à 10:05 le 2026-11-26 [mail_events.csv#1473]"
       ]
     },
     {
@@ -1931,7 +1931,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C071-01 at 09:44 on 2026-11-26 [mail_events.csv#1400]"
+        "a reçu C071-01 à 09:44 le 2026-11-26 [mail_events.csv#1400]"
       ]
     },
     {
@@ -1941,7 +1941,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C040-02 at 09:24 on 2026-11-26 [mail_events.csv#1303]"
+        "a reçu C040-02 à 09:24 le 2026-11-26 [mail_events.csv#1303]"
       ]
     },
     {
@@ -1951,7 +1951,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C050 at 09:30 on 2026-11-26 [mail_events.csv#1340]"
+        "a reçu C050 à 09:30 le 2026-11-26 [mail_events.csv#1340]"
       ]
     },
     {
@@ -1961,7 +1961,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C039-01 at 10:41 on 2026-11-26 [mail_events.csv#1607]"
+        "a reçu C039-01 à 10:41 le 2026-11-26 [mail_events.csv#1607]"
       ]
     },
     {
@@ -1971,8 +1971,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C064-01 at 10:31 on 2026-11-26 [mail_events.csv#1567]",
-        "opened C064-01 at 13:01 on 2026-11-26 [mail_events.csv#1827]"
+        "a reçu C064-01 à 10:31 le 2026-11-26 [mail_events.csv#1567]",
+        "a ouvert C064-01 à 13:01 le 2026-11-26 [mail_events.csv#1827]"
       ]
     },
     {
@@ -1982,8 +1982,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C060-02 at 10:33 on 2026-11-26 [mail_events.csv#1578]",
-        "opened C060-02 at 10:35 on 2026-11-26 [mail_events.csv#1585]"
+        "a reçu C060-02 à 10:33 le 2026-11-26 [mail_events.csv#1578]",
+        "a ouvert C060-02 à 10:35 le 2026-11-26 [mail_events.csv#1585]"
       ]
     },
     {
@@ -1993,7 +1993,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C018 at 09:24 on 2026-11-26 [mail_events.csv#1298]"
+        "a reçu C018 à 09:24 le 2026-11-26 [mail_events.csv#1298]"
       ]
     },
     {
@@ -2003,7 +2003,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C031 at 09:14 on 2026-11-26 [mail_events.csv#1209]"
+        "a reçu C031 à 09:14 le 2026-11-26 [mail_events.csv#1209]"
       ]
     },
     {
@@ -2013,7 +2013,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C046 at 09:27 on 2026-11-26 [mail_events.csv#1322]"
+        "a reçu C046 à 09:27 le 2026-11-26 [mail_events.csv#1322]"
       ]
     },
     {
@@ -2023,8 +2023,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C099 at 09:28 on 2026-11-26 [mail_events.csv#1330]",
-        "opened C099 at 10:30 on 2026-11-26 [mail_events.csv#1563]"
+        "a reçu C099 à 09:28 le 2026-11-26 [mail_events.csv#1330]",
+        "a ouvert C099 à 10:30 le 2026-11-26 [mail_events.csv#1563]"
       ]
     },
     {
@@ -2034,7 +2034,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C083 at 09:16 on 2026-11-26 [mail_events.csv#1225]"
+        "a reçu C083 à 09:16 le 2026-11-26 [mail_events.csv#1225]"
       ]
     },
     {
@@ -2044,7 +2044,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C018-02 at 10:25 on 2026-11-26 [mail_events.csv#1543]"
+        "a reçu C018-02 à 10:25 le 2026-11-26 [mail_events.csv#1543]"
       ]
     },
     {
@@ -2054,7 +2054,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C037-02 at 10:27 on 2026-11-26 [mail_events.csv#1549]"
+        "a reçu C037-02 à 10:27 le 2026-11-26 [mail_events.csv#1549]"
       ]
     },
     {
@@ -2064,7 +2064,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C043 at 09:23 on 2026-11-26 [mail_events.csv#1295]"
+        "a reçu C043 à 09:23 le 2026-11-26 [mail_events.csv#1295]"
       ]
     },
     {
@@ -2074,8 +2074,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C044 at 09:24 on 2026-11-26 [mail_events.csv#1300]",
-        "opened C044 at 11:43 on 2026-11-26 [mail_events.csv#1719]"
+        "a reçu C044 à 09:24 le 2026-11-26 [mail_events.csv#1300]",
+        "a ouvert C044 à 11:43 le 2026-11-26 [mail_events.csv#1719]"
       ]
     },
     {
@@ -2085,8 +2085,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C036 at 09:17 on 2026-11-26 [mail_events.csv#1230]",
-        "opened C036 at 11:47 on 2026-11-26 [mail_events.csv#1731]"
+        "a reçu C036 à 09:17 le 2026-11-26 [mail_events.csv#1230]",
+        "a ouvert C036 à 11:47 le 2026-11-26 [mail_events.csv#1731]"
       ]
     },
     {
@@ -2096,9 +2096,9 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C023-01 at 09:24 on 2026-11-26 [mail_events.csv#1304]",
-        "opened C023-01 at 11:13 on 2026-11-26 [mail_events.csv#1678]",
-        "reported C023-01 at 11:53 on 2026-11-26 [mail_events.csv#1747]"
+        "a reçu C023-01 à 09:24 le 2026-11-26 [mail_events.csv#1304]",
+        "a ouvert C023-01 à 11:13 le 2026-11-26 [mail_events.csv#1678]",
+        "a signalé C023-01 à 11:53 le 2026-11-26 [mail_events.csv#1747]"
       ]
     },
     {
@@ -2108,8 +2108,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C028-02 at 09:25 on 2026-11-26 [mail_events.csv#1308]",
-        "opened C028-02 at 11:52 on 2026-11-26 [mail_events.csv#1743]"
+        "a reçu C028-02 à 09:25 le 2026-11-26 [mail_events.csv#1308]",
+        "a ouvert C028-02 à 11:52 le 2026-11-26 [mail_events.csv#1743]"
       ]
     },
     {
@@ -2119,7 +2119,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C076 at 09:12 on 2026-11-26 [mail_events.csv#1187]"
+        "a reçu C076 à 09:12 le 2026-11-26 [mail_events.csv#1187]"
       ]
     },
     {
@@ -2129,8 +2129,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C034-02 at 09:37 on 2026-11-26 [mail_events.csv#1364]",
-        "opened C034-02 at 11:51 on 2026-11-26 [mail_events.csv#1742]"
+        "a reçu C034-02 à 09:37 le 2026-11-26 [mail_events.csv#1364]",
+        "a ouvert C034-02 à 11:51 le 2026-11-26 [mail_events.csv#1742]"
       ]
     },
     {
@@ -2140,8 +2140,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C035-02 at 10:15 on 2026-11-26 [mail_events.csv#1511]",
-        "opened C035-02 at 12:16 on 2026-11-26 [mail_events.csv#1779]"
+        "a reçu C035-02 à 10:15 le 2026-11-26 [mail_events.csv#1511]",
+        "a ouvert C035-02 à 12:16 le 2026-11-26 [mail_events.csv#1779]"
       ]
     },
     {
@@ -2151,8 +2151,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C074 at 09:29 on 2026-11-26 [mail_events.csv#1337]",
-        "opened C074 at 11:32 on 2026-11-26 [mail_events.csv#1706]"
+        "a reçu C074 à 09:29 le 2026-11-26 [mail_events.csv#1337]",
+        "a ouvert C074 à 11:32 le 2026-11-26 [mail_events.csv#1706]"
       ]
     },
     {
@@ -2162,8 +2162,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C075-01 at 09:21 on 2026-11-26 [mail_events.csv#1278]",
-        "opened C075-01 at 10:55 on 2026-11-26 [mail_events.csv#1645]"
+        "a reçu C075-01 à 09:21 le 2026-11-26 [mail_events.csv#1278]",
+        "a ouvert C075-01 à 10:55 le 2026-11-26 [mail_events.csv#1645]"
       ]
     },
     {
@@ -2173,7 +2173,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C026-02 at 10:15 on 2026-11-26 [mail_events.csv#1512]"
+        "a reçu C026-02 à 10:15 le 2026-11-26 [mail_events.csv#1512]"
       ]
     },
     {
@@ -2183,7 +2183,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C022-01 at 10:07 on 2026-11-26 [mail_events.csv#1488]"
+        "a reçu C022-01 à 10:07 le 2026-11-26 [mail_events.csv#1488]"
       ]
     },
     {
@@ -2193,8 +2193,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C048-01 at 09:50 on 2026-11-26 [mail_events.csv#1433]",
-        "opened C048-01 at 10:27 on 2026-11-26 [mail_events.csv#1552]"
+        "a reçu C048-01 à 09:50 le 2026-11-26 [mail_events.csv#1433]",
+        "a ouvert C048-01 à 10:27 le 2026-11-26 [mail_events.csv#1552]"
       ]
     },
     {
@@ -2204,8 +2204,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C048-02 at 10:09 on 2026-11-26 [mail_events.csv#1496]",
-        "opened C048-02 at 11:03 on 2026-11-26 [mail_events.csv#1660]"
+        "a reçu C048-02 à 10:09 le 2026-11-26 [mail_events.csv#1496]",
+        "a ouvert C048-02 à 11:03 le 2026-11-26 [mail_events.csv#1660]"
       ]
     },
     {
@@ -2215,7 +2215,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C054-01 at 09:54 on 2026-11-26 [mail_events.csv#1444]"
+        "a reçu C054-01 à 09:54 le 2026-11-26 [mail_events.csv#1444]"
       ]
     },
     {
@@ -2225,7 +2225,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C070-02 at 09:54 on 2026-11-26 [mail_events.csv#1445]"
+        "a reçu C070-02 à 09:54 le 2026-11-26 [mail_events.csv#1445]"
       ]
     },
     {
@@ -2235,8 +2235,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C058 at 09:19 on 2026-11-26 [mail_events.csv#1247]",
-        "opened C058 at 09:59 on 2026-11-26 [mail_events.csv#1464]"
+        "a reçu C058 à 09:19 le 2026-11-26 [mail_events.csv#1247]",
+        "a ouvert C058 à 09:59 le 2026-11-26 [mail_events.csv#1464]"
       ]
     },
     {
@@ -2246,8 +2246,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C073 at 09:28 on 2026-11-26 [mail_events.csv#1335]",
-        "opened C073 at 10:48 on 2026-11-26 [mail_events.csv#1625]"
+        "a reçu C073 à 09:28 le 2026-11-26 [mail_events.csv#1335]",
+        "a ouvert C073 à 10:48 le 2026-11-26 [mail_events.csv#1625]"
       ]
     },
     {
@@ -2257,7 +2257,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C075-02 at 09:13 on 2026-11-26 [mail_events.csv#1196]"
+        "a reçu C075-02 à 09:13 le 2026-11-26 [mail_events.csv#1196]"
       ]
     },
     {
@@ -2267,7 +2267,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C077-01 at 10:28 on 2026-11-26 [mail_events.csv#1557]"
+        "a reçu C077-01 à 10:28 le 2026-11-26 [mail_events.csv#1557]"
       ]
     },
     {
@@ -2277,8 +2277,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C069 at 09:22 on 2026-11-26 [mail_events.csv#1290]",
-        "opened C069 at 11:31 on 2026-11-26 [mail_events.csv#1703]"
+        "a reçu C069 à 09:22 le 2026-11-26 [mail_events.csv#1290]",
+        "a ouvert C069 à 11:31 le 2026-11-26 [mail_events.csv#1703]"
       ]
     },
     {
@@ -2288,8 +2288,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C014-02 at 09:16 on 2026-11-26 [mail_events.csv#1224]",
-        "opened C014-02 at 09:30 on 2026-11-26 [mail_events.csv#1348]"
+        "a reçu C014-02 à 09:16 le 2026-11-26 [mail_events.csv#1224]",
+        "a ouvert C014-02 à 09:30 le 2026-11-26 [mail_events.csv#1348]"
       ]
     },
     {
@@ -2299,8 +2299,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C029 at 09:13 on 2026-11-26 [mail_events.csv#1195]",
-        "opened C029 at 10:02 on 2026-11-26 [mail_events.csv#1468]"
+        "a reçu C029 à 09:13 le 2026-11-26 [mail_events.csv#1195]",
+        "a ouvert C029 à 10:02 le 2026-11-26 [mail_events.csv#1468]"
       ]
     },
     {
@@ -2310,8 +2310,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C059-02 at 09:37 on 2026-11-26 [mail_events.csv#1365]",
-        "opened C059-02 at 11:12 on 2026-11-26 [mail_events.csv#1675]"
+        "a reçu C059-02 à 09:37 le 2026-11-26 [mail_events.csv#1365]",
+        "a ouvert C059-02 à 11:12 le 2026-11-26 [mail_events.csv#1675]"
       ]
     },
     {
@@ -2321,8 +2321,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C087-01 at 09:13 on 2026-11-26 [mail_events.csv#1193]",
-        "opened C087-01 at 09:42 on 2026-11-26 [mail_events.csv#1388]"
+        "a reçu C087-01 à 09:13 le 2026-11-26 [mail_events.csv#1193]",
+        "a ouvert C087-01 à 09:42 le 2026-11-26 [mail_events.csv#1388]"
       ]
     },
     {
@@ -2332,8 +2332,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C098-02 at 10:38 on 2026-11-26 [mail_events.csv#1596]",
-        "opened C098-02 at 11:48 on 2026-11-26 [mail_events.csv#1737]"
+        "a reçu C098-02 à 10:38 le 2026-11-26 [mail_events.csv#1596]",
+        "a ouvert C098-02 à 11:48 le 2026-11-26 [mail_events.csv#1737]"
       ]
     },
     {
@@ -2343,8 +2343,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C051-02 at 09:41 on 2026-11-26 [mail_events.csv#1385]",
-        "opened C051-02 at 10:43 on 2026-11-26 [mail_events.csv#1619]"
+        "a reçu C051-02 à 09:41 le 2026-11-26 [mail_events.csv#1385]",
+        "a ouvert C051-02 à 10:43 le 2026-11-26 [mail_events.csv#1619]"
       ]
     },
     {
@@ -2354,7 +2354,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C064 at 09:22 on 2026-11-26 [mail_events.csv#1281]"
+        "a reçu C064 à 09:22 le 2026-11-26 [mail_events.csv#1281]"
       ]
     },
     {
@@ -2364,8 +2364,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C062 at 09:21 on 2026-11-26 [mail_events.csv#1270]",
-        "opened C062 at 09:50 on 2026-11-26 [mail_events.csv#1430]"
+        "a reçu C062 à 09:21 le 2026-11-26 [mail_events.csv#1270]",
+        "a ouvert C062 à 09:50 le 2026-11-26 [mail_events.csv#1430]"
       ]
     },
     {
@@ -2375,8 +2375,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C001 at 09:12 on 2026-11-26 [mail_events.csv#1184]",
-        "opened C001 at 09:31 on 2026-11-26 [mail_events.csv#1350]"
+        "a reçu C001 à 09:12 le 2026-11-26 [mail_events.csv#1184]",
+        "a ouvert C001 à 09:31 le 2026-11-26 [mail_events.csv#1350]"
       ]
     },
     {
@@ -2386,7 +2386,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C076-01 at 10:14 on 2026-11-26 [mail_events.csv#1510]"
+        "a reçu C076-01 à 10:14 le 2026-11-26 [mail_events.csv#1510]"
       ]
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C015-02 at 09:21 on 2026-11-26 [mail_events.csv#1272]"
+        "a reçu C015-02 à 09:21 le 2026-11-26 [mail_events.csv#1272]"
       ]
     },
     {
@@ -2406,7 +2406,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C067-02 at 10:31 on 2026-11-26 [mail_events.csv#1571]"
+        "a reçu C067-02 à 10:31 le 2026-11-26 [mail_events.csv#1571]"
       ]
     },
     {
@@ -2416,8 +2416,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C034-01 at 10:09 on 2026-11-26 [mail_events.csv#1495]",
-        "opened C034-01 at 10:19 on 2026-11-26 [mail_events.csv#1524]"
+        "a reçu C034-01 à 10:09 le 2026-11-26 [mail_events.csv#1495]",
+        "a ouvert C034-01 à 10:19 le 2026-11-26 [mail_events.csv#1524]"
       ]
     },
     {
@@ -2427,8 +2427,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C025-01 at 10:00 on 2026-11-26 [mail_events.csv#1465]",
-        "opened C025-01 at 11:16 on 2026-11-26 [mail_events.csv#1687]"
+        "a reçu C025-01 à 10:00 le 2026-11-26 [mail_events.csv#1465]",
+        "a ouvert C025-01 à 11:16 le 2026-11-26 [mail_events.csv#1687]"
       ]
     },
     {
@@ -2438,9 +2438,9 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C060-01 at 09:21 on 2026-11-26 [mail_events.csv#1268]",
-        "opened C060-01 at 11:41 on 2026-11-26 [mail_events.csv#1717]",
-        "reported C060-01 at 12:15 on 2026-11-26 [mail_events.csv#1778]"
+        "a reçu C060-01 à 09:21 le 2026-11-26 [mail_events.csv#1268]",
+        "a ouvert C060-01 à 11:41 le 2026-11-26 [mail_events.csv#1717]",
+        "a signalé C060-01 à 12:15 le 2026-11-26 [mail_events.csv#1778]"
       ]
     },
     {
@@ -2450,7 +2450,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C094 at 09:23 on 2026-11-26 [mail_events.csv#1296]"
+        "a reçu C094 à 09:23 le 2026-11-26 [mail_events.csv#1296]"
       ]
     },
     {
@@ -2460,8 +2460,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C038-01 at 09:25 on 2026-11-26 [mail_events.csv#1307]",
-        "opened C038-01 at 11:54 on 2026-11-26 [mail_events.csv#1749]"
+        "a reçu C038-01 à 09:25 le 2026-11-26 [mail_events.csv#1307]",
+        "a ouvert C038-01 à 11:54 le 2026-11-26 [mail_events.csv#1749]"
       ]
     },
     {
@@ -2471,8 +2471,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C077 at 09:14 on 2026-11-26 [mail_events.csv#1205]",
-        "opened C077 at 09:42 on 2026-11-26 [mail_events.csv#1389]"
+        "a reçu C077 à 09:14 le 2026-11-26 [mail_events.csv#1205]",
+        "a ouvert C077 à 09:42 le 2026-11-26 [mail_events.csv#1389]"
       ]
     },
     {
@@ -2482,7 +2482,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C051 at 09:12 on 2026-11-26 [mail_events.csv#1186]"
+        "a reçu C051 à 09:12 le 2026-11-26 [mail_events.csv#1186]"
       ]
     },
     {
@@ -2492,8 +2492,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C045-01 at 09:34 on 2026-11-26 [mail_events.csv#1360]",
-        "opened C045-01 at 10:55 on 2026-11-26 [mail_events.csv#1643]"
+        "a reçu C045-01 à 09:34 le 2026-11-26 [mail_events.csv#1360]",
+        "a ouvert C045-01 à 10:55 le 2026-11-26 [mail_events.csv#1643]"
       ]
     },
     {
@@ -2503,8 +2503,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C098-01 at 09:24 on 2026-11-26 [mail_events.csv#1301]",
-        "opened C098-01 at 11:25 on 2026-11-26 [mail_events.csv#1696]"
+        "a reçu C098-01 à 09:24 le 2026-11-26 [mail_events.csv#1301]",
+        "a ouvert C098-01 à 11:25 le 2026-11-26 [mail_events.csv#1696]"
       ]
     },
     {
@@ -2514,8 +2514,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C085-01 at 09:53 on 2026-11-26 [mail_events.csv#1441]",
-        "opened C085-01 at 12:18 on 2026-11-26 [mail_events.csv#1780]"
+        "a reçu C085-01 à 09:53 le 2026-11-26 [mail_events.csv#1441]",
+        "a ouvert C085-01 à 12:18 le 2026-11-26 [mail_events.csv#1780]"
       ]
     },
     {
@@ -2525,7 +2525,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C056-02 at 10:20 on 2026-11-26 [mail_events.csv#1527]"
+        "a reçu C056-02 à 10:20 le 2026-11-26 [mail_events.csv#1527]"
       ]
     },
     {
@@ -2535,8 +2535,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C078 at 09:14 on 2026-11-26 [mail_events.csv#1208]",
-        "opened C078 at 10:11 on 2026-11-26 [mail_events.csv#1500]"
+        "a reçu C078 à 09:14 le 2026-11-26 [mail_events.csv#1208]",
+        "a ouvert C078 à 10:11 le 2026-11-26 [mail_events.csv#1500]"
       ]
     },
     {
@@ -2546,7 +2546,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C047-01 at 09:48 on 2026-11-26 [mail_events.csv#1415]"
+        "a reçu C047-01 à 09:48 le 2026-11-26 [mail_events.csv#1415]"
       ]
     },
     {
@@ -2556,8 +2556,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C089-01 at 09:30 on 2026-11-26 [mail_events.csv#1347]",
-        "opened C089-01 at 10:55 on 2026-11-26 [mail_events.csv#1644]"
+        "a reçu C089-01 à 09:30 le 2026-11-26 [mail_events.csv#1347]",
+        "a ouvert C089-01 à 10:55 le 2026-11-26 [mail_events.csv#1644]"
       ]
     },
     {
@@ -2567,7 +2567,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C041-02 at 09:34 on 2026-11-26 [mail_events.csv#1361]"
+        "a reçu C041-02 à 09:34 le 2026-11-26 [mail_events.csv#1361]"
       ]
     },
     {
@@ -2577,8 +2577,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C068 at 09:22 on 2026-11-26 [mail_events.csv#1288]",
-        "opened C068 at 09:36 on 2026-11-26 [mail_events.csv#1363]"
+        "a reçu C068 à 09:22 le 2026-11-26 [mail_events.csv#1288]",
+        "a ouvert C068 à 09:36 le 2026-11-26 [mail_events.csv#1363]"
       ]
     },
     {
@@ -2588,8 +2588,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C008 at 09:16 on 2026-11-26 [mail_events.csv#1221]",
-        "opened C008 at 11:00 on 2026-11-26 [mail_events.csv#1651]"
+        "a reçu C008 à 09:16 le 2026-11-26 [mail_events.csv#1221]",
+        "a ouvert C008 à 11:00 le 2026-11-26 [mail_events.csv#1651]"
       ]
     },
     {
@@ -2599,8 +2599,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C011-01 at 09:42 on 2026-11-26 [mail_events.csv#1386]",
-        "opened C011-01 at 11:56 on 2026-11-26 [mail_events.csv#1752]"
+        "a reçu C011-01 à 09:42 le 2026-11-26 [mail_events.csv#1386]",
+        "a ouvert C011-01 à 11:56 le 2026-11-26 [mail_events.csv#1752]"
       ]
     },
     {
@@ -2610,7 +2610,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C047-02 at 10:14 on 2026-11-26 [mail_events.csv#1507]"
+        "a reçu C047-02 à 10:14 le 2026-11-26 [mail_events.csv#1507]"
       ]
     },
     {
@@ -2620,8 +2620,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C046-01 at 09:12 on 2026-11-26 [mail_events.csv#1188]",
-        "opened C046-01 at 10:08 on 2026-11-26 [mail_events.csv#1491]"
+        "a reçu C046-01 à 09:12 le 2026-11-26 [mail_events.csv#1188]",
+        "a ouvert C046-01 à 10:08 le 2026-11-26 [mail_events.csv#1491]"
       ]
     },
     {
@@ -2631,8 +2631,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C059 at 09:20 on 2026-11-26 [mail_events.csv#1257]",
-        "opened C059 at 09:48 on 2026-11-26 [mail_events.csv#1421]"
+        "a reçu C059 à 09:20 le 2026-11-26 [mail_events.csv#1257]",
+        "a ouvert C059 à 09:48 le 2026-11-26 [mail_events.csv#1421]"
       ]
     },
     {
@@ -2642,8 +2642,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C100 at 09:30 on 2026-11-26 [mail_events.csv#1342]",
-        "opened C100 at 11:39 on 2026-11-26 [mail_events.csv#1713]"
+        "a reçu C100 à 09:30 le 2026-11-26 [mail_events.csv#1342]",
+        "a ouvert C100 à 11:39 le 2026-11-26 [mail_events.csv#1713]"
       ]
     },
     {
@@ -2653,7 +2653,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C068-02 at 10:23 on 2026-11-26 [mail_events.csv#1536]"
+        "a reçu C068-02 à 10:23 le 2026-11-26 [mail_events.csv#1536]"
       ]
     },
     {
@@ -2663,8 +2663,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C095-02 at 09:48 on 2026-11-26 [mail_events.csv#1413]",
-        "opened C095-02 at 10:58 on 2026-11-26 [mail_events.csv#1648]"
+        "a reçu C095-02 à 09:48 le 2026-11-26 [mail_events.csv#1413]",
+        "a ouvert C095-02 à 10:58 le 2026-11-26 [mail_events.csv#1648]"
       ]
     },
     {
@@ -2674,7 +2674,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C025-02 at 10:09 on 2026-11-26 [mail_events.csv#1497]"
+        "a reçu C025-02 à 10:09 le 2026-11-26 [mail_events.csv#1497]"
       ]
     },
     {
@@ -2684,7 +2684,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C043-01 at 10:17 on 2026-11-26 [mail_events.csv#1517]"
+        "a reçu C043-01 à 10:17 le 2026-11-26 [mail_events.csv#1517]"
       ]
     },
     {
@@ -2694,8 +2694,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C003 at 09:14 on 2026-11-26 [mail_events.csv#1201]",
-        "opened C003 at 10:46 on 2026-11-26 [mail_events.csv#1623]"
+        "a reçu C003 à 09:14 le 2026-11-26 [mail_events.csv#1201]",
+        "a ouvert C003 à 10:46 le 2026-11-26 [mail_events.csv#1623]"
       ]
     },
     {
@@ -2705,8 +2705,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C006-02 at 09:45 on 2026-11-26 [mail_events.csv#1405]",
-        "opened C006-02 at 10:20 on 2026-11-26 [mail_events.csv#1525]"
+        "a reçu C006-02 à 09:45 le 2026-11-26 [mail_events.csv#1405]",
+        "a ouvert C006-02 à 10:20 le 2026-11-26 [mail_events.csv#1525]"
       ]
     },
     {
@@ -2716,7 +2716,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C057-01 at 10:24 on 2026-11-26 [mail_events.csv#1538]"
+        "a reçu C057-01 à 10:24 le 2026-11-26 [mail_events.csv#1538]"
       ]
     },
     {
@@ -2726,8 +2726,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C027-02 at 10:41 on 2026-11-26 [mail_events.csv#1608]",
-        "opened C027-02 at 11:06 on 2026-11-26 [mail_events.csv#1666]"
+        "a reçu C027-02 à 10:41 le 2026-11-26 [mail_events.csv#1608]",
+        "a ouvert C027-02 à 11:06 le 2026-11-26 [mail_events.csv#1666]"
       ]
     },
     {
@@ -2737,8 +2737,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C039 at 09:18 on 2026-11-26 [mail_events.csv#1241]",
-        "opened C039 at 10:07 on 2026-11-26 [mail_events.csv#1486]"
+        "a reçu C039 à 09:18 le 2026-11-26 [mail_events.csv#1241]",
+        "a ouvert C039 à 10:07 le 2026-11-26 [mail_events.csv#1486]"
       ]
     },
     {
@@ -2748,9 +2748,9 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C071 at 09:26 on 2026-11-26 [mail_events.csv#1313]",
-        "opened C071 at 09:42 on 2026-11-26 [mail_events.csv#1391]",
-        "reported C071 at 10:07 on 2026-11-26 [mail_events.csv#1489]"
+        "a reçu C071 à 09:26 le 2026-11-26 [mail_events.csv#1313]",
+        "a ouvert C071 à 09:42 le 2026-11-26 [mail_events.csv#1391]",
+        "a signalé C071 à 10:07 le 2026-11-26 [mail_events.csv#1489]"
       ]
     },
     {
@@ -2760,7 +2760,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C058-02 at 10:21 on 2026-11-26 [mail_events.csv#1530]"
+        "a reçu C058-02 à 10:21 le 2026-11-26 [mail_events.csv#1530]"
       ]
     },
     {
@@ -2770,8 +2770,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C012-02 at 10:38 on 2026-11-26 [mail_events.csv#1594]",
-        "opened C012-02 at 10:51 on 2026-11-26 [mail_events.csv#1632]"
+        "a reçu C012-02 à 10:38 le 2026-11-26 [mail_events.csv#1594]",
+        "a ouvert C012-02 à 10:51 le 2026-11-26 [mail_events.csv#1632]"
       ]
     },
     {
@@ -2781,7 +2781,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C079-01 at 09:41 on 2026-11-26 [mail_events.csv#1380]"
+        "a reçu C079-01 à 09:41 le 2026-11-26 [mail_events.csv#1380]"
       ]
     },
     {
@@ -2791,7 +2791,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C074-01 at 10:14 on 2026-11-26 [mail_events.csv#1509]"
+        "a reçu C074-01 à 10:14 le 2026-11-26 [mail_events.csv#1509]"
       ]
     },
     {
@@ -2801,7 +2801,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C065-02 at 10:36 on 2026-11-26 [mail_events.csv#1586]"
+        "a reçu C065-02 à 10:36 le 2026-11-26 [mail_events.csv#1586]"
       ]
     },
     {
@@ -2811,8 +2811,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C016 at 09:22 on 2026-11-26 [mail_events.csv#1282]",
-        "opened C016 at 11:03 on 2026-11-26 [mail_events.csv#1662]"
+        "a reçu C016 à 09:22 le 2026-11-26 [mail_events.csv#1282]",
+        "a ouvert C016 à 11:03 le 2026-11-26 [mail_events.csv#1662]"
       ]
     },
     {
@@ -2822,8 +2822,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C048 at 09:28 on 2026-11-26 [mail_events.csv#1327]",
-        "opened C048 at 11:26 on 2026-11-26 [mail_events.csv#1697]"
+        "a reçu C048 à 09:28 le 2026-11-26 [mail_events.csv#1327]",
+        "a ouvert C048 à 11:26 le 2026-11-26 [mail_events.csv#1697]"
       ]
     },
     {
@@ -2833,8 +2833,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C031-02 at 09:38 on 2026-11-26 [mail_events.csv#1371]",
-        "opened C031-02 at 11:48 on 2026-11-26 [mail_events.csv#1736]"
+        "a reçu C031-02 à 09:38 le 2026-11-26 [mail_events.csv#1371]",
+        "a ouvert C031-02 à 11:48 le 2026-11-26 [mail_events.csv#1736]"
       ]
     },
     {
@@ -2844,7 +2844,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C021 at 09:26 on 2026-11-26 [mail_events.csv#1316]"
+        "a reçu C021 à 09:26 le 2026-11-26 [mail_events.csv#1316]"
       ]
     },
     {
@@ -2854,8 +2854,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C054-02 at 09:19 on 2026-11-26 [mail_events.csv#1251]",
-        "opened C054-02 at 11:14 on 2026-11-26 [mail_events.csv#1683]"
+        "a reçu C054-02 à 09:19 le 2026-11-26 [mail_events.csv#1251]",
+        "a ouvert C054-02 à 11:14 le 2026-11-26 [mail_events.csv#1683]"
       ]
     },
     {
@@ -2865,7 +2865,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C016-01 at 10:22 on 2026-11-26 [mail_events.csv#1532]"
+        "a reçu C016-01 à 10:22 le 2026-11-26 [mail_events.csv#1532]"
       ]
     },
     {
@@ -2875,8 +2875,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C007-02 at 09:20 on 2026-11-26 [mail_events.csv#1260]",
-        "opened C007-02 at 10:32 on 2026-11-26 [mail_events.csv#1575]"
+        "a reçu C007-02 à 09:20 le 2026-11-26 [mail_events.csv#1260]",
+        "a ouvert C007-02 à 10:32 le 2026-11-26 [mail_events.csv#1575]"
       ]
     },
     {
@@ -2886,8 +2886,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C015 at 09:21 on 2026-11-26 [mail_events.csv#1276]",
-        "opened C015 at 09:37 on 2026-11-26 [mail_events.csv#1366]"
+        "a reçu C015 à 09:21 le 2026-11-26 [mail_events.csv#1276]",
+        "a ouvert C015 à 09:37 le 2026-11-26 [mail_events.csv#1366]"
       ]
     },
     {
@@ -2897,7 +2897,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C030-01 at 09:58 on 2026-11-26 [mail_events.csv#1459]"
+        "a reçu C030-01 à 09:58 le 2026-11-26 [mail_events.csv#1459]"
       ]
     },
     {
@@ -2907,8 +2907,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C083-02 at 09:33 on 2026-11-26 [mail_events.csv#1359]",
-        "opened C083-02 at 10:39 on 2026-11-26 [mail_events.csv#1597]"
+        "a reçu C083-02 à 09:33 le 2026-11-26 [mail_events.csv#1359]",
+        "a ouvert C083-02 à 10:39 le 2026-11-26 [mail_events.csv#1597]"
       ]
     },
     {
@@ -2918,7 +2918,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C011-02 at 09:12 on 2026-11-26 [mail_events.csv#1192]"
+        "a reçu C011-02 à 09:12 le 2026-11-26 [mail_events.csv#1192]"
       ]
     },
     {
@@ -2928,7 +2928,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C069-02 at 09:47 on 2026-11-26 [mail_events.csv#1411]"
+        "a reçu C069-02 à 09:47 le 2026-11-26 [mail_events.csv#1411]"
       ]
     },
     {
@@ -2938,8 +2938,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C033-01 at 10:13 on 2026-11-26 [mail_events.csv#1505]",
-        "opened C033-01 at 12:04 on 2026-11-26 [mail_events.csv#1763]"
+        "a reçu C033-01 à 10:13 le 2026-11-26 [mail_events.csv#1505]",
+        "a ouvert C033-01 à 12:04 le 2026-11-26 [mail_events.csv#1763]"
       ]
     },
     {
@@ -2949,8 +2949,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C095 at 09:24 on 2026-11-26 [mail_events.csv#1297]",
-        "opened C095 at 09:46 on 2026-11-26 [mail_events.csv#1407]"
+        "a reçu C095 à 09:24 le 2026-11-26 [mail_events.csv#1297]",
+        "a ouvert C095 à 09:46 le 2026-11-26 [mail_events.csv#1407]"
       ]
     },
     {
@@ -2960,7 +2960,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C097 at 09:25 on 2026-11-26 [mail_events.csv#1312]"
+        "a reçu C097 à 09:25 le 2026-11-26 [mail_events.csv#1312]"
       ]
     },
     {
@@ -2970,7 +2970,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C093-02 at 09:40 on 2026-11-26 [mail_events.csv#1378]"
+        "a reçu C093-02 à 09:40 le 2026-11-26 [mail_events.csv#1378]"
       ]
     },
     {
@@ -2980,8 +2980,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C079 at 09:15 on 2026-11-26 [mail_events.csv#1212]",
-        "opened C079 at 11:41 on 2026-11-26 [mail_events.csv#1716]"
+        "a reçu C079 à 09:15 le 2026-11-26 [mail_events.csv#1212]",
+        "a ouvert C079 à 11:41 le 2026-11-26 [mail_events.csv#1716]"
       ]
     },
     {
@@ -2991,7 +2991,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C027 at 09:12 on 2026-11-26 [mail_events.csv#1190]"
+        "a reçu C027 à 09:12 le 2026-11-26 [mail_events.csv#1190]"
       ]
     },
     {
@@ -3001,8 +3001,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C078-02 at 10:25 on 2026-11-26 [mail_events.csv#1541]",
-        "opened C078-02 at 11:56 on 2026-11-26 [mail_events.csv#1751]"
+        "a reçu C078-02 à 10:25 le 2026-11-26 [mail_events.csv#1541]",
+        "a ouvert C078-02 à 11:56 le 2026-11-26 [mail_events.csv#1751]"
       ]
     },
     {
@@ -3012,7 +3012,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C072-02 at 09:29 on 2026-11-26 [mail_events.csv#1338]"
+        "a reçu C072-02 à 09:29 le 2026-11-26 [mail_events.csv#1338]"
       ]
     },
     {
@@ -3022,8 +3022,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C088-01 at 09:52 on 2026-11-26 [mail_events.csv#1439]",
-        "opened C088-01 at 12:07 on 2026-11-26 [mail_events.csv#1767]"
+        "a reçu C088-01 à 09:52 le 2026-11-26 [mail_events.csv#1439]",
+        "a ouvert C088-01 à 12:07 le 2026-11-26 [mail_events.csv#1767]"
       ]
     },
     {
@@ -3033,8 +3033,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C001-01 at 09:40 on 2026-11-26 [mail_events.csv#1379]",
-        "opened C001-01 at 12:08 on 2026-11-26 [mail_events.csv#1770]"
+        "a reçu C001-01 à 09:40 le 2026-11-26 [mail_events.csv#1379]",
+        "a ouvert C001-01 à 12:08 le 2026-11-26 [mail_events.csv#1770]"
       ]
     },
     {
@@ -3044,8 +3044,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C040 at 09:19 on 2026-11-26 [mail_events.csv#1246]",
-        "opened C040 at 11:48 on 2026-11-26 [mail_events.csv#1734]"
+        "a reçu C040 à 09:19 le 2026-11-26 [mail_events.csv#1246]",
+        "a ouvert C040 à 11:48 le 2026-11-26 [mail_events.csv#1734]"
       ]
     },
     {
@@ -3055,7 +3055,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C038-02 at 09:18 on 2026-11-26 [mail_events.csv#1243]"
+        "a reçu C038-02 à 09:18 le 2026-11-26 [mail_events.csv#1243]"
       ]
     },
     {
@@ -3065,7 +3065,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C063-02 at 09:45 on 2026-11-26 [mail_events.csv#1403]"
+        "a reçu C063-02 à 09:45 le 2026-11-26 [mail_events.csv#1403]"
       ]
     },
     {
@@ -3075,8 +3075,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C013-02 at 09:43 on 2026-11-26 [mail_events.csv#1392]",
-        "opened C013-02 at 09:50 on 2026-11-26 [mail_events.csv#1431]"
+        "a reçu C013-02 à 09:43 le 2026-11-26 [mail_events.csv#1392]",
+        "a ouvert C013-02 à 09:50 le 2026-11-26 [mail_events.csv#1431]"
       ]
     },
     {
@@ -3086,7 +3086,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C093-01 at 10:34 on 2026-11-26 [mail_events.csv#1581]"
+        "a reçu C093-01 à 10:34 le 2026-11-26 [mail_events.csv#1581]"
       ]
     },
     {
@@ -3096,8 +3096,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C049 at 09:28 on 2026-11-26 [mail_events.csv#1333]",
-        "opened C049 at 09:45 on 2026-11-26 [mail_events.csv#1404]"
+        "a reçu C049 à 09:28 le 2026-11-26 [mail_events.csv#1333]",
+        "a ouvert C049 à 09:45 le 2026-11-26 [mail_events.csv#1404]"
       ]
     },
     {
@@ -3107,7 +3107,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C019-01 at 09:30 on 2026-11-26 [mail_events.csv#1343]"
+        "a reçu C019-01 à 09:30 le 2026-11-26 [mail_events.csv#1343]"
       ]
     },
     {
@@ -3117,8 +3117,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C095-01 at 10:38 on 2026-11-26 [mail_events.csv#1595]",
-        "opened C095-01 at 12:39 on 2026-11-26 [mail_events.csv#1809]"
+        "a reçu C095-01 à 10:38 le 2026-11-26 [mail_events.csv#1595]",
+        "a ouvert C095-01 à 12:39 le 2026-11-26 [mail_events.csv#1809]"
       ]
     },
     {
@@ -3128,8 +3128,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C055 at 09:14 on 2026-11-26 [mail_events.csv#1206]",
-        "opened C055 at 10:37 on 2026-11-26 [mail_events.csv#1591]"
+        "a reçu C055 à 09:14 le 2026-11-26 [mail_events.csv#1206]",
+        "a ouvert C055 à 10:37 le 2026-11-26 [mail_events.csv#1591]"
       ]
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C080-02 at 09:30 on 2026-11-26 [mail_events.csv#1345]"
+        "a reçu C080-02 à 09:30 le 2026-11-26 [mail_events.csv#1345]"
       ]
     },
     {
@@ -3149,7 +3149,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C081-01 at 09:59 on 2026-11-26 [mail_events.csv#1463]"
+        "a reçu C081-01 à 09:59 le 2026-11-26 [mail_events.csv#1463]"
       ]
     },
     {
@@ -3159,8 +3159,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C006-01 at 09:28 on 2026-11-26 [mail_events.csv#1332]",
-        "opened C006-01 at 09:59 on 2026-11-26 [mail_events.csv#1461]"
+        "a reçu C006-01 à 09:28 le 2026-11-26 [mail_events.csv#1332]",
+        "a ouvert C006-01 à 09:59 le 2026-11-26 [mail_events.csv#1461]"
       ]
     },
     {
@@ -3170,8 +3170,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C050-02 at 09:37 on 2026-11-26 [mail_events.csv#1367]",
-        "opened C050-02 at 11:44 on 2026-11-26 [mail_events.csv#1720]"
+        "a reçu C050-02 à 09:37 le 2026-11-26 [mail_events.csv#1367]",
+        "a ouvert C050-02 à 11:44 le 2026-11-26 [mail_events.csv#1720]"
       ]
     },
     {
@@ -3181,8 +3181,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C056-01 at 10:17 on 2026-11-26 [mail_events.csv#1515]",
-        "opened C056-01 at 11:54 on 2026-11-26 [mail_events.csv#1748]"
+        "a reçu C056-01 à 10:17 le 2026-11-26 [mail_events.csv#1515]",
+        "a ouvert C056-01 à 11:54 le 2026-11-26 [mail_events.csv#1748]"
       ]
     },
     {
@@ -3192,7 +3192,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C056 at 09:16 on 2026-11-26 [mail_events.csv#1220]"
+        "a reçu C056 à 09:16 le 2026-11-26 [mail_events.csv#1220]"
       ]
     },
     {
@@ -3202,8 +3202,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C069-01 at 09:55 on 2026-11-26 [mail_events.csv#1447]",
-        "opened C069-01 at 12:25 on 2026-11-26 [mail_events.csv#1791]"
+        "a reçu C069-01 à 09:55 le 2026-11-26 [mail_events.csv#1447]",
+        "a ouvert C069-01 à 12:25 le 2026-11-26 [mail_events.csv#1791]"
       ]
     },
     {
@@ -3213,8 +3213,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C093 at 09:23 on 2026-11-26 [mail_events.csv#1294]",
-        "opened C093 at 11:13 on 2026-11-26 [mail_events.csv#1676]"
+        "a reçu C093 à 09:23 le 2026-11-26 [mail_events.csv#1294]",
+        "a ouvert C093 à 11:13 le 2026-11-26 [mail_events.csv#1676]"
       ]
     },
     {
@@ -3224,8 +3224,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C066-01 at 09:23 on 2026-11-26 [mail_events.csv#1292]",
-        "opened C066-01 at 09:41 on 2026-11-26 [mail_events.csv#1384]"
+        "a reçu C066-01 à 09:23 le 2026-11-26 [mail_events.csv#1292]",
+        "a ouvert C066-01 à 09:41 le 2026-11-26 [mail_events.csv#1384]"
       ]
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C045-02 at 10:03 on 2026-11-26 [mail_events.csv#1472]"
+        "a reçu C045-02 à 10:03 le 2026-11-26 [mail_events.csv#1472]"
       ]
     },
     {
@@ -3245,8 +3245,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C065-01 at 09:17 on 2026-11-26 [mail_events.csv#1231]",
-        "opened C065-01 at 09:51 on 2026-11-26 [mail_events.csv#1436]"
+        "a reçu C065-01 à 09:17 le 2026-11-26 [mail_events.csv#1231]",
+        "a ouvert C065-01 à 09:51 le 2026-11-26 [mail_events.csv#1436]"
       ]
     },
     {
@@ -3256,7 +3256,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C032-01 at 09:37 on 2026-11-26 [mail_events.csv#1368]"
+        "a reçu C032-01 à 09:37 le 2026-11-26 [mail_events.csv#1368]"
       ]
     },
     {
@@ -3266,8 +3266,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C032 at 09:15 on 2026-11-26 [mail_events.csv#1211]",
-        "opened C032 at 11:06 on 2026-11-26 [mail_events.csv#1671]"
+        "a reçu C032 à 09:15 le 2026-11-26 [mail_events.csv#1211]",
+        "a ouvert C032 à 11:06 le 2026-11-26 [mail_events.csv#1671]"
       ]
     },
     {
@@ -3277,8 +3277,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C060 at 09:20 on 2026-11-26 [mail_events.csv#1259]",
-        "opened C060 at 09:51 on 2026-11-26 [mail_events.csv#1434]"
+        "a reçu C060 à 09:20 le 2026-11-26 [mail_events.csv#1259]",
+        "a ouvert C060 à 09:51 le 2026-11-26 [mail_events.csv#1434]"
       ]
     },
     {
@@ -3288,7 +3288,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C052-01 at 09:19 on 2026-11-26 [mail_events.csv#1252]"
+        "a reçu C052-01 à 09:19 le 2026-11-26 [mail_events.csv#1252]"
       ]
     },
     {
@@ -3298,7 +3298,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C018-01 at 09:41 on 2026-11-26 [mail_events.csv#1382]"
+        "a reçu C018-01 à 09:41 le 2026-11-26 [mail_events.csv#1382]"
       ]
     },
     {
@@ -3308,8 +3308,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C061 at 09:21 on 2026-11-26 [mail_events.csv#1267]",
-        "opened C061 at 09:49 on 2026-11-26 [mail_events.csv#1424]"
+        "a reçu C061 à 09:21 le 2026-11-26 [mail_events.csv#1267]",
+        "a ouvert C061 à 09:49 le 2026-11-26 [mail_events.csv#1424]"
       ]
     },
     {
@@ -3319,8 +3319,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C088-02 at 09:26 on 2026-11-26 [mail_events.csv#1314]",
-        "opened C088-02 at 11:06 on 2026-11-26 [mail_events.csv#1667]"
+        "a reçu C088-02 à 09:26 le 2026-11-26 [mail_events.csv#1314]",
+        "a ouvert C088-02 à 11:06 le 2026-11-26 [mail_events.csv#1667]"
       ]
     },
     {
@@ -3330,7 +3330,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C100-01 at 09:18 on 2026-11-26 [mail_events.csv#1234]"
+        "a reçu C100-01 à 09:18 le 2026-11-26 [mail_events.csv#1234]"
       ]
     },
     {
@@ -3340,7 +3340,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C067 at 09:22 on 2026-11-26 [mail_events.csv#1287]"
+        "a reçu C067 à 09:22 le 2026-11-26 [mail_events.csv#1287]"
       ]
     },
     {
@@ -3350,8 +3350,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C006 at 09:15 on 2026-11-26 [mail_events.csv#1214]",
-        "opened C006 at 11:02 on 2026-11-26 [mail_events.csv#1656]"
+        "a reçu C006 à 09:15 le 2026-11-26 [mail_events.csv#1214]",
+        "a ouvert C006 à 11:02 le 2026-11-26 [mail_events.csv#1656]"
       ]
     },
     {
@@ -3361,8 +3361,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C063 at 09:21 on 2026-11-26 [mail_events.csv#1274]",
-        "opened C063 at 11:49 on 2026-11-26 [mail_events.csv#1738]"
+        "a reçu C063 à 09:21 le 2026-11-26 [mail_events.csv#1274]",
+        "a ouvert C063 à 11:49 le 2026-11-26 [mail_events.csv#1738]"
       ]
     },
     {
@@ -3372,7 +3372,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C005-01 at 10:22 on 2026-11-26 [mail_events.csv#1534]"
+        "a reçu C005-01 à 10:22 le 2026-11-26 [mail_events.csv#1534]"
       ]
     },
     {
@@ -3382,8 +3382,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C002-02 at 09:54 on 2026-11-26 [mail_events.csv#1443]",
-        "opened C002-02 at 11:53 on 2026-11-26 [mail_events.csv#1745]"
+        "a reçu C002-02 à 09:54 le 2026-11-26 [mail_events.csv#1443]",
+        "a ouvert C002-02 à 11:53 le 2026-11-26 [mail_events.csv#1745]"
       ]
     },
     {
@@ -3393,8 +3393,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C021-01 at 09:45 on 2026-11-26 [mail_events.csv#1401]",
-        "opened C021-01 at 10:08 on 2026-11-26 [mail_events.csv#1492]"
+        "a reçu C021-01 à 09:45 le 2026-11-26 [mail_events.csv#1401]",
+        "a ouvert C021-01 à 10:08 le 2026-11-26 [mail_events.csv#1492]"
       ]
     },
     {
@@ -3404,8 +3404,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C072 at 09:26 on 2026-11-26 [mail_events.csv#1317]",
-        "opened C072 at 11:54 on 2026-11-26 [mail_events.csv#1750]"
+        "a reçu C072 à 09:26 le 2026-11-26 [mail_events.csv#1317]",
+        "a ouvert C072 à 11:54 le 2026-11-26 [mail_events.csv#1750]"
       ]
     },
     {
@@ -3415,8 +3415,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C035 at 09:17 on 2026-11-26 [mail_events.csv#1229]",
-        "opened C035 at 11:37 on 2026-11-26 [mail_events.csv#1710]"
+        "a reçu C035 à 09:17 le 2026-11-26 [mail_events.csv#1229]",
+        "a ouvert C035 à 11:37 le 2026-11-26 [mail_events.csv#1710]"
       ]
     },
     {
@@ -3426,8 +3426,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C014-01 at 09:21 on 2026-11-26 [mail_events.csv#1264]",
-        "opened C014-01 at 09:40 on 2026-11-26 [mail_events.csv#1377]"
+        "a reçu C014-01 à 09:21 le 2026-11-26 [mail_events.csv#1264]",
+        "a ouvert C014-01 à 09:40 le 2026-11-26 [mail_events.csv#1377]"
       ]
     },
     {
@@ -3437,8 +3437,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C020 at 09:25 on 2026-11-26 [mail_events.csv#1309]",
-        "opened C020 at 09:30 on 2026-11-26 [mail_events.csv#1346]"
+        "a reçu C020 à 09:25 le 2026-11-26 [mail_events.csv#1309]",
+        "a ouvert C020 à 09:30 le 2026-11-26 [mail_events.csv#1346]"
       ]
     },
     {
@@ -3448,7 +3448,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C072-01 at 10:06 on 2026-11-26 [mail_events.csv#1476]"
+        "a reçu C072-01 à 10:06 le 2026-11-26 [mail_events.csv#1476]"
       ]
     },
     {
@@ -3458,7 +3458,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C047 at 09:27 on 2026-11-26 [mail_events.csv#1324]"
+        "a reçu C047 à 09:27 le 2026-11-26 [mail_events.csv#1324]"
       ]
     },
     {
@@ -3468,8 +3468,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C033 at 09:15 on 2026-11-26 [mail_events.csv#1219]",
-        "opened C033 at 10:42 on 2026-11-26 [mail_events.csv#1617]"
+        "a reçu C033 à 09:15 le 2026-11-26 [mail_events.csv#1219]",
+        "a ouvert C033 à 10:42 le 2026-11-26 [mail_events.csv#1617]"
       ]
     },
     {
@@ -3479,9 +3479,9 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C099-01 at 10:09 on 2026-11-26 [mail_events.csv#1498]",
-        "opened C099-01 at 12:34 on 2026-11-26 [mail_events.csv#1805]",
-        "reported C099-01 at 12:41 on 2026-11-26 [mail_events.csv#1811]"
+        "a reçu C099-01 à 10:09 le 2026-11-26 [mail_events.csv#1498]",
+        "a ouvert C099-01 à 12:34 le 2026-11-26 [mail_events.csv#1805]",
+        "a signalé C099-01 à 12:41 le 2026-11-26 [mail_events.csv#1811]"
       ]
     },
     {
@@ -3491,8 +3491,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C087 at 09:20 on 2026-11-26 [mail_events.csv#1262]",
-        "opened C087 at 11:07 on 2026-11-26 [mail_events.csv#1673]"
+        "a reçu C087 à 09:20 le 2026-11-26 [mail_events.csv#1262]",
+        "a ouvert C087 à 11:07 le 2026-11-26 [mail_events.csv#1673]"
       ]
     },
     {
@@ -3502,7 +3502,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C066 at 09:22 on 2026-11-26 [mail_events.csv#1286]"
+        "a reçu C066 à 09:22 le 2026-11-26 [mail_events.csv#1286]"
       ]
     },
     {
@@ -3512,7 +3512,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C023 at 09:27 on 2026-11-26 [mail_events.csv#1323]"
+        "a reçu C023 à 09:27 le 2026-11-26 [mail_events.csv#1323]"
       ]
     },
     {
@@ -3522,8 +3522,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C086-01 at 10:41 on 2026-11-26 [mail_events.csv#1609]",
-        "opened C086-01 at 12:38 on 2026-11-26 [mail_events.csv#1808]"
+        "a reçu C086-01 à 10:41 le 2026-11-26 [mail_events.csv#1609]",
+        "a ouvert C086-01 à 12:38 le 2026-11-26 [mail_events.csv#1808]"
       ]
     },
     {
@@ -3533,7 +3533,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C082-01 at 09:45 on 2026-11-26 [mail_events.csv#1402]"
+        "a reçu C082-01 à 09:45 le 2026-11-26 [mail_events.csv#1402]"
       ]
     },
     {
@@ -3543,7 +3543,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C088 at 09:21 on 2026-11-26 [mail_events.csv#1265]"
+        "a reçu C088 à 09:21 le 2026-11-26 [mail_events.csv#1265]"
       ]
     },
     {
@@ -3553,7 +3553,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C061-01 at 09:21 on 2026-11-26 [mail_events.csv#1266]"
+        "a reçu C061-01 à 09:21 le 2026-11-26 [mail_events.csv#1266]"
       ]
     },
     {
@@ -3563,7 +3563,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C012-01 at 09:21 on 2026-11-26 [mail_events.csv#1273]"
+        "a reçu C012-01 à 09:21 le 2026-11-26 [mail_events.csv#1273]"
       ]
     },
     {
@@ -3573,8 +3573,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C046-02 at 10:05 on 2026-11-26 [mail_events.csv#1474]",
-        "opened C046-02 at 10:48 on 2026-11-26 [mail_events.csv#1627]"
+        "a reçu C046-02 à 10:05 le 2026-11-26 [mail_events.csv#1474]",
+        "a ouvert C046-02 à 10:48 le 2026-11-26 [mail_events.csv#1627]"
       ]
     },
     {
@@ -3584,8 +3584,8 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C028 at 09:13 on 2026-11-26 [mail_events.csv#1194]",
-        "opened C028 at 09:16 on 2026-11-26 [mail_events.csv#1226]"
+        "a reçu C028 à 09:13 le 2026-11-26 [mail_events.csv#1194]",
+        "a ouvert C028 à 09:16 le 2026-11-26 [mail_events.csv#1226]"
       ]
     },
     {
@@ -3595,7 +3595,7 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C009 at 09:16 on 2026-11-26 [mail_events.csv#1227]"
+        "a reçu C009 à 09:16 le 2026-11-26 [mail_events.csv#1227]"
       ]
     },
     {
@@ -3605,104 +3605,104 @@
       "status": "received",
       "risk": "low",
       "evidence": [
-        "received C033-02 at 09:31 on 2026-11-26 [mail_events.csv#1349]"
+        "a reçu C033-02 à 09:31 le 2026-11-26 [mail_events.csv#1349]"
       ]
     }
   ],
   "timeline": [
     {
       "time": "2026-11-26T09:12:00",
-      "event": "First campaign email delivered (C001 to U166)",
+      "event": "Premier e-mail de la campagne livré (C001 à U166)",
       "evidence": "C001 [mail_events.csv#1184]"
     },
     {
       "time": "2026-11-26T09:33:16",
-      "event": "First click on the fake link (U096)",
+      "event": "Premier clic sur le faux lien (U096)",
       "evidence": "C026 [mail_events.csv#1357]"
     },
     {
       "time": "2026-11-26T09:58:16",
-      "event": "U192 gave their password on the fake site (patient zero)",
+      "event": "U192 a saisi son mot de passe sur le faux site (patient zéro)",
       "evidence": "[proxy.csv#1633]"
     },
     {
       "time": "2026-11-26T10:07:40",
-      "event": "U208 reports the email to IT (6 reports in total)",
+      "event": "U208 signale l'e-mail à l'informatique (6 signalements au total)",
       "evidence": "C071 [mail_events.csv#1489]"
     },
     {
       "time": "2026-11-26T10:33:52",
-      "event": "U191 gave their password on the fake site",
+      "event": "U191 a saisi son mot de passe sur le faux site",
       "evidence": "[proxy.csv#1665]"
     },
     {
       "time": "2026-11-26T10:41:50",
-      "event": "U186 gave their password on the fake site",
+      "event": "U186 a saisi son mot de passe sur le faux site",
       "evidence": "[proxy.csv#1675]"
     },
     {
       "time": "2026-11-26T10:41:58",
-      "event": "Last of 300 campaign emails delivered",
+      "event": "Dernier des 300 e-mails de la campagne livré",
       "evidence": "C024-01 [mail_events.csv#1611]"
     },
     {
       "time": "2026-11-26T10:45:35",
-      "event": "U264 gave their password on the fake site",
+      "event": "U264 a saisi son mot de passe sur le faux site",
       "evidence": "[proxy.csv#1683]"
     },
     {
       "time": "2026-11-26T10:49:02",
-      "event": "U130 gave their password on the fake site",
+      "event": "U130 a saisi son mot de passe sur le faux site",
       "evidence": "[proxy.csv#1688]"
     },
     {
       "time": "2026-11-26T10:50:22",
-      "event": "U052 gave their password on the fake site",
+      "event": "U052 a saisi son mot de passe sur le faux site",
       "evidence": "[proxy.csv#1690]"
     },
     {
       "time": "2026-11-26T12:04:13",
-      "event": "U024 gave their password on the fake site",
+      "event": "U024 a saisi son mot de passe sur le faux site",
       "evidence": "[proxy.csv#1757]"
     },
     {
       "time": "2026-11-27T02:09:29",
-      "event": "Failed login to U024 from Sfax on LAPTOP-7Q2K9X (outside shift (02:09), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt)",
+      "event": "Connexion échouée au compte U024 depuis Sfax sur LAPTOP-7Q2K9X (hors horaire de travail (02:09), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X, tentative échouée)",
       "evidence": "[auth.csv#3182]"
     },
     {
       "time": "2026-11-27T02:10:00",
-      "event": "Successful login to U024 from Sfax on LAPTOP-7Q2K9X (outside shift (02:10), new city Sfax, new device LAPTOP-7Q2K9X)",
+      "event": "Connexion réussie au compte U024 depuis Sfax sur LAPTOP-7Q2K9X (hors horaire de travail (02:10), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X)",
       "evidence": "[auth.csv#3183]"
     },
     {
       "time": "2026-11-27T02:11:47",
-      "event": "U024 account starts opening patient files (11 patients)",
+      "event": "Le compte U024 commence à ouvrir des dossiers patients (11 patients)",
       "evidence": "[ehr_access.csv#3606]"
     },
     {
       "time": "2026-11-27T02:12:03",
-      "event": "U024 account exports patient files (3 exports)",
+      "event": "Le compte U024 exporte des dossiers patients (3 exports)",
       "evidence": "[ehr_access.csv#3607]"
     },
     {
       "time": "2026-11-27T02:30:50",
-      "event": "Failed login to U186 from Sfax on LAPTOP-7Q2K9X (outside shift (02:30), new city Sfax, new device LAPTOP-7Q2K9X, failed attempt)",
+      "event": "Connexion échouée au compte U186 depuis Sfax sur LAPTOP-7Q2K9X (hors horaire de travail (02:30), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X, tentative échouée)",
       "evidence": "[auth.csv#3186]"
     },
     {
       "time": "2026-11-27T02:31:13",
-      "event": "Successful login to U186 from Sfax on LAPTOP-7Q2K9X (outside shift (02:31), new city Sfax, new device LAPTOP-7Q2K9X)",
+      "event": "Connexion réussie au compte U186 depuis Sfax sur LAPTOP-7Q2K9X (hors horaire de travail (02:31), nouvelle ville Sfax, nouvel appareil LAPTOP-7Q2K9X)",
       "evidence": "[auth.csv#3188]"
     },
     {
       "time": "2026-11-27T02:32:35",
-      "event": "U186 account starts opening patient files (16 patients)",
+      "event": "Le compte U186 commence à ouvrir des dossiers patients (16 patients)",
       "evidence": "[ehr_access.csv#3630]"
     },
     {
       "time": "2026-11-27T02:32:47",
-      "event": "U186 account exports patient files (4 exports)",
+      "event": "Le compte U186 exporte des dossiers patients (4 exports)",
       "evidence": "[ehr_access.csv#3631]"
     }
   ],
@@ -3874,56 +3874,56 @@
     {
       "id": "A1",
       "priority": 1,
-      "title": "Disable accounts U024, U186 and revoke all their active sessions",
-      "why": "Logged in at night from Sfax on an unknown device after giving their password to the fake site [auth.csv#3182, auth.csv#3183, auth.csv#3186, auth.csv#3188]"
+      "title": "Désactiver les comptes U024, U186 et révoquer toutes leurs sessions actives",
+      "why": "Connexions de nuit depuis Sfax sur un appareil inconnu, après saisie du mot de passe sur le faux site [auth.csv#3182, auth.csv#3183, auth.csv#3186, auth.csv#3188]"
     },
     {
       "id": "A2",
       "priority": 2,
-      "title": "Block attacker IP 198.51.100.23 at the firewall and VPN",
-      "why": "Source of the abusive logins [auth.csv#3182, auth.csv#3183]"
+      "title": "Bloquer l'adresse IP de l'attaquant 198.51.100.23 sur le pare-feu et le VPN",
+      "why": "Origine des connexions frauduleuses [auth.csv#3182, auth.csv#3183]"
     },
     {
       "id": "A3",
       "priority": 3,
-      "title": "Reset the passwords of the 7 users who submitted credentials and enforce MFA for them",
-      "why": "Credentials were typed into the fake CNAM page [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]"
+      "title": "Réinitialiser les mots de passe des 7 utilisateurs qui les ont saisis et leur imposer la MFA",
+      "why": "Identifiants saisis sur la fausse page CNAM [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]"
     },
     {
       "id": "A4",
       "priority": 4,
-      "title": "Purge the 300 campaign emails from every mailbox",
-      "why": "Same campaign as the reported email, delivered 09:12-10:41 [C071, mail_events.csv#1184]"
+      "title": "Supprimer les 300 e-mails de la campagne de toutes les boîtes de réception",
+      "why": "Même campagne que l'e-mail signalé, envoyée entre 09:12 et 10:41 [C071, mail_events.csv#1184]"
     },
     {
       "id": "A5",
       "priority": 5,
-      "title": "Block cnam-tn.example at the web proxy and DNS",
-      "why": "Phishing landing page used by the campaign [proxy.csv#1633]"
+      "title": "Bloquer cnam-tn.example sur le proxy web et le DNS",
+      "why": "Page de phishing utilisée par la campagne [proxy.csv#1633]"
     },
     {
       "id": "A6",
       "priority": 6,
-      "title": "Preserve EHR and login logs and review the 27 patient files opened by the abused accounts",
-      "why": "Evidence for the investigation and for notification [ehr_access.csv#3606, ehr_access.csv#3665]"
+      "title": "Conserver les journaux du DPI et des connexions, et examiner les 27 dossiers patients ouverts par les comptes compromis",
+      "why": "Preuves pour l'enquête et pour la notification [ehr_access.csv#3606, ehr_access.csv#3665]"
     },
     {
       "id": "A7",
       "priority": 7,
-      "title": "Prepare the notification to the INPDP and to the affected patients (Director + DPO decision)",
-      "why": "Health data of 27 patients was accessed without authorisation [ehr_access.csv#3606, ehr_access.csv#3665]"
+      "title": "Préparer la notification à l'INPDP et aux patients concernés (décision de la Direction et du DPO)",
+      "why": "Les données de santé de 27 patients ont été consultées sans autorisation [ehr_access.csv#3606, ehr_access.csv#3665]"
     },
     {
       "id": "A8",
       "priority": 8,
-      "title": "Contact the 40 users who clicked; warn all staff about fake CNAM emails",
-      "why": "Clicks recorded on the campaign link [mail_events.csv#1573, C071]"
+      "title": "Contacter les 40 utilisateurs qui ont cliqué et prévenir tout le personnel des faux e-mails CNAM",
+      "why": "Clics enregistrés sur le lien de la campagne [mail_events.csv#1573, C071]"
     }
   ],
   "reports": {
-    "director": "On 2026-11-26 between 09:12 and 10:41, 300 differently worded fake CNAM emails were delivered [C071, C062, C075]. 40 staff clicked the link and 7 typed their passwords on the fake site [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. Two staff accounts, U024 and U186, were abused by an attacker from Sfax (IP 198.51.100.23) [auth.csv#3183, auth.csv#3188]. The abused accounts opened 27 patient files, including 15 highly sensitive ones, and exported 7 [ehr_access.csv#3606, ehr_access.csv#3665].",
-    "staff": "A phishing campaign with 300 differently worded fake CNAM emails was sent on 2026-11-26 between 09:12 and 10:41 [C071, C062, C075]. 40 staff clicked the link and 7 typed their password on the fake site cnam-tn.example [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. U208 reported the email to IT (6 reports in total) at 10:07 [C071, mail_events.csv#1489]. The CNAM never asks for the clinic password by email; use the Report button for suspicious emails [C071].",
-    "patients": "On the night of November 26, 2026, between 09:12 and 10:41, an outsider used a stolen staff account to open 27 patient files, including 15 highly sensitive ones [ehr_access.csv#3606, ehr_access.csv#3665]. The password was stolen through 300 differently worded fake CNAM emails [C071, C062, C075]. The clinic advises you to inform IT if you clicked the link or typed your password; the CNAM never asks for the clinic password by email [C071].",
-    "agency": "300 differently worded fake CNAM emails were delivered on 2026-11-26 between 09:12 and 10:41 [C071, C062, C075]. 40 staff clicked the link and 7 typed their password on the fake site [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. 2 staff accounts were abused by an attacker: U024, U186 [auth.csv#3183, auth.csv#3188]. The abused accounts opened 27 patient files (15 highly sensitive) and exported 7 [ehr_access.csv#3606, ehr_access.csv#3665]. Proposed action 1: Disable accounts U024, U186 and revoke all their active sessions [auth.csv#3182, auth.csv#3183, auth.csv#3186, auth.csv#3188]."
+    "director": "300 faux e-mails CNAM ont été envoyés le 2026-11-26 entre 09:12 et 10:41 [C071, C062, C075]. 40 membres du personnel ont cliqué sur le lien, et 7 ont saisi leur mot de passe sur le faux site [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. Deux comptes du personnel, U024 et U186, ont été compromis [auth.csv#3183, auth.csv#3188]. Ces comptes ont ouvert 27 dossiers patients, dont 15 très sensibles, et en ont exporté 7 [ehr_access.csv#3606, ehr_access.csv#3665].",
+    "staff": "Un faux e-mail CNAM a été envoyé avec des objets comme « Mot de passe expiré » [C071], « Salam, mouch normal » [C062], et « Prise en charge hors Tunisie » [C075]. Quarante membres du personnel ont cliqué sur le lien et sept ont saisi leur mot de passe sur le faux site [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. Si vous avez cliqué ou saisi votre mot de passe, prévenez l'informatique immédiatement [C071]. Continuez à signaler les e-mails suspects [C071].",
+    "patients": "Le 2026-11-27, entre 02:10 et 02:56, une personne extérieure a utilisé les comptes U024 et U186, volés par un faux e-mail CNAM, pour accéder à 27 dossiers patients [ehr_access.csv#3606, ehr_access.csv#3665]. 27 dossiers ont été ouverts, dont 15 très sensibles [ehr_access.csv#3606, ehr_access.csv#3665]. La clinique recommande aux employés de signaler tout e-mail suspect et de ne jamais fournir leur mot de passe par e-mail [C071].",
+    "agency": "300 faux e-mails CNAM ont été livrés le 2026-11-26 entre 09:12 et 10:41 [C071, C062, C075]. 40 membres du personnel ont cliqué sur le lien et 7 ont saisi leur mot de passe sur le faux site [proxy.csv#1633, proxy.csv#1665, proxy.csv#1675]. Les comptes U024 et U186 ont été compromis par un attaquant [auth.csv#3183, auth.csv#3188]. Ces comptes ont ouvert 27 dossiers patients (dont 15 très sensibles) et en ont exporté 7 [ehr_access.csv#3606, ehr_access.csv#3665]."
   }
 }

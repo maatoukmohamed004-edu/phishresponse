@@ -132,7 +132,7 @@ def commander(reported: str, llm: LLM | None) -> dict:
         users = exposure.user_status(ids)
         s = exposure.summary(users)
         pw = [{"user_id": u["user_id"], "name": u["name"], "role": u["role"],
-               "cite": f"[{response._first_ref([x for x in u['evidence'] if 'submitted' in x], 'proxy.csv')}]"}
+               "cite": f"[{response._first_ref([x for x in u['evidence'] if 'mot de passe' in x], 'proxy.csv')}]"}
               for u in users if u["status"] == "password"]
         return users, {"counts": s, "password_users": pw, "cite_campaign": f"[{args.get('campaign_email_id')}]"}
 
@@ -216,18 +216,20 @@ def commander(reported: str, llm: LLM | None) -> dict:
 
 
 AUDIENCE = {
-    "director": ("the hospital director. Exactly 5 sentences: what happened and when; how many staff clicked and gave "
-                 "passwords; which accounts were abused and from where; how many patient files were opened and exported; "
-                 "the first proposed actions (not executed yet)."),
-    "staff": ("all hospital staff, simple words. Exactly 4 sentences: a fake CNAM email was sent, with example subjects; "
-              "how many colleagues clicked; what to do if you clicked or typed your password (tell IT); a colleague "
-              "reported it, keep reporting suspicious emails."),
-    "patients": ("an affected patient, calm and plain. Exactly 4 sentences: on which night an outsider used a stolen staff "
-                 "account to open patient files; their file was among them (say how many files); how the password was "
-                 "stolen (fake CNAM email); what the clinic proposes now."),
-    "agency": ("the INPDP (national data protection authority), factual breach notification. Exactly 5 sentences: dates "
-               "and size of the campaign; credentials captured; accounts abused, from where and when; patient records "
-               "viewed and exported with sensitivity; containment measures proposed."),
+    "director": ("le directeur de la clinique. Exactement 5 phrases : ce qui s'est passé et quand ; combien de membres du "
+                 "personnel ont cliqué et donné leur mot de passe ; quels comptes ont été compromis et depuis où ; combien "
+                 "de dossiers patients ont été ouverts et exportés ; les premières actions proposées (pas encore exécutées)."),
+    "staff": ("tout le personnel, en mots simples. Exactement 4 phrases : un faux e-mail CNAM a été envoyé, avec des "
+              "exemples d'objets ; combien de collègues ont cliqué ; que faire si vous avez cliqué ou saisi votre mot de "
+              "passe (prévenir l'informatique) ; un collègue l'a signalé, continuez à signaler les e-mails suspects."),
+    "patients": ("un patient concerné, sur un ton calme et simple. Exactement 4 phrases : quelle nuit (date et heure "
+                 "de l'accès frauduleux aux dossiers, PAS l'heure d'envoi des e-mails) une personne extérieure a utilisé un "
+                 "compte du personnel volé pour ouvrir des dossiers patients ; son dossier en fait "
+                 "partie (dire combien de dossiers) ; comment le mot de passe a été volé (faux e-mail CNAM) ; ce que la "
+                 "clinique propose maintenant."),
+    "agency": ("l'INPDP (Instance nationale de protection des données personnelles), notification factuelle de violation. "
+               "Exactement 5 phrases : dates et taille de la campagne ; identifiants capturés ; comptes compromis, depuis où "
+               "et quand ; dossiers patients consultés et exportés avec leur sensibilité ; mesures de confinement proposées."),
 }
 
 
@@ -237,32 +239,40 @@ def fact_sheet(state) -> list[str]:
     ehr = response._ehr_refs(state)
     pw = response._pw_refs(state)
     facts = [
-        f"{c['size']} differently worded fake CNAM emails were delivered on {c['first_seen'][:10]} between "
-        f"{c['first_seen'][11:16]} and {c['last_seen'][11:16]} [{', '.join(e['email_id'] for e in c['examples'])}]",
-        f"Example subjects: " + "; ".join(f"\"{e['subject']}\" [{e['email_id']}]" for e in c["examples"]),
-        f"The fake site was {', '.join(sorted(state['campaign_domains']))} [{pw[0] if pw else state['reported_email_id']}]",
-        f"{s['clicked']} staff clicked the link and {s['password']} typed their password on the fake site [{', '.join(pw[:3])}]",
+        f"{c['size']} faux e-mails CNAM, tous rédigés différemment, ont été livrés le {c['first_seen'][:10]} entre "
+        f"{c['first_seen'][11:16]} et {c['last_seen'][11:16]} [{', '.join(e['email_id'] for e in c['examples'])}]",
+        f"Exemples d'objets : " + " ; ".join(f"« {e['subject']} » [{e['email_id']}]" for e in c["examples"]),
+        f"Le faux site était {', '.join(sorted(state['campaign_domains']))} [{pw[0] if pw else state['reported_email_id']}]",
+        f"{s['clicked']} membres du personnel ont cliqué sur le lien et {s['password']} ont saisi leur mot de passe sur le "
+        f"faux site [{', '.join(pw[:3])}]",
     ]
-    rep = next((e for e in state["timeline"] if "reports the email" in e["event"]), None)
+    rep = response._event(state, "first_report")
     if rep:
-        facts.append(f"{rep['event']} at {rep['time'][11:16]} [{state['reported_email_id']}, "
+        facts.append(f"{rep['event']} à {rep['time'][11:16]} [{state['reported_email_id']}, "
                      f"{', '.join(extract_refs(rep['evidence']))}]")
     if ab:
-        facts.append(f"{len(ab)} staff accounts were abused by an attacker: {', '.join(sorted(ab))} "
+        facts.append(f"{len(ab)} comptes du personnel ont été compromis par un attaquant : {', '.join(sorted(ab))} "
                      f"[{', '.join('auth.csv#' + str(i['logins'][-1]) for i in ab.values())}]")
     for u, i in ab.items():
-        facts.append(f"Account {u} was logged into at {i['first_login'][11:16]} on {i['first_login'][:10]} from "
-                     f"{i['city']} (IP {i['ip']}, unknown device), outside the user's shift [auth.csv#{i['logins'][-1]}]")
+        facts.append(f"Le compte {u} a été utilisé à {i['first_login'][11:16]} le {i['first_login'][:10]} depuis "
+                     f"{i['city']} (IP {i['ip']}, appareil inconnu), en dehors des horaires de l'utilisateur "
+                     f"[auth.csv#{i['logins'][-1]}]")
     if pts:
         n = len({p['patient_id'] for p in pts})
         nh = len({p['patient_id'] for p in pts if p['sensitivity'] == 'high'})
         ne = len({p['patient_id'] for p in pts if 'export' in p['actions']})
-        facts.append(f"The abused accounts opened {n} patient files ({nh} highly sensitive) and exported {ne} [{', '.join(ehr)}]")
-    facts.append(f"Advice for staff: anyone who clicked the link or typed their password must tell IT today; the CNAM "
-                 f"never asks for the clinic password by email; use the Report button for suspicious emails "
-                 f"[{state['reported_email_id']}]")
+        facts.append(f"Les comptes compromis ont ouvert {n} dossiers patients (dont {nh} très sensibles) et en ont exporté "
+                     f"{ne} [{', '.join(ehr)}]")
+        rows = sorted((p['time'], r) for p in pts for r in p['rows'])
+        first_login = min(i['first_login'] for i in ab.values())
+        facts.append(f"L'accès frauduleux aux dossiers patients a eu lieu dans la nuit du {first_login[:10]}, entre "
+                     f"{first_login[11:16]} et {rows[-1][0][11:16]} ; c'est la date et l'heure à donner aux patients "
+                     f"[auth.csv#{min(r for i in ab.values() for r in i['logins'])}, {', '.join(ehr)}]")
+    facts.append(f"Conseil pour le personnel : toute personne qui a cliqué sur le lien ou saisi son mot de passe doit "
+                 f"prévenir l'informatique aujourd'hui ; la CNAM ne demande jamais le mot de passe de la clinique par "
+                 f"e-mail ; utilisez le bouton Signaler pour les e-mails suspects [{state['reported_email_id']}]")
     for a in state["actions"][:6]:
-        facts.append(f"Proposed (not executed) action {a['priority']}: {a['title']} {a['why'][a['why'].find('['):]}")
+        facts.append(f"Action proposée (non exécutée) {a['priority']} : {a['title']} {a['why'][a['why'].find('['):]}")
     return facts
 
 
@@ -277,10 +287,13 @@ def communicator(llm: LLM | None, state: dict) -> dict:
             out[key] = templates[key]
             trace("Communicator", None, {"report": key}, "template report (LLM disabled)", True, t0)
             continue
+        text = ""
         try:
-            prompt = (f"Write a short report for {audience}\nUse ONLY these facts:\n- " + "\n- ".join(facts) +
-                      "\n\nRules: English, plain text, no title, no bullet points. End EVERY sentence with the citation "
-                      "in square brackets copied exactly from the fact it uses. Never invent numbers, names or citations.")
+            prompt = (f"Rédige un court rapport pour {audience}\nUtilise UNIQUEMENT ces faits :\n- " + "\n- ".join(facts) +
+                      "\n\nRègles : écris en français, texte simple, sans titre, sans liste à puces. Sépare les phrases par un "
+                      "point, jamais par un point-virgule. Termine CHAQUE phrase "
+                      "par la citation entre crochets copiée exactement depuis le fait utilisé, par exemple [C071] ou "
+                      "[auth.csv#3183]. N'invente jamais de chiffres, de noms ni de citations.")
             text = (llm.chat([{"role": "system", "content": SYSTEM.format(agent="Communicator")},
                               {"role": "user", "content": prompt}], num_predict=450).content or "").strip()
             kept, rejected = response.check_citations(text, known, source="\n".join(facts))
@@ -294,7 +307,7 @@ def communicator(llm: LLM | None, state: dict) -> dict:
         except Exception as e:
             out[key] = templates[key]
             trace("Communicator", None, {"report": key}, f"template {key} report used", True, t0,
-                  reason=f"{type(e).__name__}: {e}")
+                  reason=f"{type(e).__name__}: {e}", raw_llm_text=text)
     return out
 
 

@@ -20,6 +20,11 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 - Timeline `evidence` is a short string that contains refs (sometimes bare, sometimes in brackets).
   Use `extract_refs` or show it as it is.
 
+## Language
+User-facing text is **French**: actions (`title`, `why`), the 4 reports, timeline `event`, users `evidence`.
+Ids, citations, numbers, enums (`status`, `risk`, `sensitivity`) and JSON keys are unchanged. Agent narrations in
+`agent_trace.jsonl` (`summary`) are still English.
+
 ## Field notes
 - `actions[].priority` is an int: 1 = do first. `actions[].id` looks like `"A1"`.
 - Times are ISO strings without a timezone (`2026-11-25T02:07:33`), in local hospital time.
@@ -32,7 +37,8 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 ## agent_trace.jsonl (one JSON object per line)
 `{"ts", "agent", "tool", "args", "summary", "fallback", "duration_s"}`, plus optionally
 `"rejected_sentences": [str]` (sentences the citation gate threw out: worth showing, it proves the gate works)
-and `"reason": str` (why a fallback happened).
+and `"reason": str` (why a fallback happened), and `"raw_llm_text": str` (the LLM report that was replaced by
+the template).
 `summary` is the agent's own narration (cited) or, on fallback, a plain summary.
 `agent` is one of Commander, Hunter, Exposure, Forensics, Containment, Communicator.
 `fallback: true` means the LLM agent failed and the plain Python function was used instead,
