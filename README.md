@@ -7,6 +7,16 @@ PhishResponse lets **one IT person** go from "a colleague reported this email" t
 exposed, what the attacker did, which patients are affected, what to do first, and four ready-to-send reports.
 Everything runs locally (Ollama + CPU models). All data is synthetic, and all links end in `.example`.
 
+## Requirements
+- Python 3.12
+- [uv](https://docs.astral.sh/uv/), then `uv sync` (exact versions in `uv.lock`),
+  or without uv: `pip install -r requirements.txt` (installs the CPU build of torch)
+- [Ollama](https://ollama.com), then `ollama pull qwen2.5:7b`
+  (without Ollama, `demo.py --fast` still runs the full pipeline without the LLM)
+- The first run downloads the embedding model `paraphrase-multilingual-MiniLM-L12-v2` from Hugging Face (~470 MB),
+  so it needs internet once
+- Tested on: CachyOS Linux, RTX 3050 6 GB (Ollama on GPU), embeddings on CPU
+
 ## Quick start (demo)
 ```
 uv sync
