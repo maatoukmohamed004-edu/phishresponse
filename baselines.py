@@ -140,8 +140,99 @@ def run_search():
     print("reported subject:", res["reported_subject"], "| first sentence:", res["reported_first_sentence"])
 
 
+# ---------------------------------------------------------------- 3. TF-IDF + LogisticRegression (text-only)
+DARIJA = {"mta3", "mte3", "mta3ek", "mte3ek", "tawwa", "taw", "barcha", "lezmek", "lazem", "famma", "thama", "3al",
+          "chnowa", "ya3tik", "nchallah", "salem", "salam", "wesel", "hne", "hné", "ma3loum", "tkhalles", "mouch",
+          "ab3athli", "ena", "ana", "w", "ma", "najemch", "khouya", "lyoum", "el", "yarja3", "ba3d"}
+
+
+def is_arabic_or_darija(e: dict) -> bool:
+    """Arabic script, or Tunisian darija in Latin letters (arabizi digits 3/7/9 inside words, or darija words).
+    Decided from the text only, never from the label."""
+    t = f"{e.get('subject', '')} {e.get('body', '')}"
+    if len(re.findall(r"[\u0600-\u06FF]", t)) >= 3:
+        return True
+    words = re.findall(r"[a-zà-ÿ0-9'-]+", t.lower())
+    arabizi = sum(bool(re.search(r"[a-z][379]|[379][a-z]", w)) for w in words)
+    darija = sum(w.strip("'-") in DARIJA for w in words) - sum(w in {"w", "ma", "el", "ana", "ena"} for w in words) // 2
+    return arabizi >= 2 or darija >= 3
+
+
+def run_tfidf():
+    import numpy as np
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.metrics import f1_score
+    from sklearn.model_selection import StratifiedGroupKFold
+    from sklearn.pipeline import make_pipeline
+    import hunter
+    from common import SEED
+    res = _lock_exam("tfidf")
+    emails = [e for e in hunter.mailbox()[0] if e.get("split") == "train"]
+    X = [hunter.text_of(e, "text_only") for e in emails]  # same text-only input as our ablation: URLs/domains removed
+    y = np.array([e["label"] == "phish" for e in emails], dtype=int)
+    g = np.array([e.get("seed_id") or e["email_id"] for e in emails])
+    configs = [(an, ng, C) for an, ng in (("word", (1, 2)), ("char_wb", (2, 5))) for C in (0.5, 2, 8)]
+
+    def make(an, ng, C):
+        return make_pipeline(TfidfVectorizer(analyzer=an, ngram_range=ng, sublinear_tf=True, min_df=2),
+                             LogisticRegression(C=C, class_weight="balanced", max_iter=3000, random_state=SEED))
+
+    def oof(cfg):
+        o = np.zeros(len(y))
+        for tr, va in StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=SEED).split(X, y, g):
+            m = make(*cfg).fit([X[i] for i in tr], y[tr])
+            o[va] = m.predict_proba([X[i] for i in va])[:, 1]
+        return o
+
+    grid = np.round(np.arange(0.2, 0.91, 0.05), 2)
+    tuning = []
+    for cfg in configs:  # tuned on TRAIN only (grouped out-of-fold), like our model
+        o = oof(cfg)
+        f1s = [f1_score(y, o >= t) for t in grid]
+        best = max(f1s)
+        thr = float(min((t for t, f in zip(grid, f1s) if f >= best - 1e-9), key=lambda t: abs(t - 0.5)))
+        p = o >= thr
+        tuning.append({"analyzer": cfg[0], "ngram": list(cfg[1]), "C": cfg[2], "threshold": thr, "oof_f1": round(best, 4),
+                       "oof": confusion(["phish" if v else "legit" for v in y], ["phish" if v else "legit" for v in p])})
+        print(f"  train OOF {cfg}: F1 {best:.4f} at threshold {thr}")
+    best_cfg = max(tuning, key=lambda r: r["oof_f1"])
+    res["tuning_on_train"] = tuning
+    res["chosen"] = {k: best_cfg[k] for k in ("analyzer", "ngram", "C", "threshold", "oof_f1")}
+    model = make(best_cfg["analyzer"], tuple(best_cfg["ngram"]), best_cfg["C"]).fit(X, y)
+
+    exam = load_jsonl(EXAM)  # scored ONCE (lock above)
+    sc = model.predict_proba([hunter.text_of(e, "text_only") for e in exam])[:, 1]
+    pred = ["phish" if v >= best_cfg["threshold"] else "legit" for v in sc]
+    labels = [e["label"] for e in exam]
+    res["exam"] = confusion(labels, pred)
+    res["exam_errors"] = [{"email_id": e["email_id"], "label": e["label"], "subject": e["subject"], "score": round(float(v), 4)}
+                          for e, p_, v in zip(exam, pred, sc) if p_ != e["label"]]
+    ours_full, ours_txt = our_exam(), our_exam(PREDICTIONS.with_name("test_predictions_textonly.csv"))
+    res["exam_ours_full_model"] = confusion(labels, [ours_full[e["email_id"]] for e in exam])
+    res["exam_ours_text_only"] = confusion(labels, [ours_txt[e["email_id"]] for e in exam])
+    sub = [i for i, e in enumerate(exam) if is_arabic_or_darija(e)]
+    res["arabic_darija_subset"] = {
+        "rule": "Arabic script (>=3 chars), or >=2 arabizi words (digits 3/7/9 inside words), or >=3 darija words; text only",
+        "email_ids": [exam[i]["email_id"] for i in sub],
+        "tfidf": confusion([labels[i] for i in sub], [pred[i] for i in sub]),
+        "ours_full_model": confusion([labels[i] for i in sub], [ours_full[exam[i]["email_id"]] for i in sub]),
+        "ours_text_only": confusion([labels[i] for i in sub], [ours_txt[exam[i]["email_id"]] for i in sub]),
+    }
+    save_json(OUT / "tfidf.json", res)
+    for k in ("exam", "exam_ours_text_only", "exam_ours_full_model"):
+        e = res[k]
+        print(f"{k:22s} recall {e['recall']}, precision {e['precision']}, FPR {e['false_positive_rate']}, accuracy {e['accuracy']}")
+    a = res["arabic_darija_subset"]
+    print(f"Arabic/darija subset ({len(sub)} emails: {a['email_ids']}):")
+    for k in ("tfidf", "ours_text_only", "ours_full_model"):
+        e = a[k]
+        print(f"   {k:16s} recall {e['recall']}, FPR {e['false_positive_rate']}, accuracy {e['accuracy']}")
+    print("chosen config:", res["chosen"])
+
+
 if __name__ == "__main__":
-    cmds = {"keyword": run_keyword, "search": run_search}
+    cmds = {"keyword": run_keyword, "search": run_search, "tfidf": run_tfidf}
     if len(sys.argv) != 2 or sys.argv[1] not in cmds:
         sys.exit(f"usage: baselines.py {'|'.join(cmds)}")
     cmds[sys.argv[1]]()

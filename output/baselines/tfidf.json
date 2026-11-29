@@ -1,0 +1,353 @@
+{
+  "tuning_on_train": [
+    {
+      "analyzer": "word",
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 0.5,
+      "threshold": 0.5,
+      "oof_f1": 0.9545,
+      "oof": {
+        "tp": 283,
+        "fp": 10,
+        "fn": 17,
+        "tn": 1040,
+        "recall": "283/300",
+        "precision": "283/293",
+        "false_positive_rate": "10/1050",
+        "accuracy": "1323/1350"
+      }
+    },
+    {
+      "analyzer": "word",
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 2,
+      "threshold": 0.55,
+      "oof_f1": 0.9694,
+      "oof": {
+        "tp": 285,
+        "fp": 3,
+        "fn": 15,
+        "tn": 1047,
+        "recall": "285/300",
+        "precision": "285/288",
+        "false_positive_rate": "3/1050",
+        "accuracy": "1332/1350"
+      }
+    },
+    {
+      "analyzer": "word",
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 8,
+      "threshold": 0.55,
+      "oof_f1": 0.9694,
+      "oof": {
+        "tp": 285,
+        "fp": 3,
+        "fn": 15,
+        "tn": 1047,
+        "recall": "285/300",
+        "precision": "285/288",
+        "false_positive_rate": "3/1050",
+        "accuracy": "1332/1350"
+      }
+    },
+    {
+      "analyzer": "char_wb",
+      "ngram": [
+        2,
+        5
+      ],
+      "C": 0.5,
+      "threshold": 0.55,
+      "oof_f1": 0.9714,
+      "oof": {
+        "tp": 289,
+        "fp": 6,
+        "fn": 11,
+        "tn": 1044,
+        "recall": "289/300",
+        "precision": "289/295",
+        "false_positive_rate": "6/1050",
+        "accuracy": "1333/1350"
+      }
+    },
+    {
+      "analyzer": "char_wb",
+      "ngram": [
+        2,
+        5
+      ],
+      "C": 2,
+      "threshold": 0.55,
+      "oof_f1": 0.9751,
+      "oof": {
+        "tp": 294,
+        "fp": 9,
+        "fn": 6,
+        "tn": 1041,
+        "recall": "294/300",
+        "precision": "294/303",
+        "false_positive_rate": "9/1050",
+        "accuracy": "1335/1350"
+      }
+    },
+    {
+      "analyzer": "char_wb",
+      "ngram": [
+        2,
+        5
+      ],
+      "C": 8,
+      "threshold": 0.55,
+      "oof_f1": 0.9784,
+      "oof": {
+        "tp": 295,
+        "fp": 8,
+        "fn": 5,
+        "tn": 1042,
+        "recall": "295/300",
+        "precision": "295/303",
+        "false_positive_rate": "8/1050",
+        "accuracy": "1337/1350"
+      }
+    }
+  ],
+  "chosen": {
+    "analyzer": "char_wb",
+    "ngram": [
+      2,
+      5
+    ],
+    "C": 8,
+    "threshold": 0.55,
+    "oof_f1": 0.9784
+  },
+  "exam": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 24,
+    "tn": 40,
+    "recall": "16/40",
+    "precision": "16/16",
+    "false_positive_rate": "0/40",
+    "accuracy": "56/80"
+  },
+  "exam_errors": [
+    {
+      "email_id": "T001",
+      "label": "phish",
+      "subject": "Prime exceptionnelle – confirmation avant vendredi",
+      "score": 0.2887
+    },
+    {
+      "email_id": "T003",
+      "label": "phish",
+      "subject": "Livraison impossible – frais à régler",
+      "score": 0.3042
+    },
+    {
+      "email_id": "T004",
+      "label": "phish",
+      "subject": "Demande confidentielle – à traiter immédiatement",
+      "score": 0.3113
+    },
+    {
+      "email_id": "T005",
+      "label": "phish",
+      "subject": "Un document a été partagé avec vous",
+      "score": 0.0797
+    },
+    {
+      "email_id": "T006",
+      "label": "phish",
+      "subject": "Nouvelles coordonnées bancaires",
+      "score": 0.1996
+    },
+    {
+      "email_id": "T008",
+      "label": "phish",
+      "subject": "Formation sécurité : dernière relance",
+      "score": 0.3363
+    },
+    {
+      "email_id": "T011",
+      "label": "phish",
+      "subject": "Besoin de votre aide pendant la réunion",
+      "score": 0.2283
+    },
+    {
+      "email_id": "T013",
+      "label": "phish",
+      "subject": "Document RH à signer",
+      "score": 0.1373
+    },
+    {
+      "email_id": "T017",
+      "label": "phish",
+      "subject": "Invitation déplacée – réunion dans 15 minutes",
+      "score": 0.3018
+    },
+    {
+      "email_id": "T018",
+      "label": "phish",
+      "subject": "Espace partagé presque plein",
+      "score": 0.2067
+    },
+    {
+      "email_id": "T019",
+      "label": "phish",
+      "subject": "Audit qualité – liste à transmettre",
+      "score": 0.1056
+    },
+    {
+      "email_id": "T021",
+      "label": "phish",
+      "subject": "Votre colis est retenu au centre de tri",
+      "score": 0.5459
+    },
+    {
+      "email_id": "T024",
+      "label": "phish",
+      "subject": "Sondage express : 2 minutes",
+      "score": 0.2124
+    },
+    {
+      "email_id": "T026",
+      "label": "phish",
+      "subject": "مبروك، عندك prime إضافية",
+      "score": 0.2935
+    },
+    {
+      "email_id": "T028",
+      "label": "phish",
+      "subject": "كولي متاعك وصل",
+      "score": 0.1815
+    },
+    {
+      "email_id": "T029",
+      "label": "phish",
+      "subject": "مهم وسري",
+      "score": 0.1265
+    },
+    {
+      "email_id": "T030",
+      "label": "phish",
+      "subject": "badge متاعك باش يتقصّ",
+      "score": 0.3844
+    },
+    {
+      "email_id": "T031",
+      "label": "phish",
+      "subject": "Relevé disponible – accès temporaire",
+      "score": 0.5062
+    },
+    {
+      "email_id": "T032",
+      "label": "phish",
+      "subject": "Tableau de garde corrigé",
+      "score": 0.2057
+    },
+    {
+      "email_id": "T034",
+      "label": "phish",
+      "subject": "Pouvez-vous vous occuper d’un achat ?",
+      "score": 0.1108
+    },
+    {
+      "email_id": "T036",
+      "label": "phish",
+      "subject": "Reçu de commande – montant inattendu",
+      "score": 0.5238
+    },
+    {
+      "email_id": "T037",
+      "label": "phish",
+      "subject": "Le fichier « Rapport final » est prêt",
+      "score": 0.1442
+    },
+    {
+      "email_id": "T039",
+      "label": "phish",
+      "subject": "Votre ordinateur redémarrera automatiquement",
+      "score": 0.3131
+    },
+    {
+      "email_id": "T040",
+      "label": "phish",
+      "subject": "Dossier pour le conseil – réponse attendue",
+      "score": 0.14
+    }
+  ],
+  "exam_ours_full_model": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 7,
+    "tn": 40,
+    "recall": "33/40",
+    "precision": "33/33",
+    "false_positive_rate": "0/40",
+    "accuracy": "73/80"
+  },
+  "exam_ours_text_only": {
+    "tp": 20,
+    "fp": 1,
+    "fn": 20,
+    "tn": 39,
+    "recall": "20/40",
+    "precision": "20/21",
+    "false_positive_rate": "1/40",
+    "accuracy": "59/80"
+  },
+  "arabic_darija_subset": {
+    "rule": "Arabic script (>=3 chars), or >=2 arabizi words (digits 3/7/9 inside words), or >=3 darija words; text only",
+    "email_ids": [
+      "T026",
+      "T027",
+      "T028",
+      "T029",
+      "T030",
+      "T060",
+      "T065",
+      "T066"
+    ],
+    "tfidf": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "tn": 3,
+      "recall": "1/5",
+      "precision": "1/1",
+      "false_positive_rate": "0/3",
+      "accuracy": "4/8"
+    },
+    "ours_full_model": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "tn": 3,
+      "recall": "4/5",
+      "precision": "4/4",
+      "false_positive_rate": "0/3",
+      "accuracy": "7/8"
+    },
+    "ours_text_only": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "tn": 3,
+      "recall": "3/5",
+      "precision": "3/3",
+      "false_positive_rate": "0/3",
+      "accuracy": "6/8"
+    }
+  }
+}
