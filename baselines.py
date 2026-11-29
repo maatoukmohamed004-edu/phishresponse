@@ -231,8 +231,38 @@ def run_tfidf():
     print("chosen config:", res["chosen"])
 
 
+# ---------------------------------------------------------------- 4. login rule 00:00-05:00
+def run_logins():
+    import forensics
+    from common import AUTH, GENERATED_DIR, load_json, load_log, load_staff
+    meta = load_json(GENERATED_DIR / "sim_meta.json")
+    a = load_log(AUTH)
+    shift = dict(zip(load_staff().user_id, load_staff()["shift"]))
+    attack = a.ip == meta["attacker_ip"]
+    night = a.dt.dt.hour < 5  # 00:00-04:59
+    ours = forensics.login_anomalies().set_index("row").loc[a.row, "flagged"].to_numpy()
+    doc = a.user_id == meta["demo_night_doctor"]
+    res = {"rule": "flag every login between 00:00 and 05:00", "logins_total": int(len(a)),
+           "attacker_logins": int(attack.sum())}
+    for name, flag in (("rule_00_05", night.to_numpy()), ("ours_forensics", ours)):
+        innocent = flag & ~attack.to_numpy()
+        ns = innocent & (a.user_id.map(shift) == "night").to_numpy()
+        res[name] = {"attacker_caught": f"{int((flag & attack.to_numpy()).sum())}/{int(attack.sum())}",
+                     "innocent_flagged": int(innocent.sum()),
+                     "innocent_flagged_night_shift": int(ns.sum()),
+                     "innocent_people_flagged": int(a[innocent].user_id.nunique()),
+                     "night_shift_people_flagged": int(a[ns].user_id.nunique()),
+                     "demo_night_doctor_flagged": f"{int((flag & doc.to_numpy()).sum())}/{int((doc & night).sum())} of their 00-05h logins"}
+        r = res[name]
+        print(f"{name:15s} attacker logins caught {r['attacker_caught']} | innocent logins flagged {r['innocent_flagged']} "
+              f"({r['innocent_flagged_night_shift']} by night-shift staff) | innocent people {r['innocent_people_flagged']} "
+              f"({r['night_shift_people_flagged']} night-shift) | night-shift doctor {r['demo_night_doctor_flagged']}")
+    res["night_shift_staff"] = sum(v == "night" for v in shift.values())
+    save_json(OUT / "logins.json", res)
+
+
 if __name__ == "__main__":
-    cmds = {"keyword": run_keyword, "search": run_search, "tfidf": run_tfidf}
+    cmds = {"keyword": run_keyword, "search": run_search, "tfidf": run_tfidf, "logins": run_logins}
     if len(sys.argv) != 2 or sys.argv[1] not in cmds:
         sys.exit(f"usage: baselines.py {'|'.join(cmds)}")
     cmds[sys.argv[1]]()

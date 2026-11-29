@@ -1,0 +1,22 @@
+{
+  "rule": "flag every login between 00:00 and 05:00",
+  "logins_total": 3531,
+  "attacker_logins": 4,
+  "rule_00_05": {
+    "attacker_caught": "4/4",
+    "innocent_flagged": 219,
+    "innocent_flagged_night_shift": 219,
+    "innocent_people_flagged": 57,
+    "night_shift_people_flagged": 57,
+    "demo_night_doctor_flagged": "7/7 of their 00-05h logins"
+  },
+  "ours_forensics": {
+    "attacker_caught": "4/4",
+    "innocent_flagged": 0,
+    "innocent_flagged_night_shift": 0,
+    "innocent_people_flagged": 0,
+    "night_shift_people_flagged": 0,
+    "demo_night_doctor_flagged": "0/7 of their 00-05h logins"
+  },
+  "night_shift_staff": 60
+}
