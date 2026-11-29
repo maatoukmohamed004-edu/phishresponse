@@ -16,8 +16,10 @@ Everything runs locally (Ollama + CPU models). All data is synthetic, and all li
   or without uv: `pip install -r requirements.txt` (installs the CPU build of torch)
 - [Ollama](https://ollama.com), then `ollama pull qwen2.5:7b`
   (without Ollama, `demo.py --fast` still runs the full pipeline without the LLM)
-- The first run downloads the embedding model `paraphrase-multilingual-MiniLM-L12-v2` from Hugging Face (~470 MB),
-  so it needs internet once
+- The embedding model `paraphrase-multilingual-MiniLM-L12-v2` (~470 MB, Hugging Face) is only downloaded when new
+  emails must be embedded (e.g. `hunter.py` on new data). `data/cache/embeddings.npz` (7.5 MB, committed) already holds
+  the embeddings of every email in the repo, so `demo.py --fast` runs offline after cloning (tested with
+  `HF_HUB_OFFLINE=1` and an empty Hugging Face cache)
 - Tested on: CachyOS Linux, RTX 3050 6 GB (Ollama on GPU), embeddings on CPU
 
 ## Quick start (demo)
