@@ -29,8 +29,8 @@ uv run python demo.py --no-app   # prepare and check only
 - It runs `agents.py` when Ollama answers, with a 240 s timeout. If Ollama is down, or the agents fail or produce
   an invalid file, it runs `run_all.py` instead.
 - It then checks `output/incident.json` against the handshake shape and starts `streamlit run app.py`.
-- `backup/app_backup.py` is an exact, frozen copy of Yassine's `app.py` at commit `a8f60b8`
-  (sha1 `21f95977…`). It's there in case the live UI breaks during the demo. Run it from the repo root: it reads `output/`.
+- `backup/app_backup.py` is an exact, frozen copy of Yassine's `app.py` at commit `93f3b55`
+  (sha1 `7a9f71b3…`). It's there in case the live UI breaks during the demo. Run it from the repo root: it reads `output/`.
 - The agents take **~45–57 s** warm. The first run after a reboot took **131 s**, while Ollama loaded the model.
   Run `demo.py --no-app` once before presenting.
 

@@ -240,3 +240,155 @@ for onglet, (nom, cle) in zip(onglets, ONGLETS):
         for paragraphe in str(texte).split("\n"):
             if paragraphe.strip():
                 st.markdown(citations_en_gris(paragraphe), unsafe_allow_html=True)
+
+                # ---------- Partie 7 (bonus) : raisonnement des agents ----------
+# ---------- Cas normal : ce que le programme n'a PAS signalé ----------
+st.header("Cas normal – ce que le programme N'A PAS signalé")
+
+chemin_normal = DATA_FOLDER / "normal_cases.json"
+
+try:
+    with open(chemin_normal, encoding="utf-8") as f:
+        cas_normaux = json.load(f)
+    if not isinstance(cas_normaux, dict):
+        raise ValueError("format inattendu")
+except Exception:
+    cas_normaux = None
+    st.info("Fichier normal_cases.json absent")
+
+if cas_normaux is not None:
+    try:
+        def val(ligne, cle):
+            """Valeur d'un champ, ou texte vide s'il manque."""
+            if not isinstance(ligne, dict):
+                return ""
+            v = ligne.get(cle)
+            return "" if v is None else v
+
+        def heure_hhmm(valeur):
+            """2026-11-27T02:14:26 -> 02:14"""
+            if not valeur:
+                return ""
+            try:
+                return datetime.fromisoformat(str(valeur)).strftime("%H:%M")
+            except ValueError:
+                return str(valeur)[11:16]
+
+        # 1. Trois chiffres lus dans "summary"
+        resume = cas_normaux.get("summary") or {}
+        c1, c2, c3 = st.columns(3)
+        c1.metric("Connexions de nuit (27 nov, 00h–05h)", resume.get("night_logins", "–"))
+        c2.metric("Signalées", resume.get("flagged", "–"))
+        c3.metric("Innocents signalés", resume.get("innocent_flagged", "–"))
+
+        # 2. Tableau des connexions de nuit
+        connexions = [c for c in (cas_normaux.get("night_logins") or []) if isinstance(c, dict)]
+        connexions = sorted(connexions, key=lambda c: str(c.get("time") or ""))
+
+        if not connexions:
+            st.info("Aucune connexion de nuit dans le fichier.")
+        else:
+            tableau_nuit = pd.DataFrame(
+                {
+                    "Heure": [heure_hhmm(c.get("time")) for c in connexions],
+                    "Employé": [val(c, "name") for c in connexions],
+                    "Rôle": [val(c, "role") for c in connexions],
+                    "Horaire": [val(c, "shift") for c in connexions],
+                    "Ville": [val(c, "city") for c in connexions],
+                    "Appareil": [val(c, "device") for c in connexions],
+                    "Statut": [
+                        "🔴 Suspect" if c.get("flagged") is True else "✅ Normal"
+                        for c in connexions
+                    ],
+                    "Verdict": [val(c, "verdict") for c in connexions],
+                    "Preuve": [val(c, "evidence") for c in connexions],
+                }
+            )
+
+            # Lignes à mettre en évidence (la médecin de nuit du cas démo)
+            ID_CAS_DEMO = "U029"
+            lignes_demo = {i for i, c in enumerate(connexions) if c.get("user_id") == ID_CAS_DEMO}
+
+            def surligner_ligne(ligne):
+                if ligne.name in lignes_demo:
+                    return ["background-color: #d6e9ff; color: black; font-weight: bold"] * len(ligne)
+                return [""] * len(ligne)
+
+            def colorer_statut(valeur):
+                if valeur == "🔴 Suspect":
+                    return "background-color: #e53935; color: white"
+                if valeur == "✅ Normal":
+                    return "background-color: #43a047; color: white"
+                return ""
+
+            st.dataframe(
+                tableau_nuit.style.apply(surligner_ligne, axis=1).map(colorer_statut, subset=["Statut"]),
+                hide_index=True,
+                width="stretch",
+            )
+
+        # 3. Explication sous le tableau
+        st.info(
+            "Dr Cyrine Belhaj (U029) se connecte à 02:14, la même heure que l'attaquant, "
+            "mais c'est son horaire de nuit, depuis Tunis, sur son PC habituel : pas d'alerte."
+        )
+
+        # 4. Emails proches mais hors campagne
+        with st.expander("Emails proches mais PAS dans la campagne"):
+            proches = [e for e in (cas_normaux.get("near_miss_emails") or []) if isinstance(e, dict)]
+            if not proches:
+                st.info("Aucun email proche dans le fichier.")
+            else:
+                tableau_proches = pd.DataFrame(
+                    {
+                        "Email": [val(e, "email_id") for e in proches],
+                        "Sujet": [val(e, "subject") for e in proches],
+                        "Similarité": [val(e, "similarity") for e in proches],
+                        "Score phishing": [val(e, "phish_score") for e in proches],
+                        "Verdict": [val(e, "verdict") for e in proches],
+                    }
+                )
+                st.dataframe(tableau_proches, hide_index=True, width="stretch")
+    except Exception:
+        st.info("Les cas normaux n'ont pas pu être affichés.")
+st.header("Transparence")
+
+chemin_trace = DATA_FOLDER / "agent_trace.jsonl"
+
+with st.expander("Voir le raisonnement des agents"):
+    if not chemin_trace.exists():
+        st.info("Aucune trace d'agents disponible (output/agent_trace.jsonl).")
+    else:
+        etapes = []
+        with open(chemin_trace, encoding="utf-8") as f:
+            for ligne in f:
+                ligne = ligne.strip()
+                if ligne:
+                    try:
+                        etapes.append(json.loads(ligne))
+                    except json.JSONDecodeError:
+                        pass
+
+        if not etapes:
+            st.info("La trace des agents est vide.")
+
+        for numero, etape in enumerate(etapes, start=1):
+            with st.container(border=True):
+                badge = " 🔄 *plan B (fonction Python)*" if etape.get("fallback") else ""
+                outil = etape.get("tool")
+                texte_outil = f" · `{outil}`" if outil else ""
+                st.markdown(f"**{numero}. {etape.get('agent', '?')}**{texte_outil}{badge}")
+                st.markdown(citations_en_gris(str(etape.get("summary", ""))), unsafe_allow_html=True)
+
+                duree = etape.get("duration_s")
+                if duree is not None:
+                    st.caption(f"Durée : {duree} s")
+
+                if etape.get("reason"):
+                    st.caption(f"Raison du plan B : {etape['reason']}")
+
+                rejetees = etape.get("rejected_sentences") or []
+                if rejetees:
+                    st.warning(f"{len(rejetees)} phrase(s) rejetée(s) par le contrôle des citations")
+                    for phrase in rejetees:
+                        st.caption(f"✗ {phrase}")
