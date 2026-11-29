@@ -8,6 +8,27 @@ The engine writes three files to `output/`. Their shape is fixed by CLAUDE.md, a
 | `output/incident.json` | **REAL**, from `agents.py` (LLM-written reports, every sentence cited and checked). `run_all.py` writes the same file with template reports; whichever runs last wins. Reported email C071; abused U024, U186; 27 patients. |
 | `output/test_predictions.csv` | **REAL, FINAL**: the full model on the exam, scored once after tag `model-freeze`. `test_predictions_textonly.csv` is the ablation. Results in `results.md`. |
 | `output/agent_trace.jsonl` | **REAL**, from `agents.py`. This is an extra file you can show as the agents' steps in the UI. |
+| `output/normal_cases.json` | **REAL**, written by `run_all.py` and `agents.py` with identical content (no LLM). What the tool did **not** flag, and why. See below. |
+
+## normal_cases.json (the "don't cry wolf" view)
+```
+{ "night_logins": [ { "time", "user_id", "name", "role", "shift", "city", "device", "result",
+                      "anomaly_score": float, "if_outlier": bool, "reasons": [str], "flagged": bool,
+                      "verdict": str, "evidence": "auth.csv#<row>" } ],
+  "summary": { "night_logins": int, "flagged": int, "innocent_flagged": int },
+  "near_miss_emails": [ { "email_id", "subject", "similarity", "phish_score", "verdict": "Pas dans la campagne" } ] }
+```
+- `night_logins`: every login of the attack night between 00:00 and 05:00 (2026-11-27), sorted by time. That's 21 now:
+  the 4 Sfax attack logins (`flagged: true`) and 17 normal ones, including U029 at 02:14 (`flagged: false`).
+- `anomaly_score` comes from the IsolationForest (higher = more unusual). `if_outlier` = the IsolationForest alone
+  says unusual. `flagged` = `if_outlier` AND a concrete reason (outside the user's shift, new city, new device), the
+  same rule as the investigation.
+- `verdict` is `"Normal : horaire de nuit habituel, ville et appareil connus"` or `"Suspect : <reasons>"`.
+  Safeguard: a login that is not flagged but still has a reason would get `"Non signalé : <reasons> (pas assez
+  inhabituel pour être signalé)"`. This never happens in the current data.
+- `summary.innocent_flagged` = flagged logins that are not part of an abused account's session (0 now).
+- `near_miss_emails`: the 3 non-campaign emails most similar to the reported email. They're shown to prove the
+  campaign finder stops at the right place. Currently R011, R003 and N140-01, all with a phishing score below 0.02.
 
 ## Citation format (used in `evidence`, `why` and `reports`)
 - **Email:** the bare `email_id`, e.g. `C003-07` (a rewording of campaign seed C003), `N0012`, `R002`.

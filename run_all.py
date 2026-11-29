@@ -13,6 +13,7 @@ import time
 import exposure
 import forensics
 import hunter
+import normal_cases
 import response
 from common import (GENERATED_DIR, GROUND_TRUTH, INCIDENT, rel, MAIL_EVENTS, ROOT, load_json, load_log, save_json,
                     validate_incident)
@@ -107,6 +108,7 @@ def main():
     incident = to_incident(state)
     rejected = {k: response.check_citations(v)[1] for k, v in incident["reports"].items()}
     save_json(INCIDENT, incident)
+    normal_cases.write(state)  # output/normal_cases.json (no LLM)
     s = state["summary"]
     print(f"incident for {state['reported_email_id']}: campaign {state['campaign']['size']}, "
           f"received {s['received']}, clicked {s['clicked']}, password {s['password']}, abused {s['abused']}, "

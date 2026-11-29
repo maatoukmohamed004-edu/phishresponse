@@ -23,6 +23,7 @@ from datetime import datetime
 import exposure
 import forensics
 import hunter
+import normal_cases
 import response
 import run_all
 from common import AGENT_TRACE, INCIDENT, MODEL, ROOT, SEED, extract_refs, rel, save_json
@@ -330,6 +331,7 @@ def main():
         trace("Commander", None, {}, "commander crashed; plain pipeline used", True, t0, reason=str(e))
     incident = run_all.to_incident(state)
     save_json(INCIDENT, incident)
+    normal_cases.write(state)  # same content as run_all.py (no LLM)
     n_fb = sum(r["fallback"] for r in TRACE)
     trace("Commander", None, {}, f"incident.json written: {state['summary']}, {len(incident['actions'])} actions, "
           f"{n_fb} fallback step(s)", False, t0)
