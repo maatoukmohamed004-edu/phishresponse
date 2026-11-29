@@ -224,3 +224,9 @@ __marimo__/
 
 # PhishResponse: regenerable binary cache
 data/cache/embeddings.npz
+
+# demo video (generated / local tools)
+video/out/
+video/.venv/
+video/voices/
+video/bin/
