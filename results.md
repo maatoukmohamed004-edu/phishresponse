@@ -149,6 +149,32 @@ Measured on 3 consecutive runs of the final code:
   true. In one development run, the Exposure agent wrote "no one was directly abused" with a valid citation, before
   Forensics had run. We fixed it with a prompt instruction, not with a hard check.
 
+### After switching the user-facing text to French (29 Nov, later the same night)
+
+The figures above (0/24 fallbacks, 46.5 s) are for the English version. After the switch to French, the
+fact sheet and the report prompts changed, so here are the French runs, all reported:
+
+| run | what changed before it | fallbacks |
+|---|---|---|
+| 1 | first French run | 0 (but see the patients-letter error below) |
+| 2 | added a fact with the exact date and time of the patient-file access | 1: staff report (only 1 sentence) |
+| 3 | none | 1: staff report (only 2 sentences) |
+| 4 | none | 1: staff report (only 1 sentence) |
+| 5 | none, raw LLM text logged | 1: staff report. The LLM joined 4 correct, cited points into ONE sentence with semicolons |
+| 6 | prompt: "separate sentences with a full stop, never a semicolon" | 1: patients report (only 2 sentences) |
+| 7 | none | **0** ← the committed `incident.json` |
+
+- Runs 6 and 7 took 45 s and 47 s. Every fallback replaced the LLM report with the French template report, which
+  passes the citation gate by construction, so `incident.json` was valid every time.
+- Even at temperature 0 with a fixed seed, the LLM output varies between runs. **Expect about 1 template
+  report in some runs.**
+- **Error the citation gate did not catch (run 1):** the patients letter said the files were opened "le 2026-11-26
+  entre 09:12 et 10:41". Those are the times the emails were sent; the real access was the night of 2026-11-27,
+  02:10–02:56. Every number and citation in that sentence existed, so the gate accepted it. We fixed it by giving
+  the Communicator an explicit fact with the access date and time, plus a prompt instruction. It is not a hard check.
+- **Second limit:** the number check only sees digits. The staff report writes "Quarante" and "sept" in words, which
+  are correct here but not verified.
+
 ## 4. Night-shift doctor (the "don't cry wolf" check)
 
 **Result: not flagged.** U029 (Cyrine Belhaj, night-shift doctor) logged in 7 times between 00:00 and 06:00 over the

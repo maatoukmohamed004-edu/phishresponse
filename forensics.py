@@ -55,13 +55,13 @@ def login_features() -> pd.DataFrame:
 def _reasons(r) -> list[str]:
     out = []
     if r.off_shift:
-        out.append(f"outside shift ({hhmm(r.timestamp)})")
+        out.append(f"hors horaire de travail ({hhmm(r.timestamp)})")
     if r.new_city:
-        out.append(f"new city {r.city}")
+        out.append(f"nouvelle ville {r.city}")
     if r.new_device:
-        out.append(f"new device {r.device}")
+        out.append(f"nouvel appareil {r.device}")
     if r.result == "failure":
-        out.append("failed attempt")
+        out.append("tentative échouée")
     return out
 
 
@@ -99,11 +99,11 @@ def abused_accounts(password_times: dict[str, str]) -> dict[str, dict]:
         first = ok.iloc[0]
         rows = f.row.tolist()
         same_ip = sorted(set(a[(a.ip == first.ip) & (a.user_id != u)].user_id))
-        ev = [f"{'failed' if r.result == 'failure' else 'successful'} login at {hhmm(r.timestamp)} on {r.timestamp[:10]} "
-              f"from {r.city} ({r.ip}, {r.device}): {', '.join(r.reasons)} [{cite_row('auth.csv', r.row)}]"
+        ev = [f"connexion {'échouée' if r.result == 'failure' else 'réussie'} à {hhmm(r.timestamp)} le {r.timestamp[:10]} "
+              f"depuis {r.city} ({r.ip}, {r.device}) : {', '.join(r.reasons)} [{cite_row('auth.csv', r.row)}]"
               for r in f.itertuples()]
         if same_ip:
-            ev.append(f"same IP {first.ip} also used on account(s) {', '.join(same_ip)} "
+            ev.append(f"même adresse IP {first.ip} utilisée aussi sur le(s) compte(s) {', '.join(same_ip)} "
                       f"[{', '.join(cite_row('auth.csv', x) for x in a[(a.ip == first.ip) & (a.user_id != u)].row)}]")
         out[u] = {"logins": rows, "first_login": first.timestamp, "ip": first.ip, "city": first.city,
                   "device": first.device, "evidence": ev, "password_time": pw_ts}
@@ -141,60 +141,62 @@ def patient_evidence(abused: dict[str, dict]) -> dict[str, list[str]]:
     for u, g in rows.groupby("user_id"):
         g = g.sort_values("dt")
         views, exports = g[g.action == "view"], g[g.action == "export"]
-        ev[u] = [f"opened {views.patient_id.nunique()} patient files between {hhmm(g.iloc[0].timestamp)} and "
+        ev[u] = [f"a ouvert {views.patient_id.nunique()} dossiers patients entre {hhmm(g.iloc[0].timestamp)} et "
                  f"{hhmm(g.iloc[-1].timestamp)} [{cite_row('ehr_access.csv', g.iloc[0].row)}, "
                  f"{cite_row('ehr_access.csv', g.iloc[-1].row)}]"]
         if len(exports):
-            ev[u].append(f"exported {exports.patient_id.nunique()} patient files "
+            ev[u].append(f"a exporté {exports.patient_id.nunique()} dossiers patients "
                          f"[{', '.join(cite_row('ehr_access.csv', r) for r in exports.row[:5])}]")
     return ev
 
 
 def timeline(campaign: dict, facts: dict, abused: dict[str, dict]) -> list[dict]:
-    """Handshake 'timeline': key events in time order, each with a citation."""
+    """Handshake 'timeline': key events in time order, each with a citation.
+    Internal keys 'kind' and 'user' are for code only; run_all.to_incident() strips them."""
     me = load_log(MAIL_EVENTS)
     camp = me[me.email_id.isin(set(campaign["email_ids"]))]
     ev = []
 
-    def add(ts, event, evidence):
-        ev.append({"time": ts, "event": event, "evidence": evidence})
+    def add(ts, event, evidence, kind, user=None):
+        ev.append({"time": ts, "event": event, "evidence": evidence, "kind": kind, "user": user})
 
     d = camp[camp.event == "delivered"].sort_values("dt")
     if len(d):
         f, l = d.iloc[0], d.iloc[-1]
-        add(f.timestamp, f"First campaign email delivered ({f.email_id} to {f.user_id})",
-            f"{f.email_id} [{cite_row('mail_events.csv', f.row)}]")
-        add(l.timestamp, f"Last of {len(d)} campaign emails delivered",
-            f"{l.email_id} [{cite_row('mail_events.csv', l.row)}]")
+        add(f.timestamp, f"Premier e-mail de la campagne livré ({f.email_id} à {f.user_id})",
+            f"{f.email_id} [{cite_row('mail_events.csv', f.row)}]", "first_delivery", f.user_id)
+        add(l.timestamp, f"Dernier des {len(d)} e-mails de la campagne livré",
+            f"{l.email_id} [{cite_row('mail_events.csv', l.row)}]", "last_delivery", l.user_id)
     c = camp[camp.event == "clicked"].sort_values("dt")
     if len(c):
         f = c.iloc[0]
-        add(f.timestamp, f"First click on the fake link ({f.user_id})",
-            f"{f.email_id} [{cite_row('mail_events.csv', f.row)}]")
+        add(f.timestamp, f"Premier clic sur le faux lien ({f.user_id})",
+            f"{f.email_id} [{cite_row('mail_events.csv', f.row)}]", "first_click", f.user_id)
     subs = sorted((info["password_time"], u) for u, info in facts.items() if info.get("password_time"))
     for i, (ts, u) in enumerate(subs):
         row = next(e[3] for e in facts[u]["events"] if e[:2] == ("proxy", "form_submit"))
-        add(ts, f"{u} gave their password on the fake site" + (" (patient zero)" if i == 0 else ""),
-            f"[{cite_row('proxy.csv', row)}]")
+        add(ts, f"{u} a saisi son mot de passe sur le faux site" + (" (patient zéro)" if i == 0 else ""),
+            f"[{cite_row('proxy.csv', row)}]", "patient_zero" if i == 0 else "password", u)
     r = camp[camp.event == "reported"].sort_values("dt")
     if len(r):
         f = r.iloc[0]
-        add(f.timestamp, f"{f.user_id} reports the email to IT ({len(r)} reports in total)",
-            f"{f.email_id} [{cite_row('mail_events.csv', f.row)}]")
+        add(f.timestamp, f"{f.user_id} signale l'e-mail à l'informatique ({len(r)} signalements au total)",
+            f"{f.email_id} [{cite_row('mail_events.csv', f.row)}]", "first_report", f.user_id)
     auth = login_anomalies().set_index("row")
     ehr = ehr_rows_of(abused)
     for u, info in abused.items():
         for row in info["logins"]:
             x = auth.loc[row]
-            add(x.timestamp, f"{'Failed' if x.result == 'failure' else 'Successful'} login to {u} from {x.city} "
-                f"on {x.device} ({', '.join(x.reasons)})", f"[{cite_row('auth.csv', row)}]")
+            add(x.timestamp, f"Connexion {'échouée' if x.result == 'failure' else 'réussie'} au compte {u} depuis "
+                f"{x.city} sur {x.device} ({', '.join(x.reasons)})", f"[{cite_row('auth.csv', row)}]",
+                "abuse_login", u)
         g = ehr[ehr.user_id == u].sort_values("dt")
         if len(g):
-            add(g.iloc[0].timestamp, f"{u} account starts opening patient files ({g.patient_id.nunique()} patients)",
-                f"[{cite_row('ehr_access.csv', g.iloc[0].row)}]")
+            add(g.iloc[0].timestamp, f"Le compte {u} commence à ouvrir des dossiers patients "
+                f"({g.patient_id.nunique()} patients)", f"[{cite_row('ehr_access.csv', g.iloc[0].row)}]", "ehr_access", u)
             x = g[g.action == "export"]
             if len(x):
-                add(x.iloc[0].timestamp, f"{u} account exports patient files ({x.patient_id.nunique()} exports)",
-                    f"[{cite_row('ehr_access.csv', x.iloc[0].row)}]")
+                add(x.iloc[0].timestamp, f"Le compte {u} exporte des dossiers patients ({x.patient_id.nunique()} exports)",
+                    f"[{cite_row('ehr_access.csv', x.iloc[0].row)}]", "ehr_export", u)
     ev.sort(key=lambda e: e["time"])
     return ev

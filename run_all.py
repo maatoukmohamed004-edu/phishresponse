@@ -54,7 +54,7 @@ def to_incident(state: dict) -> dict:
         "reported_email_id": state["reported_email_id"],
         "campaign": {k: c[k] for k in ("size", "first_seen", "last_seen", "email_ids", "examples")},
         "users": state["users"],
-        "timeline": state["timeline"],
+        "timeline": [{k: t[k] for k in ("time", "event", "evidence")} for t in state["timeline"]],
         "patients_accessed": [{k: p[k] for k in ("patient_id", "sensitivity", "by_user", "time")}
                               for p in state["patients_raw"]],
         "actions": state["actions"],
@@ -74,7 +74,7 @@ def check_against_truth(state: dict) -> bool:
         "abused_users": set(state["abused"]),
         "accessed_patients": {p["patient_id"] for p in state["patients_raw"]},
     }
-    pz = next((e["event"].split()[0] for e in state["timeline"] if "patient zero" in e["event"]), None)
+    pz = next((e["user"] for e in state["timeline"] if e.get("kind") == "patient_zero"), None)
     ok = True
     for k, v in got.items():
         t = set(gt[k])

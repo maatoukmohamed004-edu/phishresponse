@@ -65,14 +65,15 @@ def password_users(campaign_ids) -> dict[str, str]:
 
 def _evidence(f: dict) -> list[str]:
     out = []
-    label = {"delivered": "received", "opened": "opened", "clicked": "clicked the link in", "reported": "reported"}
+    label = {"delivered": "a reçu", "opened": "a ouvert", "clicked": "a cliqué sur le lien de", "reported": "a signalé"}
     for src, ev, ts, row, what in f["events"]:
         if src == "mail":
-            out.append(f"{label.get(ev, ev)} {what} at {hhmm(ts)} on {ts[:10]} [{cite_row('mail_events.csv', row)}]")
+            out.append(f"{label.get(ev, ev)} {what} à {hhmm(ts)} le {ts[:10]} [{cite_row('mail_events.csv', row)}]")
         elif ev == "visit":
-            out.append(f"visited {what} at {hhmm(ts)} [{cite_row('proxy.csv', row)}]")
+            out.append(f"a visité {what} à {hhmm(ts)} [{cite_row('proxy.csv', row)}]")
         else:
-            out.append(f"submitted the login form (password) on {what} at {hhmm(ts)} [{cite_row('proxy.csv', row)}]")
+            out.append(f"a saisi son mot de passe dans le formulaire de {what} à {hhmm(ts)} "
+                       f"[{cite_row('proxy.csv', row)}]")
     return out
 
 
