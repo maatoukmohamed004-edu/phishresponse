@@ -25,7 +25,7 @@ import forensics
 import hunter
 import response
 import run_all
-from common import AGENT_TRACE, INCIDENT, MODEL, ROOT, SEED, extract_refs, save_json
+from common import AGENT_TRACE, INCIDENT, MODEL, ROOT, SEED, extract_refs, rel, save_json
 
 TRACE: list[dict] = []
 
@@ -336,7 +336,7 @@ def main():
     with open(AGENT_TRACE, "w", encoding="utf-8") as f:
         for r in TRACE:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    print(f"-> {INCIDENT.relative_to(ROOT)}, {AGENT_TRACE.relative_to(ROOT)} ({time.time() - t0:.0f}s)")
+    print(f"-> {rel(INCIDENT)}, {rel(AGENT_TRACE)} ({time.time() - t0:.0f}s)")
 
 
 if __name__ == "__main__":

@@ -35,20 +35,25 @@ SEED_CAMPAIGN = DATA_DIR / "emails_campaign.jsonl"
 SEED_TRICKY = DATA_DIR / "emails_tricky.jsonl"
 EXAM = DATA_DIR / "test" / "exam.jsonl"  # SECRET: only hunter.predict_exam() may read it
 
-GENERATED_DIR = ROOT / "data" / "generated"
+# Optional overrides for a separate scenario (e.g. the manual test); defaults are the main paths.
+GENERATED_DIR = ROOT / os.environ.get("PHISH_GENERATED", "data/generated")
 MAILBOX = GENERATED_DIR / "emails.jsonl"
 CACHE_DIR = ROOT / "data" / "cache"
 REWORD_CACHE = CACHE_DIR / "reword_cache.jsonl"
 EMB_CACHE = CACHE_DIR / "embeddings.npz"
-GROUND_TRUTH = ROOT / "data" / "ground_truth.json"
+# ground truth for self-checks: follows PHISH_GENERATED for a separate scenario (absent there -> self-check skipped,
+# so a secret answers file is never read by the pipeline)
+GROUND_TRUTH = ROOT / os.environ.get(
+    "PHISH_GT", f"{os.environ['PHISH_GENERATED']}/ground_truth.json" if os.environ.get("PHISH_GENERATED")
+    else "data/ground_truth.json")
 
-LOGS_DIR = ROOT / "logs"
+LOGS_DIR = ROOT / os.environ.get("PHISH_LOGS", "logs")
 MAIL_EVENTS = LOGS_DIR / "mail_events.csv"
 PROXY = LOGS_DIR / "proxy.csv"
 AUTH = LOGS_DIR / "auth.csv"
 EHR = LOGS_DIR / "ehr_access.csv"
 
-OUTPUT_DIR = ROOT / "output"
+OUTPUT_DIR = ROOT / os.environ.get("PHISH_OUTPUT", "output")
 INCIDENT = OUTPUT_DIR / "incident.json"
 PREDICTIONS = OUTPUT_DIR / "test_predictions.csv"
 AGENT_TRACE = OUTPUT_DIR / "agent_trace.jsonl"
@@ -178,3 +183,9 @@ def load_patients():
 
 def hhmm(ts: str) -> str:
     return ts[11:16]
+
+
+def rel(p) -> str:
+    """Path for printing: relative to the repo when inside it, absolute otherwise (e.g. a scratch output folder)."""
+    p = Path(p).resolve()
+    return str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p)

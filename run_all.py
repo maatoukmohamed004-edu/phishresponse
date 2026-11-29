@@ -14,7 +14,7 @@ import exposure
 import forensics
 import hunter
 import response
-from common import (GENERATED_DIR, GROUND_TRUTH, INCIDENT, MAIL_EVENTS, ROOT, load_json, load_log, save_json,
+from common import (GENERATED_DIR, GROUND_TRUTH, INCIDENT, rel, MAIL_EVENTS, ROOT, load_json, load_log, save_json,
                     validate_incident)
 
 
@@ -111,7 +111,7 @@ def main():
     print(f"incident for {state['reported_email_id']}: campaign {state['campaign']['size']}, "
           f"received {s['received']}, clicked {s['clicked']}, password {s['password']}, abused {s['abused']}, "
           f"patients {len(incident['patients_accessed'])}, timeline {len(incident['timeline'])}, "
-          f"actions {len(incident['actions'])} -> {INCIDENT.relative_to(ROOT)} ({time.time() - t0:.1f}s)")
+          f"actions {len(incident['actions'])} -> {rel(INCIDENT)} ({time.time() - t0:.1f}s)")
     bad = {k: v for k, v in rejected.items() if v}
     if bad:
         print("  ! uncited/unresolvable sentences in template reports:", bad)

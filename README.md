@@ -158,6 +158,22 @@ Citations: email ids are bare (`C071`), log rows are `<file>#<row>` (1-based dat
   hard check. Numbers written in words ("sept") are not verified.
 - **Small model:** qwen2.5:7b output varies a little between runs even at temperature 0. The fallback covers it.
 
+## Manual test scenario (second attack, secret answers)
+A second, independent attack with different victims (simulation seed 7, same staff, patients and email texts),
+for testing the tool by hand:
+- `data/manual_test/emails.jsonl` + `logs_manual_test/*.csv`: same formats as the main files.
+- `data/manual_test/answers_SECRET.json`: the true answers. **Don't open it before testing.** The pipeline never reads it.
+- Run the tool on it without touching the main `output/`:
+  ```
+  PHISH_GENERATED=data/manual_test PHISH_LOGS=logs_manual_test PHISH_OUTPUT=output_manual_test uv run python agents.py
+  ```
+  This writes `output_manual_test/incident.json` and `agent_trace.jsonl`. These contain the tool's findings, i.e. spoilers.
+- Regenerate it (never calls Ollama, prints counts only):
+  ```
+  PHISH_GENERATED=data/manual_test PHISH_LOGS=logs_manual_test uv run python generate_logs.py --no-llm --seed 7 \
+      --answers data/manual_test/answers_SECRET.json --quiet
+  ```
+
 ## Rebuild everything
 ```
 uv run python generate_logs.py --budget-minutes 0   # mailbox + logs from the cache (25 min of Ollama without the cache)

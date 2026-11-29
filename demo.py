@@ -20,7 +20,7 @@ import subprocess
 import sys
 import time
 
-from common import (AUTH, EHR, INCIDENT, MAIL_EVENTS, MAILBOX, PROXY, ROOT, load_json, validate_incident)
+from common import (AUTH, EHR, INCIDENT, MAIL_EVENTS, MAILBOX, PROXY, ROOT, load_json, rel, validate_incident)
 
 PY = sys.executable
 
@@ -67,7 +67,7 @@ def main():
     args = ap.parse_args()
 
     step("1/4 data")
-    missing = [p.relative_to(ROOT) for p in (MAILBOX, MAIL_EVENTS, PROXY, AUTH, EHR) if not p.exists()]
+    missing = [rel(p) for p in (MAILBOX, MAIL_EVENTS, PROXY, AUTH, EHR) if not p.exists()]
     if missing:
         print(f"   missing {missing}: rebuilding from cache (no new LLM calls)")
         if not run(["generate_logs.py", "--budget-minutes", "0"], timeout=300):

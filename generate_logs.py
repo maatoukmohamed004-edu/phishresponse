@@ -26,7 +26,7 @@ import pandas as pd
 
 from common import (AUTH, DATA_DIR, EHR, GENERATED_DIR, GROUND_TRUTH, MAIL_EVENTS, MAILBOX, MODEL, PATIENTS_CSV,
                     PROXY, REWORD_CACHE, ROOT, SEED, SEED_CAMPAIGN, SEED_NORMAL, SEED_TRICKY, STAFF_CSV,
-                    append_jsonl, load_jsonl, save_json, save_jsonl)
+                    append_jsonl, load_jsonl, rel, save_json, save_jsonl)
 
 PROMPT_VERSION = "v1"
 N_CLICK, N_PASSWORD, N_ABUSED, N_REPORT = 40, 7, 2, 6
@@ -434,7 +434,7 @@ def simulate_logs(campaign, normal, tricky, staff: pd.DataFrame, patients: pd.Da
     }
     first_report = min(report_t, key=report_t.get)
     meta = {
-        "data_dir": str(DATA_DIR.relative_to(ROOT)),
+        "data_dir": rel(DATA_DIR),
         "reported_email_id": camp_by_user[first_report]["email_id"],
         "first_reporter": first_report, "first_report_time": ts(report_t[first_report]),
         "demo_night_doctor": demo_doc,
@@ -451,19 +451,31 @@ def main():
     ap.add_argument("--budget-minutes", type=float, default=25)
     ap.add_argument("--n-normal", type=int, default=1000)
     ap.add_argument("--n-campaign", type=int, default=300)
-    ap.add_argument("--no-llm", action="store_true", help="template variation only (fast test)")
+    ap.add_argument("--no-llm", action="store_true",
+                    help="never call Ollama: cached rewordings, templates for the rest (cache is not modified)")
+    ap.add_argument("--seed", type=int, default=SEED, help="simulation seed (who receives, clicks, is abused...)")
+    ap.add_argument("--answers", help="write ground truth + scenario facts to this ONE file (no ground_truth.json / sim_meta.json)")
+    ap.add_argument("--quiet", action="store_true", help="print counts only, never ids (for secret scenarios)")
     args = ap.parse_args()
 
     print(f"inputs from {DATA_DIR}")
     staff, patients = pd.read_csv(STAFF_CSV), pd.read_csv(PATIENTS_CSV)
-    rng = random.Random(SEED)
+    rng = random.Random(args.seed)
     campaign, normal, tricky = build_mailbox(args, staff, rng)
     mailbox = sorted(campaign + normal + tricky, key=lambda e: (e["timestamp"], e["email_id"]))
     save_jsonl(MAILBOX, mailbox)
-    gt, meta = simulate_logs(campaign, normal, tricky, staff, patients, random.Random(SEED + 1))
-    save_json(GROUND_TRUTH, gt)
-    save_json(GENERATED_DIR / "sim_meta.json", meta)
-    print(f"mailbox: {len(campaign)} campaign, {len(normal)} normal, {len(tricky)} tricky -> {MAILBOX.relative_to(ROOT)}")
+    gt, meta = simulate_logs(campaign, normal, tricky, staff, patients, random.Random(args.seed + 1))
+    meta["sim_seed"] = args.seed
+    if args.answers:
+        save_json(ROOT / args.answers, {"ground_truth": gt, "scenario": meta})
+    else:
+        save_json(GROUND_TRUTH, gt)
+        save_json(GENERATED_DIR / "sim_meta.json", meta)
+    if args.quiet:
+        print(f"mailbox: {len(campaign)} campaign, {len(normal)} normal, {len(tricky)} tricky; logs: {meta['log_rows']}; "
+              f"counts: { {k: len(v) for k, v in gt.items() if isinstance(v, list)} }")
+        return
+    print(f"mailbox: {len(campaign)} campaign, {len(normal)} normal, {len(tricky)} tricky -> {rel(MAILBOX)}")
     print("logs:", meta["log_rows"])
     print({k: (len(v) if isinstance(v, list) else v) for k, v in gt.items()})
     print(f"reported email: {meta['reported_email_id']} by {meta['first_reporter']} at {meta['first_report_time']}")
