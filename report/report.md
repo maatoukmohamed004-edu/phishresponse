@@ -1,9 +1,3 @@
-<!--
-DRAFT. The official template from the organisers must be used for the final version:
-copy each section below into it. Everything marked [TO FILL] or [CONFIRM] must be
-completed or checked before submission. Delete this comment when done.
--->
-
 # PhishResponse: AI agents that help a hospital recover from a phishing attack in minutes
 
 ## 1. Team and project title
@@ -11,6 +5,8 @@ completed or checked before submission. Delete this comment when done.
 **Project:** PhishResponse
 **Event:** TuniHack 12.0 (OSSEC, ENSI), 28-29 November 2026
 **Team:** Mohamed Sadok Zitouni, Rahma Rekik, Mohamed Maatouk, Yassine Chaabani
+**GitHub:** https://github.com/maatoukmohamed004-edu/phishresponse
+**Video:** https://youtu.be/BaH4YGac41k
 
 ## 2. Track selected
 
@@ -225,7 +221,7 @@ Later runs during the demo and the video: ≈01:27 `demo.py` after a laptop rest
 - Even at temperature 0 with a fixed seed, the AI output varies between runs. **Expect about one template report in some runs.** The tool still works, but that report is then less tailored.
 - With Ollama unreachable (or `--no-llm`), all 8 AI steps fall back to the fixed-order program, and `incident.json` is still valid and identical to the plain pipeline's.
 - **Second attack scenario:** we generated a second attack with a different random seed and different victims. The agents took 44.4 s on it, and all answers matched the secret answers (300 campaign emails, 40 clicks, 7 passwords, 2 abused accounts, 27 patient files, patient zero). There were 2 fallbacks, and one of them shows the safety check working: the Containment agent's proposal missed an account or domain that needed action (the check logs "misses an abused account, a password user or a domain"), the Commander's check caught it and used the plain proposal. Our own simulator made the answers, so this tests consistency on new victims, not real-world accuracy.
-- **Manual test by a team member (Excel only, 20 minutes, blind file with random ids and no labels):** [TO FILL after scoring]
+- **Time saved: an estimate, not a measurement.** We did not run the timed manual test (see §9). Our rough estimate for one person with a spreadsheet who already knows which files to open: about 30–45 minutes for the facts alone (filter the mailbox on the fake domain, filter the web proxy for clicks and password submissions, check the later logins of the 7 password users against their usual city, device and shift, list the patient files opened by the 2 abused accounts, and check the other night logins so night-shift staff are not wrongly accused), plus about 1–2 hours to write a cited timeline, the action plan and the 4 messages. That is roughly 1.5 to 3 hours, against about 53 seconds for the tool. Honest caveat: in our scenario all 300 campaign emails link to the same fake domain and no normal email does, so finding the campaign by hand is fast here. Our meaning-based search matters most when an attacker uses different links, which we did not test.
 
 **Limits of the citation check (what it did not catch):**
 
@@ -285,3 +281,4 @@ TF-IDF beats our text-only model on our own training data (out-of-fold F1 0.978 
 - Let the IT person paste a reported email into the screen, save approvals to a file behind a login, and execute approved actions (for example deleting the campaign emails) in a controlled way.
 - Test the login model on more irregular schedules and on real logs, in read-only mode first.
 - Connect to a real email system, test with the IT team of a real clinic, and prepare messages in more languages and formats for staff, patients and authorities.
+- Run the timed manual test with the blind test pack we prepared (random email ids, no labels), to replace our time estimate with a measurement.

@@ -16,7 +16,7 @@ This file lists everything external that we used, as required by the rules ("Dis
 | Tricky normal emails (50)                | Urgent but harmless emails (real-looking CNAM reminders, password-expiry notices, director memos)                                                                                                                                | Claude                                            |
 | Campaign emails (300)                    | The simulated CNAM phishing campaign: 100 seed emails plus 200 rewordings                                                                                                                                                        | Seeds: Claude. Rewordings: Ollama `qwen2.5:7b`    |
 | Logs (two simulated weeks)               | Email delivery, clicks, password submissions, logins, patient-file access, plus normal noise                                                                                                                                     | Our own script (`generate_logs.py`)               |
-| Exam (80 emails: 40 phishing, 40 normal) | Kept apart from training (`split = test`). Phishing: the team wrote 10 example emails, which ChatGPT expanded into the 40 phishing exam emails. Normal: [CONFIRM: who wrote the 40 normal exam emails, and whether an AI helped] | Team, ChatGPT                                     |
+| Exam (80 emails: 40 phishing, 40 normal) | Kept apart from training (`split = test`). Phishing: the team wrote 10 example emails, which ChatGPT expanded into the 40 phishing exam emails. Normal: <RAHMA'S ANSWER> | Team, ChatGPT                                     |
 
 ## 2. Pre-trained models
 
