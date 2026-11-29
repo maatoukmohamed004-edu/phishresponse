@@ -2,7 +2,7 @@
 AI agents that help a hospital respond to and recover from an AI-written phishing campaign — TuniHack 12.0, Track 5
 
 **Team:** Mohamed Sadok Zitouni, Rahma Rekik, Mohamed Maatouk, Yassine Chaabani · TuniHack 12.0 (OSSEC, ENSI), Track 5 Response & Recovery
-**Demo video:** [VIDEO LINK – to add] · **Report:** report/ · **All results and every mistake:** results.md
+**Demo video:** https://youtu.be/BaH4YGac41k · **Report:** report/ · **All results and every mistake:** results.md
 
 The scenario: the fictional Clinique Ibn Sina (Tunis, 300 staff) receives ~300 differently worded fake CNAM emails.
 40 people click, 7 type their password, and 2 accounts are used at ~2 a.m. from another city to open patient files.
