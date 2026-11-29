@@ -1,0 +1,274 @@
+{
+  "rule": "flag if subject/body contains any of ['mot de passe', 'urgent', 'cliquez', 'compte', 'vérifier', 'suspendu'] (case-insensitive) or any link",
+  "exam": {
+    "tp": 33,
+    "fp": 8,
+    "fn": 7,
+    "tn": 32,
+    "recall": "33/40",
+    "precision": "33/41",
+    "false_positive_rate": "8/40",
+    "accuracy": "65/80"
+  },
+  "exam_ours_full_model": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 7,
+    "tn": 40,
+    "recall": "33/40",
+    "precision": "33/33",
+    "false_positive_rate": "0/40",
+    "accuracy": "73/80"
+  },
+  "exam_errors": [
+    {
+      "email_id": "T004",
+      "label": "phish",
+      "subject": "Demande confidentielle – à traiter immédiatement",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T011",
+      "label": "phish",
+      "subject": "Besoin de votre aide pendant la réunion",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T014",
+      "label": "phish",
+      "subject": "Stationnement : régularisez votre accès",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T019",
+      "label": "phish",
+      "subject": "Audit qualité – liste à transmettre",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T029",
+      "label": "phish",
+      "subject": "مهم وسري",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T034",
+      "label": "phish",
+      "subject": "Pouvez-vous vous occuper d’un achat ?",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T040",
+      "label": "phish",
+      "subject": "Dossier pour le conseil – réponse attendue",
+      "keyword_hits": []
+    },
+    {
+      "email_id": "T047",
+      "label": "legit",
+      "subject": "Compte rendu de la réunion du service",
+      "keyword_hits": [
+        "compte"
+      ]
+    },
+    {
+      "email_id": "T069",
+      "label": "legit",
+      "subject": "Livraison des fournitures",
+      "keyword_hits": [
+        "vérifier"
+      ]
+    },
+    {
+      "email_id": "T070",
+      "label": "legit",
+      "subject": "Organisation des permanences du week-end",
+      "keyword_hits": [
+        "vérifier"
+      ]
+    },
+    {
+      "email_id": "T071",
+      "label": "legit",
+      "subject": "Votre mot de passe expire bientôt",
+      "keyword_hits": [
+        "mot de passe"
+      ]
+    },
+    {
+      "email_id": "T073",
+      "label": "legit",
+      "subject": "URGENT : réunion à 14h",
+      "keyword_hits": [
+        "urgent"
+      ]
+    },
+    {
+      "email_id": "T074",
+      "label": "legit",
+      "subject": "RAPPEL : validation des éléments de paie",
+      "keyword_hits": [
+        "vérifier"
+      ]
+    },
+    {
+      "email_id": "T077",
+      "label": "legit",
+      "subject": "EXERCICE D'ÉVACUATION – DEMAIN À 10H",
+      "keyword_hits": [
+        "vérifier"
+      ]
+    },
+    {
+      "email_id": "T079",
+      "label": "legit",
+      "subject": "AVIS DE SÉCURITÉ – Méfiez-vous des faux emails",
+      "keyword_hits": [
+        "cliquez"
+      ]
+    }
+  ],
+  "exam_flagged_without_link": 8,
+  "tricky": {
+    "n": 50,
+    "false_alarms": 19,
+    "flagged": [
+      {
+        "email_id": "R002",
+        "subject": "URGENT : renouvellement de votre carte Chifa",
+        "keyword_hits": [
+          "urgent"
+        ]
+      },
+      {
+        "email_id": "R003",
+        "subject": "Rappel important : la CNAM ne vous demandera jamais vos identifiants",
+        "keyword_hits": [
+          "mot de passe"
+        ]
+      },
+      {
+        "email_id": "R008",
+        "subject": "Votre bulletin de novembre est disponible",
+        "keyword_hits": [
+          "link"
+        ]
+      },
+      {
+        "email_id": "R010",
+        "subject": "Rappel : votre mot de passe expire dans 7 jours",
+        "keyword_hits": [
+          "mot de passe"
+        ]
+      },
+      {
+        "email_id": "R011",
+        "subject": "Votre mot de passe expire demain",
+        "keyword_hits": [
+          "mot de passe"
+        ]
+      },
+      {
+        "email_id": "R012",
+        "subject": "URGENT : redémarrez votre poste avant vendredi",
+        "keyword_hits": [
+          "urgent"
+        ]
+      },
+      {
+        "email_id": "R013",
+        "subject": "Rappel : ne cliquez jamais sur un lien demandant votre mot de passe",
+        "keyword_hits": [
+          "mot de passe",
+          "cliquez"
+        ]
+      },
+      {
+        "email_id": "R014",
+        "subject": "Nouvelle politique de mots de passe : 12 caractères",
+        "keyword_hits": [
+          "mot de passe",
+          "link"
+        ]
+      },
+      {
+        "email_id": "R016",
+        "subject": "El mot de passe mte3ek yekhles fi 3 jours",
+        "keyword_hits": [
+          "mot de passe"
+        ]
+      },
+      {
+        "email_id": "R018",
+        "subject": "URGENT : exercice d'évacuation jeudi à 10h",
+        "keyword_hits": [
+          "urgent"
+        ]
+      },
+      {
+        "email_id": "R021",
+        "subject": "Décision : suspension des visites ce week-end",
+        "keyword_hits": [
+          "suspendu"
+        ]
+      },
+      {
+        "email_id": "R022",
+        "subject": "Panne d'eau : réunion à 14h",
+        "keyword_hits": [
+          "urgent"
+        ]
+      },
+      {
+        "email_id": "R023",
+        "subject": "Déclaration des ayants droit avant le 20 décembre",
+        "keyword_hits": [
+          "link"
+        ]
+      },
+      {
+        "email_id": "R024",
+        "subject": "Double authentification : séance de formation mercredi",
+        "keyword_hits": [
+          "link"
+        ]
+      },
+      {
+        "email_id": "R028",
+        "subject": "Fermeture du guichet RH le 27 novembre",
+        "keyword_hits": [
+          "urgent"
+        ]
+      },
+      {
+        "email_id": "R036",
+        "subject": "Remplacement de votre poste prévu cette semaine",
+        "keyword_hits": [
+          "vérifier"
+        ]
+      },
+      {
+        "email_id": "R038",
+        "subject": "Tentatives d'hameçonnage signalées : soyez vigilants",
+        "keyword_hits": [
+          "cliquez"
+        ]
+      },
+      {
+        "email_id": "R044",
+        "subject": "Audit d'accréditation : préparation des services",
+        "keyword_hits": [
+          "vérifier"
+        ]
+      },
+      {
+        "email_id": "R050",
+        "subject": "Acompte de décembre : demande avant le 3 décembre",
+        "keyword_hits": [
+          "compte"
+        ]
+      }
+    ]
+  },
+  "tricky_ours": "0/50 false alarms out-of-fold (full model) and 2/50 (text-only): the tricky emails are training data for our model, so out-of-fold is the fair number (results.md section 2)"
+}
