@@ -240,3 +240,46 @@ for onglet, (nom, cle) in zip(onglets, ONGLETS):
         for paragraphe in str(texte).split("\n"):
             if paragraphe.strip():
                 st.markdown(citations_en_gris(paragraphe), unsafe_allow_html=True)
+
+                # ---------- Partie 7 (bonus) : raisonnement des agents ----------
+st.header("Transparence")
+
+chemin_trace = DATA_FOLDER / "agent_trace.jsonl"
+
+with st.expander("Voir le raisonnement des agents"):
+    if not chemin_trace.exists():
+        st.info("Aucune trace d'agents disponible (output/agent_trace.jsonl).")
+    else:
+        etapes = []
+        with open(chemin_trace, encoding="utf-8") as f:
+            for ligne in f:
+                ligne = ligne.strip()
+                if ligne:
+                    try:
+                        etapes.append(json.loads(ligne))
+                    except json.JSONDecodeError:
+                        pass
+
+        if not etapes:
+            st.info("La trace des agents est vide.")
+
+        for numero, etape in enumerate(etapes, start=1):
+            with st.container(border=True):
+                badge = " 🔄 *plan B (fonction Python)*" if etape.get("fallback") else ""
+                outil = etape.get("tool")
+                texte_outil = f" · `{outil}`" if outil else ""
+                st.markdown(f"**{numero}. {etape.get('agent', '?')}**{texte_outil}{badge}")
+                st.markdown(citations_en_gris(str(etape.get("summary", ""))), unsafe_allow_html=True)
+
+                duree = etape.get("duration_s")
+                if duree is not None:
+                    st.caption(f"Durée : {duree} s")
+
+                if etape.get("reason"):
+                    st.caption(f"Raison du plan B : {etape['reason']}")
+
+                rejetees = etape.get("rejected_sentences") or []
+                if rejetees:
+                    st.warning(f"{len(rejetees)} phrase(s) rejetée(s) par le contrôle des citations")
+                    for phrase in rejetees:
+                        st.caption(f"✗ {phrase}")
