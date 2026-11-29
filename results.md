@@ -168,7 +168,20 @@ fact sheet and the report prompts changed, so here are the French runs, all repo
 | 4 | none | 1: staff report (only 1 sentence) |
 | 5 | none, raw LLM text logged | 1: staff report. The LLM joined 4 correct, cited points into ONE sentence with semicolons |
 | 6 | prompt: "separate sentences with a full stop, never a semicolon" | 1: patients report (only 2 sentences) |
-| 7 | none | **0** ← the committed `incident.json` |
+| 7 | none | **0** |
+
+The 7 runs above are the development runs of the French version. Later runs of the same code on 29 Nov, all of them:
+
+- ≈01:27, `demo.py` right after the laptop restart: 131 s (Ollama loading the model cold), 1 fallback (patients report).
+- ≈01:31, `demo.py` again: 48 s, 0 fallbacks.
+- ≈02:00, `agents.py` into a scratch folder to check `normal_cases.json`: time and fallbacks not recorded.
+- 03:13, `demo.py` during the team's demo recording: 53 s (reported by the team, not in our logs), 1 fallback (the
+  patients report used the template).
+- 03:34, the video v1 run: 45.2 s, 0 fallbacks.
+- 04:07, a run discarded because the CPU was busy with the Kokoro model download: 61.0 s, 1 fallback (patients report).
+- 04:09, the video v2 run: 52.4 s, 0 fallbacks. **This is the committed `incident.json`.**
+- Not counted here: the deliberate fallback tests (Ollama unreachable, `--no-llm`, where every step falls back by
+  design), and the seed-7 manual-test runs, which are reported below.
 
 - Runs 6 and 7 took 45 s and 47 s. Every fallback replaced the LLM report with the French template report, which
   passes the citation gate by construction, so `incident.json` was valid every time.

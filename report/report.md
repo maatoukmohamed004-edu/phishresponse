@@ -216,7 +216,9 @@ These results come from our own generated data and logs, so they are cleaner tha
 | 4   | none                                                                 | 1: staff report (only 1 sentence kept)                                                   |
 | 5   | none, raw AI text logged                                             | 1: staff report. The AI joined 4 correct, cited points into one sentence with semicolons |
 | 6   | prompt: "separate sentences with a full stop, never a semicolon"     | 1: patients report (only 2 sentences kept)                                               |
-| 7   | none                                                                 | **0** (this run is the committed `incident.json`)                                        |
+| 7   | none                                                                 | **0**                                                                                    |
+
+Later runs during the demo and the video: ≈01:27 `demo.py` after a laptop restart (131 s, cold model load, 1 fallback); ≈01:31 `demo.py` (48 s, 0 fallbacks); ≈02:00 a check run (time and fallbacks not recorded); 03:13 `demo.py` during the team's demo recording (53 s as reported by the team, 1 fallback: patients report); 03:34 video v1 run (45.2 s, 0 fallbacks); 04:07 a run discarded because the CPU was busy downloading the voice model (61.0 s, 1 fallback: patients report); 04:09 video v2 run (52.4 s, 0 fallbacks). The committed incident.json is the run shown in the video.
 
 - 5 of the 7 French runs had one fallback, and runs 1 and 7 had none. Runs 6 and 7 took 45 s and 47 s (times for runs 1 to 5 are not in our results). Both are well under our 5-minute target.
 - Every fallback replaced the AI report with the French template report, which passes the citation check by construction, so `incident.json` was valid every time.
